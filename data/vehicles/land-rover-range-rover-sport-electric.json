@@ -1,0 +1,42 @@
+[
+  {
+    "id": "land-rover-range-rover-sport-electric-ev550-dynamic-hse",
+    "familyId": "land-rover-range-rover-sport-electric",
+    "make": "Land Rover",
+    "model": "Range Rover Sport Electric",
+    "variant": "EV550 Dynamic HSE",
+    "bodyType": "SUV",
+    "listPrice": 226518,
+    "batteryKwh": 118.5,
+    "rangeKm": 590,
+    "consumptionKwhPer100km": 22.7,
+    "bootLitresSeatsUp": 627,
+    "bootLitresSeatsDown": 1471,
+    "seats": 5,
+    "towKg": 2500,
+    "warrantyYears": 5,
+    "insuranceAnnual": 4600,
+    "depreciationCurve": [1, 0.66, 0.55, 0.46, 0.39, 0.33],
+    "sourcedAt": "2026-11-29"
+  },
+  {
+    "id": "land-rover-range-rover-sport-electric-ev550-autobiography",
+    "familyId": "land-rover-range-rover-sport-electric",
+    "make": "Land Rover",
+    "model": "Range Rover Sport Electric",
+    "variant": "EV550 Autobiography",
+    "bodyType": "SUV",
+    "listPrice": 249518,
+    "batteryKwh": 118.5,
+    "rangeKm": 590,
+    "consumptionKwhPer100km": 22.7,
+    "bootLitresSeatsUp": 627,
+    "bootLitresSeatsDown": 1471,
+    "seats": 5,
+    "towKg": 2500,
+    "warrantyYears": 5,
+    "insuranceAnnual": 5000,
+    "depreciationCurve": [1, 0.66, 0.55, 0.46, 0.39, 0.33],
+    "sourcedAt": "2026-11-29"
+  }
+]

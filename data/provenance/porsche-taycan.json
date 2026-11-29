@@ -1,0 +1,488 @@
+{
+  "familyId": "porsche-taycan",
+  "researchedAt": "2026-11-29",
+  "mode": "new",
+  "variants": {
+    "porsche-taycan-rwd": {
+      "availability": {
+        "basis": "sourced",
+        "url": "https://configurator.porsche.com/en-AU/mode/model/Y1AAI1",
+        "note": "Porsche AU MY27 configurator entry for model code Y1AAI1, listed as its own Sport Sedan model on https://www.porsche.com/australia/models/taycan/configure/ (11 sedan models, all MY27)."
+      },
+      "listPrice": {
+        "value": 181200,
+        "basis": "sourced",
+        "url": "https://www.carsguide.com.au/porsche/taycan/price/2027",
+        "note": "CarsGuide 2027 Taycan price table (Glass's MSRP; 'The Price excludes costs such as stamp duty, other government charges and options'): $181,200. carsales research (RedBook) 'Price when new' for the MY26 grade gives the same $181,200 ('base price incl GST & LCT'), a separate database. Porsche AU configurator (MY27) states 'Recommended price includes GST and Luxury Car Tax (LCT), but excludes all other taxes' but hides the base price (only an equipment total and a drive-away calculator). App Victorian drive-away for this list price: computed via calc/onroad.js. CarExpert's 'Every sedan still on sale in Australia' (updated on the research date) states the 2027 Taycan 'Prices start at $181,200 before on-road costs' (https://www.carexpert.com.au/car-news/every-sedan-still-on-sale-in-australia). The 2024 launch figure of $175,100 in the sweep lead is superseded. CONFLICT: CarExpert's MY27 database entry (https://www.carexpert.com.au/porsche/taycan/2027-sedan-rwd-electric-jsao8a8k20260701) says 'prices starting at $188,200' before on-road costs; its own editorial and both Glass's and RedBook say $181,200, so the database entry was not used."
+      },
+      "batteryKwh": {
+        "value": 82.3,
+        "basis": "sourced",
+        "url": "https://www.porsche.com/australia/models/taycan/taycan-models/taycan/",
+        "note": "Porsche AU technical data: Performance Battery 89.0 kWh gross, net 82.3 kWh. Standard on this grade: the MY27 AU configurator lists Performance Battery Plus as a $12,020 option (unlike the US/UK MY27, where the 105 kWh pack became standard). EV Database (https://ev-database.org/car/2098/Porsche-Taycan) also gives 82.3 usable / 89.0 gross."
+      },
+      "rangeKm": {
+        "value": 468,
+        "basis": "sourced",
+        "standard": "WLTP",
+        "url": "https://www.porsche.com/pcom-model-pages-isr/api/en-AU/technical-data/Y1AAI1/",
+        "note": "Porsche AU technical data for the Australian-spec car: 'WLTP Electric range combined (Vehicle High)' 468 km (Performance Battery). Vehicle High is the worst-equipped/heaviest configuration. Lower than the European WLTP band for the same pack, so per the direction test it is the WLTP-derived local figure and used. carsales lists the same figure in its ADR column."
+      },
+      "consumptionKwhPer100km": {
+        "value": 20.8,
+        "basis": "sourced",
+        "url": "https://www.porsche.com/pcom-model-pages-isr/api/en-AU/technical-data/Y1AAI1/",
+        "note": "Porsche AU 'Electric energy consumption combined (Vehicle High)' 20.8 kWh/100km, paired with the range figure in the same table (WLTP, includes charging losses). batteryKwh/rangeKm = 17.6, 18% below it, within the 25% cross-check."
+      },
+      "bootLitresSeatsUp": {
+        "value": 366,
+        "basis": "sourced",
+        "url": "https://www.carsguide.com.au/ev/porsche-taycan-94288",
+        "note": "CarsGuide Australian launch review: '366 L in the sedan' because of the standard Bose subwoofer (smaller than other markets). Porsche AU MY27 configurator shows BOSE Surround Sound as Standard Equipment on this model. CarExpert MY27 entries give 'Rear seat up; to lower window: 366 L' (to-the-cover convention). Porsche's generic technical data figure (rear V210-2) is 407 L without the subwoofer. 84 L frunk not added."
+      },
+      "bootLitresSeatsDown": {
+        "value": 640,
+        "basis": "judged",
+        "note": "Porsche publishes no folded figure for the sedan; EV Database lists max cargo 'No Data'. 366 x 1.75 = 640, the same seats-down/seats-up ratio the parallel audi-e-tron-gt (J1 platform twin, same body structure) used (405 -> 710 L). CarExpert's 1,171 L is the Sport/Cross Turismo to-roof figure and does not apply."
+      },
+      "seats": {
+        "value": 4,
+        "basis": "sourced",
+        "url": "https://configurator.porsche.com/en-AU/mode/model/Y1AAI1",
+        "note": "Standard layout is two individual rear seats (4 seats); the MY27 AU configurator lists '4+1 seats' as a $1,000 option, not included in listPrice. CarsGuide calls the optional centre seat 'tight'."
+      },
+      "towKg": {
+        "value": 0,
+        "basis": "sourced",
+        "url": "https://ev-database.org/car/2098/Porsche-Taycan",
+        "note": "EV Database: tow hitch not possible, braked 0 kg. Porsche AU technical data for this model lists no trailer-load field (the Cayenne's lists 3,500 kg); CarExpert MY27 entry shows trailer noseweight 0 kg."
+      },
+      "warrantyYears": {
+        "value": 3,
+        "basis": "sourced",
+        "url": "https://www.carexpert.com.au/porsche/taycan/2027-sedan-rwd-electric-jsao8a8k20260701",
+        "note": "36 months / unlimited km vehicle warranty; HV battery 96 months / 160,000 km (CarExpert MY27 entry; CarExpert 2024 review and CarsGuide launch review agree on 3 years unlimited km, 8 years/160,000 km battery)."
+      },
+      "insuranceAnnual": {
+        "value": 3800,
+        "basis": "judged",
+        "note": "Porsche scale from porsche-cayenne-phev / porsche-cayenne-electric / porsche-macan-electric (~$100 per $5-7k: $3,800 at $187,800, $3,900 at $193,100-194,700, $4,000 at $197,600), lifted about $150 for a low-slung 300-440kW performance sedan; checked against audi-e-tron-gt-s ($4,500 at $209,083), bmw-i5-m60-xdrive ($4,500 at $215,900) and lotus-emeya-600 / 600 SE ($4,600 / $4,900 at $189,990 / $209,990)."
+      },
+      "depreciationCurve": {
+        "value": [
+          1,
+          0.67,
+          0.55,
+          0.46,
+          0.39,
+          0.33
+        ],
+        "basis": "judged",
+        "note": "Deliberately steeper than the Porsche brand curve (porsche-cayenne-phev 0.73-0.69 year one) on documented evidence: GoAuto (12 Jul 2024, https://www.goauto.com.au/amp/porsche/taycan/porsche-evaluating-ev-future-value-program/2024-07-12/94281.html) reports Red Book three-year projected retained values of 56.0% (Turbo S) to 60.0% (4S) for the MY25 Taycan against 66.8-69.3% for the Cayenne and 68.8-69.8% for the Macan, about 9-10 points lower, and Porsche Australia evaluating a guaranteed-future-value scheme over EV residuals. Scaling the Cayenne curve's year-3 0.54 by 58/68 gives 0.46, which is exactly the curve on the J1-platform twin audi-e-tron-gt (Audi brand curve), so that curve is used for every Taycan row."
+      }
+    },
+    "porsche-taycan-4": {
+      "availability": {
+        "basis": "sourced",
+        "url": "https://configurator.porsche.com/en-AU/mode/model/Y1ABN1",
+        "note": "Porsche AU MY27 configurator entry for model code Y1ABN1, listed as its own Sport Sedan model on https://www.porsche.com/australia/models/taycan/configure/ (11 sedan models, all MY27)."
+      },
+      "listPrice": {
+        "value": 191200,
+        "basis": "sourced",
+        "url": "https://www.carsguide.com.au/porsche/taycan/price/2027",
+        "note": "CarsGuide 2027 Taycan price table (Glass's MSRP; 'The Price excludes costs such as stamp duty, other government charges and options'): $191,200. carsales research (RedBook) 'Price when new' for the MY26 grade gives the same $191,200 ('base price incl GST & LCT'), a separate database. Porsche AU configurator (MY27) states 'Recommended price includes GST and Luxury Car Tax (LCT), but excludes all other taxes' but hides the base price (only an equipment total and a drive-away calculator). App Victorian drive-away for this list price: computed via calc/onroad.js. CarExpert MY27 database entry (https://www.carexpert.com.au/porsche/taycan/2027-4-sedan-4x4-electric-jsgkw8sg20260701) agrees: 'prices starting at $191,200' before on-road costs."
+      },
+      "batteryKwh": {
+        "value": 82.3,
+        "basis": "sourced",
+        "url": "https://www.porsche.com/australia/models/taycan/taycan-models/taycan/",
+        "note": "Porsche AU technical data: Performance Battery 89.0 kWh gross, net 82.3 kWh. Standard on this grade: the MY27 AU configurator lists Performance Battery Plus as a $12,020 option (unlike the US/UK MY27, where the 105 kWh pack became standard). EV Database (https://ev-database.org/car/2098/Porsche-Taycan) also gives 82.3 usable / 89.0 gross."
+      },
+      "rangeKm": {
+        "value": 441,
+        "basis": "sourced",
+        "standard": "WLTP",
+        "url": "https://www.porsche.com/pcom-model-pages-isr/api/en-AU/technical-data/Y1ABN1/",
+        "note": "Porsche AU technical data for the Australian-spec car: 'WLTP Electric range combined (Vehicle High)' 441 km (Performance Battery). Vehicle High is the worst-equipped/heaviest configuration. Lower than the European WLTP band for the same pack, so per the direction test it is the WLTP-derived local figure and used. carsales lists the same figure in its ADR column."
+      },
+      "consumptionKwhPer100km": {
+        "value": 21.9,
+        "basis": "sourced",
+        "url": "https://www.porsche.com/pcom-model-pages-isr/api/en-AU/technical-data/Y1ABN1/",
+        "note": "Porsche AU 'Electric energy consumption combined (Vehicle High)' 21.9 kWh/100km, paired with the range figure in the same table (WLTP, includes charging losses). batteryKwh/rangeKm = 18.7, 17% below it, within the 25% cross-check."
+      },
+      "bootLitresSeatsUp": {
+        "value": 366,
+        "basis": "sourced",
+        "url": "https://www.carsguide.com.au/ev/porsche-taycan-94288",
+        "note": "CarsGuide Australian launch review: '366 L in the sedan' because of the standard Bose subwoofer (smaller than other markets). Porsche AU MY27 configurator shows BOSE Surround Sound as Standard Equipment on this model. CarExpert MY27 entries give 'Rear seat up; to lower window: 366 L' (to-the-cover convention). Porsche's generic technical data figure (rear V210-2) is 407 L without the subwoofer. 84 L frunk not added."
+      },
+      "bootLitresSeatsDown": {
+        "value": 640,
+        "basis": "judged",
+        "note": "Porsche publishes no folded figure for the sedan; EV Database lists max cargo 'No Data'. 366 x 1.75 = 640, the same seats-down/seats-up ratio the parallel audi-e-tron-gt (J1 platform twin, same body structure) used (405 -> 710 L). CarExpert's 1,171 L is the Sport/Cross Turismo to-roof figure and does not apply."
+      },
+      "seats": {
+        "value": 4,
+        "basis": "sourced",
+        "url": "https://configurator.porsche.com/en-AU/mode/model/Y1ABN1",
+        "note": "Standard layout is two individual rear seats (4 seats); the MY27 AU configurator lists '4+1 seats' as a $1,000 option, not included in listPrice. CarsGuide calls the optional centre seat 'tight'."
+      },
+      "towKg": {
+        "value": 0,
+        "basis": "sourced",
+        "url": "https://ev-database.org/car/2098/Porsche-Taycan",
+        "note": "EV Database: tow hitch not possible, braked 0 kg. Porsche AU technical data for this model lists no trailer-load field (the Cayenne's lists 3,500 kg); CarExpert MY27 entry shows trailer noseweight 0 kg."
+      },
+      "warrantyYears": {
+        "value": 3,
+        "basis": "sourced",
+        "url": "https://www.carexpert.com.au/porsche/taycan/2027-sedan-rwd-electric-jsao8a8k20260701",
+        "note": "36 months / unlimited km vehicle warranty; HV battery 96 months / 160,000 km (CarExpert MY27 entry; CarExpert 2024 review and CarsGuide launch review agree on 3 years unlimited km, 8 years/160,000 km battery)."
+      },
+      "insuranceAnnual": {
+        "value": 3950,
+        "basis": "judged",
+        "note": "Porsche scale from porsche-cayenne-phev / porsche-cayenne-electric / porsche-macan-electric (~$100 per $5-7k: $3,800 at $187,800, $3,900 at $193,100-194,700, $4,000 at $197,600), lifted about $150 for a low-slung 300-440kW performance sedan; checked against audi-e-tron-gt-s ($4,500 at $209,083), bmw-i5-m60-xdrive ($4,500 at $215,900) and lotus-emeya-600 / 600 SE ($4,600 / $4,900 at $189,990 / $209,990)."
+      },
+      "depreciationCurve": {
+        "value": [
+          1,
+          0.67,
+          0.55,
+          0.46,
+          0.39,
+          0.33
+        ],
+        "basis": "judged",
+        "note": "Deliberately steeper than the Porsche brand curve (porsche-cayenne-phev 0.73-0.69 year one) on documented evidence: GoAuto (12 Jul 2024, https://www.goauto.com.au/amp/porsche/taycan/porsche-evaluating-ev-future-value-program/2024-07-12/94281.html) reports Red Book three-year projected retained values of 56.0% (Turbo S) to 60.0% (4S) for the MY25 Taycan against 66.8-69.3% for the Cayenne and 68.8-69.8% for the Macan, about 9-10 points lower, and Porsche Australia evaluating a guaranteed-future-value scheme over EV residuals. Scaling the Cayenne curve's year-3 0.54 by 58/68 gives 0.46, which is exactly the curve on the J1-platform twin audi-e-tron-gt (Audi brand curve), so that curve is used for every Taycan row."
+      }
+    },
+    "porsche-taycan-black-edition": {
+      "availability": {
+        "basis": "sourced",
+        "url": "https://configurator.porsche.com/en-AU/mode/model/Y1AGI1",
+        "note": "Porsche AU MY27 configurator entry for model code Y1AGI1, listed as its own Sport Sedan model on https://www.porsche.com/australia/models/taycan/configure/ (11 sedan models, all MY27)."
+      },
+      "listPrice": {
+        "value": 203300,
+        "basis": "sourced",
+        "url": "https://www.carsguide.com.au/porsche/taycan/price/2027",
+        "note": "CarsGuide 2027 Taycan price table (Glass's MSRP; 'The Price excludes costs such as stamp duty, other government charges and options'): $203,300. carsales research (RedBook) 'Price when new' for the MY26 grade gives the same $203,300 ('base price incl GST & LCT'), a separate database. Porsche AU configurator (MY27) states 'Recommended price includes GST and Luxury Car Tax (LCT), but excludes all other taxes' but hides the base price (only an equipment total and a drive-away calculator). App Victorian drive-away for this list price: computed via calc/onroad.js. CONFLICT: CarExpert's MY27 database entry (https://www.carexpert.com.au/porsche/taycan/2027-black-edition-sedan-rwd-electric-jsgwaws820260701) says 'prices starting at $211,200' before on-road costs; its own editorial and both Glass's and RedBook say $203,300, so the database entry was not used."
+      },
+      "batteryKwh": {
+        "value": 97,
+        "basis": "sourced",
+        "url": "https://www.porsche.com/australia/models/taycan/taycan-models/taycan-4s/",
+        "note": "Porsche AU 4S technical data: Performance Battery Plus 105.0 kWh gross, 'net energy content of 97 kWh'. Porsche AU Black Edition page: 'All models of the Taycan Black Edition are equipped with the Performance Battery Plus' (https://www.porsche.com/australia/models/taycan/taycan-black-edition/). Gross 105.0 kWh confirmed for this model on https://www.porsche.com/pcom-model-pages-isr/api/en-AU/technical-data/Y1AGI1/."
+      },
+      "rangeKm": {
+        "value": 540,
+        "basis": "sourced",
+        "standard": "WLTP",
+        "url": "https://www.porsche.com/pcom-model-pages-isr/api/en-AU/technical-data/Y1AGI1/",
+        "note": "Porsche AU technical data for the Australian-spec car: 'WLTP Electric range combined (Vehicle High)' 540 km (Performance Battery Plus). Vehicle High is the worst-equipped/heaviest configuration. Lower than the European WLTP band for the same pack, so per the direction test it is the WLTP-derived local figure and used. carsales lists the same figure in its ADR column."
+      },
+      "consumptionKwhPer100km": {
+        "value": 21.1,
+        "basis": "sourced",
+        "url": "https://www.porsche.com/pcom-model-pages-isr/api/en-AU/technical-data/Y1AGI1/",
+        "note": "Porsche AU 'Electric energy consumption combined (Vehicle High)' 21.1 kWh/100km, paired with the range figure in the same table (WLTP, includes charging losses). batteryKwh/rangeKm = 18.0, 17% below it, within the 25% cross-check."
+      },
+      "bootLitresSeatsUp": {
+        "value": 366,
+        "basis": "sourced",
+        "url": "https://www.carsguide.com.au/ev/porsche-taycan-94288",
+        "note": "CarsGuide Australian launch review: '366 L in the sedan' because of the standard Bose subwoofer (smaller than other markets). Porsche AU MY27 configurator shows BOSE Surround Sound as Standard Equipment on this model. CarExpert MY27 entries give 'Rear seat up; to lower window: 366 L' (to-the-cover convention). Porsche's generic technical data figure (rear V210-2) is 407 L without the subwoofer. 84 L frunk not added."
+      },
+      "bootLitresSeatsDown": {
+        "value": 640,
+        "basis": "judged",
+        "note": "Porsche publishes no folded figure for the sedan; EV Database lists max cargo 'No Data'. 366 x 1.75 = 640, the same seats-down/seats-up ratio the parallel audi-e-tron-gt (J1 platform twin, same body structure) used (405 -> 710 L). CarExpert's 1,171 L is the Sport/Cross Turismo to-roof figure and does not apply."
+      },
+      "seats": {
+        "value": 4,
+        "basis": "sourced",
+        "url": "https://configurator.porsche.com/en-AU/mode/model/Y1AGI1",
+        "note": "Standard layout is two individual rear seats (4 seats); the MY27 AU configurator lists '4+1 seats' as a $1,000 option, not included in listPrice. CarsGuide calls the optional centre seat 'tight'."
+      },
+      "towKg": {
+        "value": 0,
+        "basis": "sourced",
+        "url": "https://ev-database.org/car/2098/Porsche-Taycan",
+        "note": "EV Database: tow hitch not possible, braked 0 kg. Porsche AU technical data for this model lists no trailer-load field (the Cayenne's lists 3,500 kg); CarExpert MY27 entry shows trailer noseweight 0 kg."
+      },
+      "warrantyYears": {
+        "value": 3,
+        "basis": "sourced",
+        "url": "https://www.carexpert.com.au/porsche/taycan/2027-sedan-rwd-electric-jsao8a8k20260701",
+        "note": "36 months / unlimited km vehicle warranty; HV battery 96 months / 160,000 km (CarExpert MY27 entry; CarExpert 2024 review and CarsGuide launch review agree on 3 years unlimited km, 8 years/160,000 km battery)."
+      },
+      "insuranceAnnual": {
+        "value": 4150,
+        "basis": "judged",
+        "note": "Porsche scale from porsche-cayenne-phev / porsche-cayenne-electric / porsche-macan-electric (~$100 per $5-7k: $3,800 at $187,800, $3,900 at $193,100-194,700, $4,000 at $197,600), lifted about $150 for a low-slung 300-440kW performance sedan; checked against audi-e-tron-gt-s ($4,500 at $209,083), bmw-i5-m60-xdrive ($4,500 at $215,900) and lotus-emeya-600 / 600 SE ($4,600 / $4,900 at $189,990 / $209,990)."
+      },
+      "depreciationCurve": {
+        "value": [
+          1,
+          0.67,
+          0.55,
+          0.46,
+          0.39,
+          0.33
+        ],
+        "basis": "judged",
+        "note": "Deliberately steeper than the Porsche brand curve (porsche-cayenne-phev 0.73-0.69 year one) on documented evidence: GoAuto (12 Jul 2024, https://www.goauto.com.au/amp/porsche/taycan/porsche-evaluating-ev-future-value-program/2024-07-12/94281.html) reports Red Book three-year projected retained values of 56.0% (Turbo S) to 60.0% (4S) for the MY25 Taycan against 66.8-69.3% for the Cayenne and 68.8-69.8% for the Macan, about 9-10 points lower, and Porsche Australia evaluating a guaranteed-future-value scheme over EV residuals. Scaling the Cayenne curve's year-3 0.54 by 58/68 gives 0.46, which is exactly the curve on the J1-platform twin audi-e-tron-gt (Audi brand curve), so that curve is used for every Taycan row."
+      }
+    },
+    "porsche-taycan-4-black-edition": {
+      "availability": {
+        "basis": "sourced",
+        "url": "https://configurator.porsche.com/en-AU/mode/model/Y1AHN1",
+        "note": "Porsche AU MY27 configurator entry for model code Y1AHN1, listed as its own Sport Sedan model on https://www.porsche.com/australia/models/taycan/configure/ (11 sedan models, all MY27)."
+      },
+      "listPrice": {
+        "value": 213300,
+        "basis": "sourced",
+        "url": "https://www.carsguide.com.au/porsche/taycan/price/2027",
+        "note": "CarsGuide 2027 Taycan price table (Glass's MSRP; 'The Price excludes costs such as stamp duty, other government charges and options'): $213,300. carsales research (RedBook) 'Price when new' for the MY26 grade gives the same $213,300 ('base price incl GST & LCT'), a separate database. Porsche AU configurator (MY27) states 'Recommended price includes GST and Luxury Car Tax (LCT), but excludes all other taxes' but hides the base price (only an equipment total and a drive-away calculator). App Victorian drive-away for this list price: computed via calc/onroad.js."
+      },
+      "batteryKwh": {
+        "value": 97,
+        "basis": "sourced",
+        "url": "https://www.porsche.com/australia/models/taycan/taycan-models/taycan-4s/",
+        "note": "Porsche AU 4S technical data: Performance Battery Plus 105.0 kWh gross, 'net energy content of 97 kWh'. Porsche AU Black Edition page: 'All models of the Taycan Black Edition are equipped with the Performance Battery Plus' (https://www.porsche.com/australia/models/taycan/taycan-black-edition/). Gross 105.0 kWh confirmed for this model on https://www.porsche.com/pcom-model-pages-isr/api/en-AU/technical-data/Y1AHN1/."
+      },
+      "rangeKm": {
+        "value": 506,
+        "basis": "sourced",
+        "standard": "WLTP",
+        "url": "https://www.porsche.com/pcom-model-pages-isr/api/en-AU/technical-data/Y1AHN1/",
+        "note": "Porsche AU technical data for the Australian-spec car: 'WLTP Electric range combined (Vehicle High)' 506 km (Performance Battery Plus). Vehicle High is the worst-equipped/heaviest configuration. Lower than the European WLTP band for the same pack, so per the direction test it is the WLTP-derived local figure and used. carsales lists the same figure in its ADR column."
+      },
+      "consumptionKwhPer100km": {
+        "value": 22.3,
+        "basis": "sourced",
+        "url": "https://www.porsche.com/pcom-model-pages-isr/api/en-AU/technical-data/Y1AHN1/",
+        "note": "Porsche AU 'Electric energy consumption combined (Vehicle High)' 22.3 kWh/100km, paired with the range figure in the same table (WLTP, includes charging losses). batteryKwh/rangeKm = 19.2, 16% below it, within the 25% cross-check."
+      },
+      "bootLitresSeatsUp": {
+        "value": 366,
+        "basis": "sourced",
+        "url": "https://www.carsguide.com.au/ev/porsche-taycan-94288",
+        "note": "CarsGuide Australian launch review: '366 L in the sedan' because of the standard Bose subwoofer (smaller than other markets). Porsche AU MY27 configurator shows BOSE Surround Sound as Standard Equipment on this model. CarExpert MY27 entries give 'Rear seat up; to lower window: 366 L' (to-the-cover convention). Porsche's generic technical data figure (rear V210-2) is 407 L without the subwoofer. 84 L frunk not added."
+      },
+      "bootLitresSeatsDown": {
+        "value": 640,
+        "basis": "judged",
+        "note": "Porsche publishes no folded figure for the sedan; EV Database lists max cargo 'No Data'. 366 x 1.75 = 640, the same seats-down/seats-up ratio the parallel audi-e-tron-gt (J1 platform twin, same body structure) used (405 -> 710 L). CarExpert's 1,171 L is the Sport/Cross Turismo to-roof figure and does not apply."
+      },
+      "seats": {
+        "value": 4,
+        "basis": "sourced",
+        "url": "https://configurator.porsche.com/en-AU/mode/model/Y1AHN1",
+        "note": "Standard layout is two individual rear seats (4 seats); the MY27 AU configurator lists '4+1 seats' as a $1,000 option, not included in listPrice. CarsGuide calls the optional centre seat 'tight'."
+      },
+      "towKg": {
+        "value": 0,
+        "basis": "sourced",
+        "url": "https://ev-database.org/car/2098/Porsche-Taycan",
+        "note": "EV Database: tow hitch not possible, braked 0 kg. Porsche AU technical data for this model lists no trailer-load field (the Cayenne's lists 3,500 kg); CarExpert MY27 entry shows trailer noseweight 0 kg."
+      },
+      "warrantyYears": {
+        "value": 3,
+        "basis": "sourced",
+        "url": "https://www.carexpert.com.au/porsche/taycan/2027-sedan-rwd-electric-jsao8a8k20260701",
+        "note": "36 months / unlimited km vehicle warranty; HV battery 96 months / 160,000 km (CarExpert MY27 entry; CarExpert 2024 review and CarsGuide launch review agree on 3 years unlimited km, 8 years/160,000 km battery)."
+      },
+      "insuranceAnnual": {
+        "value": 4300,
+        "basis": "judged",
+        "note": "Porsche scale from porsche-cayenne-phev / porsche-cayenne-electric / porsche-macan-electric (~$100 per $5-7k: $3,800 at $187,800, $3,900 at $193,100-194,700, $4,000 at $197,600), lifted about $150 for a low-slung 300-440kW performance sedan; checked against audi-e-tron-gt-s ($4,500 at $209,083), bmw-i5-m60-xdrive ($4,500 at $215,900) and lotus-emeya-600 / 600 SE ($4,600 / $4,900 at $189,990 / $209,990)."
+      },
+      "depreciationCurve": {
+        "value": [
+          1,
+          0.67,
+          0.55,
+          0.46,
+          0.39,
+          0.33
+        ],
+        "basis": "judged",
+        "note": "Deliberately steeper than the Porsche brand curve (porsche-cayenne-phev 0.73-0.69 year one) on documented evidence: GoAuto (12 Jul 2024, https://www.goauto.com.au/amp/porsche/taycan/porsche-evaluating-ev-future-value-program/2024-07-12/94281.html) reports Red Book three-year projected retained values of 56.0% (Turbo S) to 60.0% (4S) for the MY25 Taycan against 66.8-69.3% for the Cayenne and 68.8-69.8% for the Macan, about 9-10 points lower, and Porsche Australia evaluating a guaranteed-future-value scheme over EV residuals. Scaling the Cayenne curve's year-3 0.54 by 58/68 gives 0.46, which is exactly the curve on the J1-platform twin audi-e-tron-gt (Audi brand curve), so that curve is used for every Taycan row."
+      }
+    },
+    "porsche-taycan-4s": {
+      "availability": {
+        "basis": "sourced",
+        "url": "https://configurator.porsche.com/en-AU/mode/model/Y1ADJ1",
+        "note": "Porsche AU MY27 configurator entry for model code Y1ADJ1, listed as its own Sport Sedan model on https://www.porsche.com/australia/models/taycan/configure/ (11 sedan models, all MY27)."
+      },
+      "listPrice": {
+        "value": 222100,
+        "basis": "sourced",
+        "url": "https://www.carsguide.com.au/porsche/taycan/price/2027",
+        "note": "CarsGuide 2027 Taycan price table (Glass's MSRP; 'The Price excludes costs such as stamp duty, other government charges and options'): $222,100. carsales research (RedBook) 'Price when new' for the MY26 grade gives the same $222,100 ('base price incl GST & LCT'), a separate database. Porsche AU configurator (MY27) states 'Recommended price includes GST and Luxury Car Tax (LCT), but excludes all other taxes' but hides the base price (only an equipment total and a drive-away calculator). App Victorian drive-away for this list price: computed via calc/onroad.js. CONFLICT: CarExpert's 2027 Taycan page (https://www.carexpert.com.au/porsche/taycan/2027) lists the 4S 'from $245,823' Sydney drive-away, which backs out to about $232,100 on the NSW duty pattern its RWD/4/Black Edition entries fit ($3,018 fixed costs); not used, since Glass's and RedBook agree on $222,100."
+      },
+      "batteryKwh": {
+        "value": 97,
+        "basis": "sourced",
+        "url": "https://www.porsche.com/australia/models/taycan/taycan-models/taycan-4s/",
+        "note": "Porsche AU 4S technical data: Performance Battery Plus 105.0 kWh gross, 'net energy content of 97 kWh'. Porsche AU MY27 configurator lists Performance Battery Plus as Standard Equipment on the 4S. Gross 105.0 kWh confirmed for this model on https://www.porsche.com/pcom-model-pages-isr/api/en-AU/technical-data/Y1ADJ1/."
+      },
+      "rangeKm": {
+        "value": 506,
+        "basis": "sourced",
+        "standard": "WLTP",
+        "url": "https://www.porsche.com/pcom-model-pages-isr/api/en-AU/technical-data/Y1ADJ1/",
+        "note": "Porsche AU technical data for the Australian-spec car: 'WLTP Electric range combined (Vehicle High)' 506 km (Performance Battery Plus). Vehicle High is the worst-equipped/heaviest configuration. Lower than the European WLTP band for the same pack, so per the direction test it is the WLTP-derived local figure and used. carsales lists the same figure in its ADR column."
+      },
+      "consumptionKwhPer100km": {
+        "value": 22.3,
+        "basis": "sourced",
+        "url": "https://www.porsche.com/pcom-model-pages-isr/api/en-AU/technical-data/Y1ADJ1/",
+        "note": "Porsche AU 'Electric energy consumption combined (Vehicle High)' 22.3 kWh/100km, paired with the range figure in the same table (WLTP, includes charging losses). batteryKwh/rangeKm = 19.2, 16% below it, within the 25% cross-check."
+      },
+      "bootLitresSeatsUp": {
+        "value": 366,
+        "basis": "sourced",
+        "url": "https://www.carsguide.com.au/ev/porsche-taycan-94288",
+        "note": "CarsGuide Australian launch review: '366 L in the sedan' because of the standard Bose subwoofer (smaller than other markets). Porsche AU MY27 configurator shows BOSE Surround Sound as Standard Equipment on this model. CarExpert MY27 entries give 'Rear seat up; to lower window: 366 L' (to-the-cover convention). Porsche's generic technical data figure (rear V210-2) is 407 L without the subwoofer. 84 L frunk not added."
+      },
+      "bootLitresSeatsDown": {
+        "value": 640,
+        "basis": "judged",
+        "note": "Porsche publishes no folded figure for the sedan; EV Database lists max cargo 'No Data'. 366 x 1.75 = 640, the same seats-down/seats-up ratio the parallel audi-e-tron-gt (J1 platform twin, same body structure) used (405 -> 710 L). CarExpert's 1,171 L is the Sport/Cross Turismo to-roof figure and does not apply."
+      },
+      "seats": {
+        "value": 4,
+        "basis": "sourced",
+        "url": "https://configurator.porsche.com/en-AU/mode/model/Y1ADJ1",
+        "note": "Standard layout is two individual rear seats (4 seats); the MY27 AU configurator lists '4+1 seats' as a $1,000 option, not included in listPrice. CarsGuide calls the optional centre seat 'tight'."
+      },
+      "towKg": {
+        "value": 0,
+        "basis": "sourced",
+        "url": "https://ev-database.org/car/2098/Porsche-Taycan",
+        "note": "EV Database: tow hitch not possible, braked 0 kg. Porsche AU technical data for this model lists no trailer-load field (the Cayenne's lists 3,500 kg); CarExpert MY27 entry shows trailer noseweight 0 kg."
+      },
+      "warrantyYears": {
+        "value": 3,
+        "basis": "sourced",
+        "url": "https://www.carexpert.com.au/porsche/taycan/2027-sedan-rwd-electric-jsao8a8k20260701",
+        "note": "36 months / unlimited km vehicle warranty; HV battery 96 months / 160,000 km (CarExpert MY27 entry; CarExpert 2024 review and CarsGuide launch review agree on 3 years unlimited km, 8 years/160,000 km battery)."
+      },
+      "insuranceAnnual": {
+        "value": 4450,
+        "basis": "judged",
+        "note": "Porsche scale from porsche-cayenne-phev / porsche-cayenne-electric / porsche-macan-electric (~$100 per $5-7k: $3,800 at $187,800, $3,900 at $193,100-194,700, $4,000 at $197,600), lifted about $150 for a low-slung 300-440kW performance sedan; checked against audi-e-tron-gt-s ($4,500 at $209,083), bmw-i5-m60-xdrive ($4,500 at $215,900) and lotus-emeya-600 / 600 SE ($4,600 / $4,900 at $189,990 / $209,990)."
+      },
+      "depreciationCurve": {
+        "value": [
+          1,
+          0.67,
+          0.55,
+          0.46,
+          0.39,
+          0.33
+        ],
+        "basis": "judged",
+        "note": "Deliberately steeper than the Porsche brand curve (porsche-cayenne-phev 0.73-0.69 year one) on documented evidence: GoAuto (12 Jul 2024, https://www.goauto.com.au/amp/porsche/taycan/porsche-evaluating-ev-future-value-program/2024-07-12/94281.html) reports Red Book three-year projected retained values of 56.0% (Turbo S) to 60.0% (4S) for the MY25 Taycan against 66.8-69.3% for the Cayenne and 68.8-69.8% for the Macan, about 9-10 points lower, and Porsche Australia evaluating a guaranteed-future-value scheme over EV residuals. Scaling the Cayenne curve's year-3 0.54 by 58/68 gives 0.46, which is exactly the curve on the J1-platform twin audi-e-tron-gt (Audi brand curve), so that curve is used for every Taycan row."
+      }
+    },
+    "porsche-taycan-4s-black-edition": {
+      "availability": {
+        "basis": "sourced",
+        "url": "https://configurator.porsche.com/en-AU/mode/model/Y1AJJ1",
+        "note": "Porsche AU MY27 configurator entry for model code Y1AJJ1, listed as its own Sport Sedan model on https://www.porsche.com/australia/models/taycan/configure/ (11 sedan models, all MY27)."
+      },
+      "listPrice": {
+        "value": 229700,
+        "basis": "sourced",
+        "url": "https://www.carsguide.com.au/porsche/taycan/price/2027",
+        "note": "CarsGuide 2027 Taycan price table (Glass's MSRP; 'The Price excludes costs such as stamp duty, other government charges and options'): $229,700. carsales research (RedBook) 'Price when new' for the MY26 grade gives the same $229,700 ('base price incl GST & LCT'), a separate database. Porsche AU configurator (MY27) states 'Recommended price includes GST and Luxury Car Tax (LCT), but excludes all other taxes' but hides the base price (only an equipment total and a drive-away calculator). App Victorian drive-away for this list price: computed via calc/onroad.js."
+      },
+      "batteryKwh": {
+        "value": 97,
+        "basis": "sourced",
+        "url": "https://www.porsche.com/australia/models/taycan/taycan-models/taycan-4s/",
+        "note": "Porsche AU 4S technical data: Performance Battery Plus 105.0 kWh gross, 'net energy content of 97 kWh'. Porsche AU Black Edition page: 'All models of the Taycan Black Edition are equipped with the Performance Battery Plus' (https://www.porsche.com/australia/models/taycan/taycan-black-edition/). Gross 105.0 kWh confirmed for this model on https://www.porsche.com/pcom-model-pages-isr/api/en-AU/technical-data/Y1AJJ1/."
+      },
+      "rangeKm": {
+        "value": 506,
+        "basis": "sourced",
+        "standard": "WLTP",
+        "url": "https://www.porsche.com/pcom-model-pages-isr/api/en-AU/technical-data/Y1AJJ1/",
+        "note": "Porsche AU technical data for the Australian-spec car: 'WLTP Electric range combined (Vehicle High)' 506 km (Performance Battery Plus). Vehicle High is the worst-equipped/heaviest configuration. Lower than the European WLTP band for the same pack, so per the direction test it is the WLTP-derived local figure and used. carsales lists the same figure in its ADR column."
+      },
+      "consumptionKwhPer100km": {
+        "value": 22.3,
+        "basis": "sourced",
+        "url": "https://www.porsche.com/pcom-model-pages-isr/api/en-AU/technical-data/Y1AJJ1/",
+        "note": "Porsche AU 'Electric energy consumption combined (Vehicle High)' 22.3 kWh/100km, paired with the range figure in the same table (WLTP, includes charging losses). batteryKwh/rangeKm = 19.2, 16% below it, within the 25% cross-check."
+      },
+      "bootLitresSeatsUp": {
+        "value": 366,
+        "basis": "sourced",
+        "url": "https://www.carsguide.com.au/ev/porsche-taycan-94288",
+        "note": "CarsGuide Australian launch review: '366 L in the sedan' because of the standard Bose subwoofer (smaller than other markets). Porsche AU MY27 configurator shows BOSE Surround Sound as Standard Equipment on this model. CarExpert MY27 entries give 'Rear seat up; to lower window: 366 L' (to-the-cover convention). Porsche's generic technical data figure (rear V210-2) is 407 L without the subwoofer. 84 L frunk not added."
+      },
+      "bootLitresSeatsDown": {
+        "value": 640,
+        "basis": "judged",
+        "note": "Porsche publishes no folded figure for the sedan; EV Database lists max cargo 'No Data'. 366 x 1.75 = 640, the same seats-down/seats-up ratio the parallel audi-e-tron-gt (J1 platform twin, same body structure) used (405 -> 710 L). CarExpert's 1,171 L is the Sport/Cross Turismo to-roof figure and does not apply."
+      },
+      "seats": {
+        "value": 4,
+        "basis": "sourced",
+        "url": "https://configurator.porsche.com/en-AU/mode/model/Y1AJJ1",
+        "note": "Standard layout is two individual rear seats (4 seats); the MY27 AU configurator lists '4+1 seats' as a $1,000 option, not included in listPrice. CarsGuide calls the optional centre seat 'tight'."
+      },
+      "towKg": {
+        "value": 0,
+        "basis": "sourced",
+        "url": "https://ev-database.org/car/2098/Porsche-Taycan",
+        "note": "EV Database: tow hitch not possible, braked 0 kg. Porsche AU technical data for this model lists no trailer-load field (the Cayenne's lists 3,500 kg); CarExpert MY27 entry shows trailer noseweight 0 kg."
+      },
+      "warrantyYears": {
+        "value": 3,
+        "basis": "sourced",
+        "url": "https://www.carexpert.com.au/porsche/taycan/2027-sedan-rwd-electric-jsao8a8k20260701",
+        "note": "36 months / unlimited km vehicle warranty; HV battery 96 months / 160,000 km (CarExpert MY27 entry; CarExpert 2024 review and CarsGuide launch review agree on 3 years unlimited km, 8 years/160,000 km battery)."
+      },
+      "insuranceAnnual": {
+        "value": 4550,
+        "basis": "judged",
+        "note": "Porsche scale from porsche-cayenne-phev / porsche-cayenne-electric / porsche-macan-electric (~$100 per $5-7k: $3,800 at $187,800, $3,900 at $193,100-194,700, $4,000 at $197,600), lifted about $150 for a low-slung 300-440kW performance sedan; checked against audi-e-tron-gt-s ($4,500 at $209,083), bmw-i5-m60-xdrive ($4,500 at $215,900) and lotus-emeya-600 / 600 SE ($4,600 / $4,900 at $189,990 / $209,990)."
+      },
+      "depreciationCurve": {
+        "value": [
+          1,
+          0.67,
+          0.55,
+          0.46,
+          0.39,
+          0.33
+        ],
+        "basis": "judged",
+        "note": "Deliberately steeper than the Porsche brand curve (porsche-cayenne-phev 0.73-0.69 year one) on documented evidence: GoAuto (12 Jul 2024, https://www.goauto.com.au/amp/porsche/taycan/porsche-evaluating-ev-future-value-program/2024-07-12/94281.html) reports Red Book three-year projected retained values of 56.0% (Turbo S) to 60.0% (4S) for the MY25 Taycan against 66.8-69.3% for the Cayenne and 68.8-69.8% for the Macan, about 9-10 points lower, and Porsche Australia evaluating a guaranteed-future-value scheme over EV residuals. Scaling the Cayenne curve's year-3 0.54 by 58/68 gives 0.46, which is exactly the curve on the J1-platform twin audi-e-tron-gt (Audi brand curve), so that curve is used for every Taycan row."
+      }
+    }
+  },
+  "lowConfidence": [
+    "porsche-taycan-rwd.listPrice: Glass's/RedBook/CarExpert editorial give $181,200 but CarExpert's MY27 database entry gives $188,200; Porsche AU publishes no base price to automated reads",
+    "porsche-taycan-black-edition.listPrice: Glass's/RedBook/CarExpert editorial give $203,300 but CarExpert's MY27 database entry gives $211,200; Porsche AU publishes no base price to automated reads",
+    "porsche-taycan-4-black-edition.listPrice: Glass's (CarsGuide 2027) and RedBook (carsales MY26) agree; not confirmed against Porsche AU (base price hidden), and CarExpert's MY27 database lifts the RWD and Black Edition figures by $7,000-7,900 (and implies ~$10,000 on the 4S), so this grade may also have risen",
+    "porsche-taycan-4s-black-edition.listPrice: Glass's (CarsGuide 2027) and RedBook (carsales MY26) agree; not confirmed against Porsche AU (base price hidden), and CarExpert's MY27 database lifts the RWD and Black Edition figures by $7,000-7,900 (and implies ~$10,000 on the 4S), so this grade may also have risen",
+    "porsche-taycan-4s.listPrice: Glass's (CarsGuide 2027) and RedBook (carsales MY26) agree on $222,100, but CarExpert's MY27 4S Sydney drive-away of $245,823 implies a list of about $232,100 on the NSW on-road pattern its other entries fit; Porsche AU base price hidden",
+    "porsche-taycan-*.depreciationCurve: judged; departs from the Porsche brand curve on 2024 Red Book projections (Taycan 56-60% vs Cayenne 66.8-69.3% at three years); no current Australian used-price data gathered",
+    "porsche-taycan-*.bootLitresSeatsDown: judged 640 L (ratio from audi-e-tron-gt); no published folded figure for the sedan",
+    "porsche-taycan-*.bootLitresSeatsUp: 366 L rests on CarsGuide's 2024 launch review and CarExpert's database ('to lower window'); Porsche's own tech data says 407 L (without the standard Bose subwoofer)",
+    "porsche-taycan-rwd.rangeKm / porsche-taycan-4.rangeKm: Porsche AU 'Vehicle High' figure (468 / 441 km) is a worst-case configuration well below the EU WLTP band for the same pack (520-609 km for the RWD); the 19-inch base car likely does better",
+    "porsche-taycan-*.seats: 4 standard; a $1,000 '4+1' option makes it 5. Chose the standard layout that matches listPrice",
+    "porsche-taycan-*.insuranceAnnual: judged on the Porsche scale plus a sports-sedan loading"
+  ]
+}

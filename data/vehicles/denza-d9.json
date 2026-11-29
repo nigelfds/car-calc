@@ -1,0 +1,56 @@
+[
+  {
+    "id": "denza-d9-fwd",
+    "familyId": "denza-d9",
+    "make": "Denza",
+    "model": "D9",
+    "variant": "FWD",
+    "bodyType": "SUV",
+    "listPrice": 85990,
+    "batteryKwh": 103.36,
+    "rangeKm": 520,
+    "consumptionKwhPer100km": 19.9,
+    "bootLitresSeatsUp": 410,
+    "bootLitresSeatsDown": 2310,
+    "seats": 7,
+    "towKg": 0,
+    "warrantyYears": 6,
+    "insuranceAnnual": 2350,
+    "depreciationCurve": [
+      1,
+      0.65,
+      0.53,
+      0.44,
+      0.37,
+      0.31
+    ],
+    "sourcedAt": "2026-11-29"
+  },
+  {
+    "id": "denza-d9-awd",
+    "familyId": "denza-d9",
+    "make": "Denza",
+    "model": "D9",
+    "variant": "AWD",
+    "bodyType": "SUV",
+    "listPrice": 95990,
+    "batteryKwh": 103.36,
+    "rangeKm": 480,
+    "consumptionKwhPer100km": 21.5,
+    "bootLitresSeatsUp": 410,
+    "bootLitresSeatsDown": 2310,
+    "seats": 7,
+    "towKg": 0,
+    "warrantyYears": 6,
+    "insuranceAnnual": 2500,
+    "depreciationCurve": [
+      1,
+      0.65,
+      0.53,
+      0.44,
+      0.37,
+      0.31
+    ],
+    "sourcedAt": "2026-11-29"
+  }
+]

@@ -1,0 +1,33 @@
+{
+  "id": "genesis-g80-electrified",
+  "summary": "Australian reviewers rate the Electrified G80 as a beautifully built, quiet and surprisingly agile large luxury sedan, and the 2025 update's 94.5kWh battery lifts WLTP range to 570km with up to 350kW DC charging. The compromises are packaging and price: the battery leaves a 334-litre boot with rear seats that do not fold (only a ski-port hatch), the ride is firm rather than wafting, and the single Signature AWD grade now lists at $156,418, up from $145,000 at its 2023 launch and $155,000 after the 2025 update. It is sold at fixed national agency pricing by Genesis Motors Australia, whose site lists motor dealer licences only for New South Wales, Victoria, Queensland and Western Australia.",
+  "pros": [
+    "570km of WLTP range from a 94.5kWh pack (90kWh usable) and an 18.1kWh/100km claim; CarExpert measured just over 15kWh/100km on the earlier car against a 19.1kWh/100km claim",
+    "800V architecture charges at up to 350kW DC, 10-80 per cent in about 25 minutes, with vehicle-to-load outlets inside and outside",
+    "Genesis Australia's 5-year/unlimited-kilometre warranty is unconditional (servicing may be done by any suitably qualified repairer), with 8 years/160,000km on the high-voltage battery and five years of complimentary scheduled servicing",
+    "One fully loaded grade: rear-wheel steering, road-preview adaptive suspension, a 17-speaker Bang & Olufsen system, massaging front and rear seats and power-closing rear doors are all standard",
+    "Reviewers rate cabin quality alongside German and Lexus rivals, and the dual-motor 272kW/700Nm drivetrain reaches 100km/h in 5.1 seconds"
+  ],
+  "cons": [
+    "334-litre boot (Genesis spec sheet) with a hump over the battery, and the rear seats do not fold, against 490 litres and folding seats in the BMW i5",
+    "Not rated to tow: Genesis publishes no braked towing capacity and EV Database lists the car as unable to take a tow bar",
+    "$156,418 before on-roads puts it far above the $91,661 fuel-efficient luxury car tax threshold and the $75,000 FBT exemption cap, so novated-lease buyers get no EV FBT exemption",
+    "Ride is firm rather than plush for a luxury limousine, and reviewers find rear legroom less generous than its 5.1-metre length suggests",
+    "No spare wheel (tyre mobility kit only), and Genesis's retail network is licensed only in NSW, Victoria, Queensland and WA, leaving buyers elsewhere without a local studio"
+  ],
+  "sources": [
+    "https://www.genesis.com/au/en/models/luxury-sedan-genesis/g80-ev/highlights.html",
+    "https://www.genesis.com/au/en/shopping/build-and-price.html",
+    "https://www.genesis.com/content/dam/genesis/au/en/ecomm/g80evmy26/G80EV_2026.json",
+    "https://www.genesis.com/content/dam/genesis/au/en/documents/g80ev/GENESIS_Specification_Sheet_Electrified_G80.pdf",
+    "https://www.genesis.com/au/en/terms-of-use/warranty.html",
+    "https://www.genesis.com/au/en/shopping/experience/find-a-retail-outlet.html",
+    "https://www.carexpert.com.au/genesis/g80/2026-signature-sedan-4x4-electric-jsff858m20260701",
+    "https://www.carexpert.com.au/car-news/2025-genesis-electrified-g80-price-and-specs",
+    "https://www.carexpert.com.au/car-reviews/2023-genesis-electrified-g80-review",
+    "https://www.carsguide.com.au/ev/genesis-g80-2026-review-electrified-signature-99109",
+    "https://www.carsguide.com.au/genesis/g80/price/2026/electrified-signature",
+    "https://ev-database.org/car/3238/Genesis-G80-Electrified"
+  ],
+  "sourcedAt": "2026-11-29"
+}

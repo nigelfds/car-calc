@@ -1,0 +1,36 @@
+{
+  "id": "porsche-cayenne-electric",
+  "summary": "The battery-electric Cayenne is a separate, larger car from the petrol and plug-in Cayennes. Below the Turbo, which costs too much for this app, Porsche Australia sells a 300kW base model and a 400kW S, each as an SUV or a Coupé ($167,800-$194,600 before on-road costs). Every grade has a 113kWh pack (108kWh usable), 400kW DC charging and a 3500kg braked tow rating. Australian reviewers (CarExpert, CarsGuide, Chasing Cars) agree it drives like a Porsche despite its weight, and CarsGuide and Chasing Cars both name the S the value pick. The criticisms are just as consistent: a high base price before options, a basic entry specification, and a three-year warranty that trails the German rivals.",
+  "pros": [
+    "108kWh usable battery with 800-volt charging at up to 400kW; Porsche claims 10-80% in about 16 minutes. Porsche Australia's worst-case WLTP range is 542km (base) and 571km (S); the European bands reach 641-669km",
+    "3500kg braked towing with the fixed hitch beats every other electric SUV in this dataset and matches the MG U9 ute: the BMW iX xDrive45 and Range Rover Sport Electric are rated at 2500kg, and the Audi SQ6 e-tron at 2400kg",
+    "The SUV boot holds 781L up to the top of the rear seats, plus a 90L frunk, against 500L in the BMW iX and 627L in the Range Rover Sport Electric. The Coupé still holds 534L",
+    "The S adds 100kW (400kW, 0-100km/h in 3.8 seconds), 14-way memory seats and front ventilation for $25,300 over the base SUV. Its WLTP range is also longer (571km against 542km), so CarsGuide and Chasing Cars both pick it as the value grade",
+    "The high-voltage battery is covered for eight years or 160,000km, with a 70% capacity guarantee, well beyond the three-year vehicle warranty"
+  ],
+  "cons": [
+    "The warranty is three years with unlimited kilometres, two years short of BMW, Mercedes-Benz, Audi and Land Rover. CarExpert's 2027 review lists aftersales coverage that 'lags behind rivals' as a con",
+    "Every grade costs at least $76,000 more than the $91,661 fuel-efficient LCT threshold, and that threshold is also the BEV FBT exemption ceiling, so LCT applies and a novated lease gets no FBT exemption. The options list also adds up quickly: CarsGuide's dislikes include 'an expensive list of options', and Chasing Cars calls the base equipment limited",
+    "The Coupé gives up 247L of boot (534L against 781L) for $5,800 more on the base car. As standard it has two individual rear seats, and the 2+1 bench is a configurator option",
+    "Real-world efficiency is unproven. Chasing Cars recorded about 17kWh/100km driving gently but about 25kWh/100km driven hard (roughly 430km of range)"
+  ],
+  "sources": [
+    "https://www.carexpert.com.au/car-reviews/2027-porsche-cayenne-electric-review",
+    "https://www.carexpert.com.au/car-news/2026-porsche-cayenne-electric-gets-642km-range-and-more-pace-than-a-911-gt3-rs",
+    "https://www.chasingcars.com.au/reviews/large-suvs/porsche-cayenne-electric-2026-review/",
+    "https://www.carsguide.com.au/ev/porsche-cayenne-electric-102716",
+    "https://www.carsguide.com.au/ev/porsche-cayenne-s-electric-102717",
+    "https://www.goauto.com.au/amp/97973/porsche-cayenne-electric-priced-for-oz.html",
+    "https://newsroom.porsche.com/en_AU/2026/products/porsche-the-new-cayenne-s-electric-41872.html",
+    "https://newsroom.porsche.com/en_AU/2026/products/porsche-the-new-cayenne-coupe-electric-42224.html",
+    "https://newsroom.porsche.com/en_AU/2026/products/product-highlights--the-new-cayenne-electric-and-cayenne-coupé-electric-–-an-electric-milestone-with-porsche-dna-43426.html",
+    "https://www.porsche.com/australia/models/cayenne/cayenne-models/",
+    "https://www.porsche.com/australia/models/cayenne/cayenne-electric-models/cayenne-electric/",
+    "https://www.porsche.com/australia/models/cayenne/cayenne-electric-models/cayenne-s-electric/",
+    "https://www.porsche.com/australia/models/cayenne/cayenne-coupe-electric-models/cayenne-coupe-electric/",
+    "https://www.porsche.com/australia/models/cayenne/cayenne-coupe-electric-models/cayenne-s-coupe-electric/",
+    "https://www.porsche.com/international/models/cayenne/cayenne-electric-models/cayenne-electric/",
+    "https://configurator.porsche.com/en-AU/mode/model/X1AAA1"
+  ],
+  "sourcedAt": "2026-11-29"
+}

@@ -1,0 +1,176 @@
+{
+  "familyId": "polestar-5",
+  "researchedAt": "2026-11-29",
+  "mode": "new",
+  "variants": {
+    "polestar-5-dual-motor": {
+      "bootLitresSeatsUp": {
+        "value": 365,
+        "basis": "sourced",
+        "url": "https://www.polestar.com/au/polestar-5/specifications/",
+        "note": "Polestar AU spec '365 litres, including 52 litres under floor' (convention matches polestar-3/4, which include underfloor); measurement height unlabelled. CarExpert review quotes 313 L, i.e. excluding the underfloor. 62 L frunk not added."
+      },
+      "bootLitresSeatsDown": {
+        "value": 1128,
+        "basis": "sourced",
+        "url": "https://www.polestar.com/au/polestar-5/specifications/",
+        "note": "Polestar AU spec '1,128 litres, including 52 litres under floor'; height unlabelled, possibly to the roof. EV Database same; CarExpert 1,076 L excludes underfloor."
+      },
+      "seats": {
+        "value": 5,
+        "basis": "sourced",
+        "url": "https://www.carexpert.com.au/car-reviews/2027-polestar-5-performance-review",
+        "note": "CarExpert '4+1-seat layout'; CarsGuide confirms standard 4+1 with a middle position. EV Database lists 4 (counts adults); maximum seating is 5."
+      },
+      "towKg": {
+        "value": 1800,
+        "basis": "sourced",
+        "url": "https://carexpert.com.au/car-reviews/2026-polestar-5-review-quick-drive",
+        "note": "CarExpert quick drive '1,800kg braked'; Polestar AU spec 'Towing power 1800 kg' (unlabelled); EV Database braked 1800. Towbar is an option."
+      },
+      "warrantyYears": {
+        "value": 5,
+        "basis": "sourced",
+        "url": "https://www.polestar.com/au/polestar-5/specifications/",
+        "note": "Polestar AU spec '5-year vehicle warranty'; CarExpert review says unlimited km. Battery 8 years/160,000 km."
+      },
+      "insuranceAnnual": {
+        "value": 4100,
+        "basis": "judged",
+        "note": "Judged. Anchored to audi-a5-phev-rs5-sedan ($179,827, 4100) and between bmw-i5-edrive40-m-sport ($155,900, 3300) and lotus-emeya-600 ($189,990, 4600); loaded above the i5 for 550 kW output and low-volume parts; sits above polestar-3-performance ($146,700, 3600)."
+      },
+      "depreciationCurve": {
+        "value": [
+          1,
+          0.66,
+          0.55,
+          0.46,
+          0.39,
+          0.33
+        ],
+        "basis": "judged",
+        "note": "Polestar brand curve, identical to polestar-3 and polestar-4 rows (one convention per brand). Evidence for soft residuals: repeated Polestar AU price cuts in 2026, thin local volume; CarExpert (21 Oct 2026) reports no pre-orders at all for the Dual Motor and Polestar 'isn't expecting significant sales'. Not as steep as the Lotus curve (lotus-emeya) because Polestar has a broader AU network and volume base. No used-market data exists yet for this model."
+      },
+      "availability": {
+        "basis": "sourced",
+        "url": "https://www.polestar.com/au/configure/polestar-5/",
+        "note": "AU configurator lists 'Dual motor (Launch edition)' with state drive-away pricing and 'Estimated April to May 2027' delivery, same configurator structure as polestar-3/4; CarExpert 21 Oct 2026 confirms the two-grade range unchanged."
+      },
+      "listPrice": {
+        "value": 171100,
+        "basis": "sourced",
+        "url": "https://www.carexpert.com.au/car-reviews/2027-polestar-5-performance-review",
+        "note": "CarExpert review 21 Oct 2026 'priced from $171,100 before on-road costs'; CarExpert news 21 Oct 2026 same, Polestar says no price change planned; CarsGuide 21 Oct 2026 MSRP $171,100 before on-roads (its body text typo $171,000). Configurator shows only state drive-away (not machine-readable). CarExpert quick drive gives $186,249 drive-away VIC vs app's computed $179,245: higher, so genuine drive-away (includes Polestar delivery/other charges)."
+      },
+      "batteryKwh": {
+        "value": 106,
+        "basis": "sourced",
+        "url": "https://ev-database.org/car/3298/Polestar-5-Dual-Motor",
+        "note": "usable 106.0, gross 112.0 on the same page; CarExpert pricing article '112kWh gross, 106kWh usable'; Polestar AU spec '112 kWh' unlabelled (gross)."
+      },
+      "rangeKm": {
+        "value": 678,
+        "basis": "sourced",
+        "standard": "WLTP",
+        "url": "https://www.polestar.com/au/polestar-5/specifications/",
+        "note": "Polestar AU spec WLTP 678 km; EV Database WLTP TEL 678 / TEH 654. AU grade ships on 20-inch Aero wheels (standard), the best-case fitment; optional 21-inch wheels reduce range toward 654."
+      },
+      "consumptionKwhPer100km": {
+        "value": 17.8,
+        "basis": "sourced",
+        "url": "https://www.polestar.com/au/polestar-5/specifications/",
+        "note": "Polestar AU spec WLTP band 17.8-18.3 kWh/100km; low end matches the 678 km TEL figure (EV Database TEL rated 176 Wh/km). Includes charging losses, hence above 106/678 = 15.6 (14% gap, within tolerance)."
+      }
+    },
+    "polestar-5-performance": {
+      "bootLitresSeatsUp": {
+        "value": 365,
+        "basis": "sourced",
+        "url": "https://www.polestar.com/au/polestar-5/specifications/",
+        "note": "Polestar AU spec '365 litres, including 52 litres under floor' (convention matches polestar-3/4, which include underfloor); measurement height unlabelled. CarExpert review quotes 313 L, i.e. excluding the underfloor. 62 L frunk not added."
+      },
+      "bootLitresSeatsDown": {
+        "value": 1128,
+        "basis": "sourced",
+        "url": "https://www.polestar.com/au/polestar-5/specifications/",
+        "note": "Polestar AU spec '1,128 litres, including 52 litres under floor'; height unlabelled, possibly to the roof. EV Database same; CarExpert 1,076 L excludes underfloor."
+      },
+      "seats": {
+        "value": 5,
+        "basis": "sourced",
+        "url": "https://www.carexpert.com.au/car-reviews/2027-polestar-5-performance-review",
+        "note": "CarExpert '4+1-seat layout'; CarsGuide confirms standard 4+1 with a middle position. EV Database lists 4 (counts adults); maximum seating is 5."
+      },
+      "towKg": {
+        "value": 1800,
+        "basis": "sourced",
+        "url": "https://carexpert.com.au/car-reviews/2026-polestar-5-review-quick-drive",
+        "note": "CarExpert quick drive '1,800kg braked'; Polestar AU spec 'Towing power 1800 kg' (unlabelled); EV Database braked 1800. Towbar is an option."
+      },
+      "warrantyYears": {
+        "value": 5,
+        "basis": "sourced",
+        "url": "https://www.polestar.com/au/polestar-5/specifications/",
+        "note": "Polestar AU spec '5-year vehicle warranty'; CarExpert review says unlimited km. Battery 8 years/160,000 km."
+      },
+      "insuranceAnnual": {
+        "value": 4600,
+        "basis": "judged",
+        "note": "Judged. Matched to lotus-emeya-600 ($189,990, 4600, 450 kW sedan); just above bmw-i5-m60-xdrive ($215,900, 4500) on account of 650 kW output, 21-inch wheels and low-volume parts."
+      },
+      "depreciationCurve": {
+        "value": [
+          1,
+          0.66,
+          0.55,
+          0.46,
+          0.39,
+          0.33
+        ],
+        "basis": "judged",
+        "note": "Polestar brand curve, identical to polestar-3 and polestar-4 rows (one convention per brand). Evidence for soft residuals: repeated Polestar AU price cuts in 2026, thin local volume; CarExpert (21 Oct 2026) reports no pre-orders at all for the Dual Motor and Polestar 'isn't expecting significant sales'. Not as steep as the Lotus curve (lotus-emeya) because Polestar has a broader AU network and volume base. No used-market data exists yet for this model."
+      },
+      "availability": {
+        "basis": "sourced",
+        "url": "https://www.polestar.com/au/configure/polestar-5/",
+        "note": "AU configurator lists 'Performance (Launch edition)' with state drive-away pricing and 'Estimated April to May 2027' delivery; CarExpert 21 Oct 2026 says all pre-orders so far are for the Performance."
+      },
+      "listPrice": {
+        "value": 193100,
+        "basis": "sourced",
+        "url": "https://www.carexpert.com.au/car-reviews/2027-polestar-5-performance-review",
+        "note": "CarExpert review 21 Oct 2026 'available from $193,100 before on-roads'; CarExpert news 21 Oct 2026 and CarsGuide 21 Oct 2026 (MSRP before on-road costs) agree; unchanged since the Sept 2025 announcement (CarExpert pricing article). Configurator shows state drive-away only."
+      },
+      "batteryKwh": {
+        "value": 106,
+        "basis": "sourced",
+        "url": "https://ev-database.org/car/3299/Polestar-5-Performance",
+        "note": "usable 106.0, gross 112.0 on the same page; CarExpert pricing article same."
+      },
+      "rangeKm": {
+        "value": 558,
+        "basis": "sourced",
+        "standard": "WLTP",
+        "url": "https://www.polestar.com/au/polestar-5/specifications/",
+        "note": "Polestar AU spec WLTP 558 km; EV Database TEL 565 / TEH 558. AU site quotes the 558 figure; Performance ships on 21-inch wheels with 22-inch optional."
+      },
+      "consumptionKwhPer100km": {
+        "value": 21.2,
+        "basis": "sourced",
+        "url": "https://www.polestar.com/au/polestar-5/specifications/",
+        "note": "Polestar AU spec WLTP 21.2 kWh/100km; EV Database TEH rated 212 Wh/km pairs with 558 km. 106/558 = 19.0 (12% gap, charging losses)."
+      }
+    }
+  },
+  "lowConfidence": [
+    "polestar-5-dual-motor.depreciationCurve: Polestar brand curve applied to a $171k low-volume GT with no used data; the Dual Motor had zero pre-orders by Oct 2026, so it may depreciate faster (Lotus-like)",
+    "polestar-5-performance.depreciationCurve: as above, brand curve with no model-specific evidence",
+    "polestar-5-dual-motor.insuranceAnnual: judged, no quote; anchored to RS5 sedan and lotus-emeya-600",
+    "polestar-5-performance.insuranceAnnual: judged, no quote; anchored to lotus-emeya-600 and bmw-i5-m60",
+    "polestar-5-dual-motor.listPrice: configurator shows only drive-away and could not be read; list price rests on CarExpert and CarsGuide 21 Oct 2026 saying 'before on-road costs', not a manufacturer page",
+    "polestar-5-performance.listPrice: same as Dual Motor",
+    "polestar-5-dual-motor.bootLitresSeatsDown: Polestar folded figure is unlabelled and probably to the roof, overstating against the cargo-cover convention",
+    "polestar-5-performance.bootLitresSeatsDown: same",
+    "polestar-5-dual-motor.seats: 5 per the 4+1 layout; the middle seat is narrow and EV Database lists 4"
+  ]
+}

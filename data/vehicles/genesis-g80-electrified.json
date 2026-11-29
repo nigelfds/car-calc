@@ -1,0 +1,22 @@
+[
+  {
+    "id": "genesis-g80-electrified-signature-awd",
+    "familyId": "genesis-g80-electrified",
+    "make": "Genesis",
+    "model": "Electrified G80",
+    "variant": "Signature AWD",
+    "bodyType": "Sedan",
+    "listPrice": 156418,
+    "batteryKwh": 90,
+    "rangeKm": 570,
+    "consumptionKwhPer100km": 18.1,
+    "bootLitresSeatsUp": 334,
+    "bootLitresSeatsDown": 334,
+    "seats": 5,
+    "towKg": 0,
+    "warrantyYears": 5,
+    "insuranceAnnual": 3300,
+    "depreciationCurve": [1, 0.64, 0.52, 0.43, 0.36, 0.3],
+    "sourcedAt": "2026-11-29"
+  }
+]

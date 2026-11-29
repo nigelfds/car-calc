@@ -1,0 +1,29 @@
+[
+  {
+    "id": "mercedes-eqs-400",
+    "familyId": "mercedes-eqs",
+    "make": "Mercedes-Benz",
+    "model": "EQS",
+    "variant": "400",
+    "bodyType": "Sedan",
+    "listPrice": 184900,
+    "batteryKwh": 112,
+    "rangeKm": 810,
+    "consumptionKwhPer100km": 15.7,
+    "bootLitresSeatsUp": 610,
+    "bootLitresSeatsDown": 1690,
+    "seats": 5,
+    "towKg": 1600,
+    "warrantyYears": 5,
+    "insuranceAnnual": 3900,
+    "depreciationCurve": [
+      1,
+      0.7,
+      0.58,
+      0.49,
+      0.42,
+      0.36
+    ],
+    "sourcedAt": "2026-11-29"
+  }
+]

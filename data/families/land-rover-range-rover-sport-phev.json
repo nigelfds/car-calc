@@ -1,0 +1,33 @@
+{
+  "id": "land-rover-range-rover-sport-phev",
+  "summary": "Australia gets one plug-in Range Rover Sport, the 339kW P460e six-cylinder hybrid, in Dynamic HSE and Autobiography trims; the more powerful P550e sold overseas is not offered here for MY27. Reviewers rate it the most convincing powertrain in the range: a 31.8kWh usable battery gives about 118km of WLTP electric running, enough for most Melbourne weeks without starting the engine, inside one of the most comfortable and refined cabins in the class. The case against is price and plug-in compromise: at $188,500 and $211,900 before on-road costs it is far past every tax threshold, it tows 500kg less than the diesels, and once the battery is flat it burns fuel like the 2.7-tonne car it is.",
+  "pros": [
+    "About 118km of WLTP electric range from a 31.8kWh usable battery (Land Rover AU quotes 126km on the local test), more than double the land-rover-defender-phev's 48km and well clear of the Porsche Cayenne E-Hybrid's 76km, so a nightly charge covers most commuting on electricity alone.",
+    "50kW DC fast charging (0-80 per cent in about 40 minutes on Land Rover's figures) is rare in a plug-in hybrid, so a top-up on a road trip takes a coffee stop rather than an evening.",
+    "Passes both Australian tax tests: 37g/km CO2 on the AU label is well inside Victoria's 120g/km green-car duty line, and the 1.7L/100km combined label clears the 3.5L/100km fuel-efficient LCT test, lifting the threshold from $80,809 to $91,661.",
+    "CarsGuide scores it 7.8/10 for refinement, efficiency and practicality, and its servicing averages $780 a visit on the five-year $3,900 plan, against $1,135 for the Porsche Cayenne S E-Hybrid.",
+    "Five-year unlimited-kilometre vehicle warranty plus six years or 100,000km on the hybrid battery, against Porsche's three-year term."
+  ],
+  "cons": [
+    "With the battery depleted ADAC records 9.3L/100km on the WLTP charge-sustaining test, and CarsGuide averaged 6.1L/100km in mostly hybrid driving against a 1.6-1.7L/100km label, so without home charging the economics fall apart.",
+    "Braked towing drops to 3,000kg against 3,500kg for the diesel and V8 Range Rover Sports, and the PHEV weighs 2,666kg unladen (DIN, Land Rover UK), which shows in the battery-depleted fuel use.",
+    "The boot is modest for the car's size: CarExpert measures about 450 litres to the cargo cover (Land Rover quotes 647 litres VDA to the roof), and there is no seven-seat option.",
+    "At $188,500 and $211,900 before on-road costs it is more than double the $91,661 fuel-efficient LCT threshold and the $75,000 cap in the 2027 FBT phase-down, and CarsGuide calls the value proposition only 'okay' against the Cayenne S E-Hybrid, BMW X5 M60i and AMG GLE53.",
+    "Fussy touchscreen multimedia with no physical ventilation controls, and Land Rover's reliability reputation, are recurring complaints in reviews."
+  ],
+  "sources": [
+    "https://www.rangerover.com/en-au/range-rover-sport/models-and-specifications.html",
+    "https://www.rangerover.com/en-au/range-rover-sport/index.html",
+    "https://www.carsguide.com.au/land-rover/range-rover-sport/price/2027",
+    "https://www.carexpert.com.au/land-rover/range-rover-sport/2027-dynamic-hse-3l-suv-4x4-electric-jsfomfag20260501",
+    "https://www.carexpert.com.au/land-rover/range-rover-sport/2027-autobiography-3l-suv-4x4-electric-jsgakaag20260501",
+    "https://www.carexpert.com.au/land-rover/range-rover-sport/2027/price-and-specs",
+    "https://www.carsguide.com.au/luxury/range-rover-sport-p460e-dynamic-hse-102063",
+    "https://www.carexpert.com.au/car-reviews/2023-range-rover-sport-review",
+    "https://landrover.co.uk/l461-wltp",
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/land-rover/range-rover-sport/iii/350785/",
+    "https://www.autoexpress.co.uk/land-rover/range-rover-sport/practicality",
+    "https://www.sro.vic.gov.au/vehicles-and-car-parks/motor-vehicle-duty/understanding-motor-vehicle-duty"
+  ],
+  "sourcedAt": "2026-11-29"
+}

@@ -1,0 +1,29 @@
+[
+  {
+    "id": "audi-e-tron-gt-s",
+    "familyId": "audi-e-tron-gt",
+    "make": "Audi",
+    "model": "e-tron GT",
+    "variant": "S e-tron GT",
+    "bodyType": "Sedan",
+    "listPrice": 209083,
+    "batteryKwh": 97,
+    "rangeKm": 558,
+    "consumptionKwhPer100km": 19.9,
+    "bootLitresSeatsUp": 405,
+    "bootLitresSeatsDown": 710,
+    "seats": 5,
+    "towKg": 0,
+    "warrantyYears": 5,
+    "insuranceAnnual": 4500,
+    "depreciationCurve": [
+      1,
+      0.67,
+      0.55,
+      0.46,
+      0.39,
+      0.33
+    ],
+    "sourcedAt": "2026-11-29"
+  }
+]

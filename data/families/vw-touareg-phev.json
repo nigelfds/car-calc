@@ -1,0 +1,28 @@
+{
+  "id": "vw-touareg-phev",
+  "summary": "The Touareg R eHybrid is Volkswagen's flagship and only large plug-in SUV here: a 340kW V6 plug-in hybrid with 3,500kg towing, sold as a single grade at $139,990 before on-road costs. It is now a run-out car: production ended in early 2026, factory order books closed in March, and Volkswagen Australia expects remaining MY26 stock (with Final Edition trim) to be gone around the end of 2026, with no direct replacement announced. Australian reviewers rate its pace, handling and towing for the price below a Porsche Cayenne E-Hybrid on the same platform, but agree its small battery makes it a performance SUV that happens to plug in rather than an economical one.",
+  "pros": [
+    "340kW and 700Nm with 0-100km/h in 5.1 seconds from the same V6 plug-in hybrid platform as the Porsche Cayenne E-Hybrid, for about $25,000 less than the Cayenne's $164,800 before on-road costs",
+    "3,500kg braked towing on Volkswagen Australia's own towing table, a figure most plug-in SUVs cannot match (the Tayron eHybrid is rated at 1,800-2,000kg), though the downball limit is 220kg",
+    "Air suspension, 22-inch wheels, Matrix LED headlights, head-up display and a 15-inch screen are standard on the single grade; Chasing Cars found the ride and handling impressive for a 2.4-tonne SUV",
+    "Volkswagen's five-year unlimited-kilometre warranty is not tied to dealer servicing, and the high-voltage battery is covered separately for 8 years/160,000km"
+  ],
+  "cons": [
+    "A 14.3kWh usable battery gives only 46km of claimed electric range in current certification (51km on the older figure), and Chasing Cars managed 43km at 33kWh/100km, so most Melbourne buyers will be running the V6 most of the time",
+    "Once the battery is flat it is a 2.4-tonne petrol V6: WLTP rates it at 9.4L/100km battery-empty and Chasing Cars saw about 10L/100km, so the running-cost case depends entirely on daily home charging",
+    "Its 5.7L/100km, 130g/km Australian label misses both the 3.5L/100km fuel-efficient LCT test and Victoria's 120g/km green car test, so it pays luxury car tax from the $80,809 threshold and stamp duty at the $14 per $200 tier rather than the green rate",
+    "The battery costs boot space: about 665 litres with the pack fitted against 810 litres for the diesel Touareg, and there is no spare wheel",
+    "It is in run-out with no successor named, so buyers are choosing from remaining dealer stock only, and a discontinued flagship carries resale and parts-support uncertainty"
+  ],
+  "sources": [
+    "https://www.volkswagen.com.au/en/models/touareg-r.html",
+    "https://www.volkswagen.com.au/content/dam/onehub_pkw/importers/au/pdfs/showroom-brochures-live/Touareg-MY26-Brochure.pdf",
+    "https://www.carexpert.com.au/volkswagen/touareg/2026-r-3l-suv-4x4-electric-jsfwsmka20260701",
+    "https://www.carexpert.com.au/car-news/volkswagen-australia-looking-to-fill-touaregs-halo-role-in-local-lineup",
+    "https://www.carexpert.com.au/car-reviews/2024-volkswagen-touareg-r-review",
+    "https://chasingcars.com.au/reviews/large-suvs/volkswagen-touareg-r-2024-review",
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/touareg/iii-facelift/345206/",
+    "https://www.sro.vic.gov.au/vehicles-and-car-parks/motor-vehicle-duty/understanding-motor-vehicle-duty"
+  ],
+  "sourcedAt": "2026-11-29"
+}
