@@ -277,3 +277,32 @@ test('the benched car contributes no header image on mobile', () => {
   const head = root.targets['compare-table'].innerHTML.split('<tbody')[0];
   assert.doesNotMatch(head, /sl6\.webp/);
 });
+
+test('renderCompareCosts lists novated per month first and bolds the lowest', async () => {
+  const { renderCompareCosts } = await import('./compare-tab.js');
+  const target = { innerHTML: '' };
+  const root = { querySelector: sel => (sel === '#compare-costs' ? target : null) };
+  const card = (make, novated, loan, driveAway, over = false) => ({
+    make, model: 'X', novatedOverBudget: over,
+    costs: { novated: { monthlyCost: novated }, loan: { monthlyCost: loan }, upfront: { detail: { driveAway } } }
+  });
+  renderCompareCosts(root, { cards: [card('Tesla', 943, 1653, 65000, true), card('Kia', 873, 1532, 62000)], monthlyBudget: 900 });
+  const html = target.innerHTML;
+  assert.ok(html.indexOf('Novated lease, per month') < html.indexOf('Car loan, per month'));
+  assert.match(html, /\$943<span class="compare-costs__over">over budget/);
+  assert.match(html, /class="is-best">\$873/);
+  assert.match(html, /\$900 monthly budget/);
+});
+
+test('renderCompareCosts labels example figures and empties without costs', async () => {
+  const { renderCompareCosts } = await import('./compare-tab.js');
+  const target = { innerHTML: 'old' };
+  const root = { querySelector: () => target };
+  renderCompareCosts(root, { cards: [{ make: 'A', model: 'B', costs: null }], monthlyBudget: 900 });
+  assert.equal(target.innerHTML, '');
+  renderCompareCosts(root, {
+    cards: [{ make: 'A', model: 'B', costs: { novated: { monthlyCost: 1 }, loan: { monthlyCost: 2 }, upfront: { detail: { driveAway: 3 } } } }],
+    monthlyBudget: 900, isExample: true
+  });
+  assert.match(target.innerHTML, /Example figures/);
+});

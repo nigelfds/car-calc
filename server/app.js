@@ -65,8 +65,8 @@ export function renderSite() {
     .map(path => `  <link rel="modulepreload" href="${path}" />`)
     .join('\n');
   const indexHtml = readFileSync(join(publicDir, 'index.html'), 'utf8')
-    .replace('<p class="site-header__stats" id="dataset-stats"></p>',
-      `<p class="site-header__stats" id="dataset-stats">${statsLine}</p>`)
+    .replace('<p class="site-footer__stats" id="dataset-stats"></p>',
+      `<p class="site-footer__stats" id="dataset-stats">${statsLine}</p>`)
     .replace('</head>', `${preloads}\n</head>`);
 
   return { dataset, datasetBody, indexHtml };

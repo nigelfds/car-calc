@@ -313,6 +313,25 @@ function costTableMarkup(card) {
       </table>${balloonNote}`;
 }
 
+// The figure on the collapsed row: what the recommended way of paying costs a
+// month for this car, or the up-front price when cash wins. Falls back to the
+// lease when no winner is known, since that is the page's usual answer.
+const ROW_UNIT = { novated: '/mo lease', loan: '/mo loan' };
+
+function rowPriceMarkup(card) {
+  if (!card.costs) return '';
+  const option = card.winningOption && card.costs[card.winningOption]?.feasible
+    ? card.winningOption
+    : 'novated';
+  const entry = card.costs[option];
+  const [figure, unit] = option === 'upfront'
+    ? [money(entry.detail.driveAway), 'up front']
+    : [money(entry.monthlyCost), ROW_UNIT[option]];
+  const over = option === 'novated' && card.novatedOverBudget;
+  return `<span class="car-row__price"><strong>${figure}</strong><span${over ? ' class="cost-row__warn"' : ''}>${
+    over ? 'over budget' : unit}</span></span>`;
+}
+
 export function renderCards(root, cards, emptyMessage) {
   const target = root.querySelector('#car-list');
   if (!target) return;
@@ -341,24 +360,33 @@ export function renderCards(root, cards, emptyMessage) {
   // make, model AND variant — a superset of anything the alt could say — so a
   // non-empty alt would only make a screen reader announce the heading twice.
   // The photographer and licence go in title, and in full on the credits page.
+  // Each car is a compact row: photo, name and specs, and the one monthly
+  // figure for the recommended way of paying. The row is the <summary> of a
+  // <details>, so tapping it opens the full three-way costing in place
+  // rather than on a separate screen.
   target.innerHTML = cards.map(card => {
     return `
-    <article class="car-card${card.band ? ` car-card--${card.band}` : ''}" data-id="${escapeHtml(card.id)}">
-      ${card.image ? `
-      <figure class="car-figure">
-        <img src="${CAR_IMAGE_DIR}/${escapeHtml(card.image.file)}"
-             alt=""
-             title="${escapeHtml(`${card.image.author} · ${card.image.licence}`)}"
-             width="${IMAGE_DIMENSIONS.width}" height="${IMAGE_DIMENSIONS.height}" loading="lazy">
-      </figure>` : ''}
+    <details class="car-card${card.band ? ` car-card--${card.band}` : ''}" data-id="${escapeHtml(card.id)}">
+      <summary class="car-row">
+        ${card.image ? `
+        <figure class="car-figure">
+          <img src="${CAR_IMAGE_DIR}/${escapeHtml(card.image.file)}"
+               alt=""
+               title="${escapeHtml(`${card.image.author} · ${card.image.licence}`)}"
+               width="${IMAGE_DIMENSIONS.width}" height="${IMAGE_DIMENSIONS.height}" loading="lazy">
+        </figure>` : ''}
+        <span class="car-row__main">
+          ${card.bandLabel ? `<span class="car-card__band">${escapeHtml(card.bandLabel)}</span>` : ''}
+          <h3 class="car-row__name">${escapeHtml(card.make)} ${escapeHtml(card.model)} ${escapeHtml(card.variant ?? '')}</h3>
+          <span class="car-specs">${
+            card.powertrain === 'phev'
+              ? `${card.rangeKm} km electric, ${card.combinedRangeKm} km combined`
+              : `${card.rangeKm} km`
+          } &middot; ${card.bootLitresSeatsUp} L &middot; ${money(card.listPrice)}</span>
+        </span>
+        ${rowPriceMarkup(card)}
+      </summary>
       <div class="car-body">
-        ${card.bandLabel ? `<p class="car-card__band">${escapeHtml(card.bandLabel)}</p>` : ''}
-        <h3>${escapeHtml(card.make)} ${escapeHtml(card.model)} ${escapeHtml(card.variant ?? '')}</h3>
-        <p class="car-specs">${card.bootLitresSeatsUp}L boot &middot; ${
-          card.powertrain === 'phev'
-            ? `${card.rangeKm}km electric, ${card.combinedRangeKm}km combined`
-            : `${card.rangeKm}km range`
-        } &middot; ${money(card.listPrice)}</p>
         ${costTableMarkup(card)}
         ${card.phevIneligible ? `<p class="car-phev-note">Plug-in hybrids lost the FBT exemption on
           1 April 2025, so a novated lease costs far more than for an equivalent EV.</p>` : ''}
@@ -376,6 +404,6 @@ export function renderCards(root, cards, emptyMessage) {
           ${card.sources.length ? `<p class="sources">${card.sources.map(s => `<a href="${escapeHtml(s)}" target="_blank" rel="noopener">review</a>`).join(' &middot; ')}</p>` : ''}
         </details>` : ''}
       </div>
-    </article>`;
+    </details>`;
   }).join('');
 }

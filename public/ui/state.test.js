@@ -158,7 +158,7 @@ test('a gapped comparison keeps its slot positions through a round trip', () => 
 test('an unknown tab falls back to the default rather than routing nowhere', () => {
   const defaults = defaultState(rates);
   assert.equal(fromQueryString('?tab=nonsense', defaults).tab, 'find');
-  assert.deepEqual(TABS, ['find', 'compare']);
+  assert.deepEqual(TABS, ['find', 'browse', 'compare']);
 });
 
 // Fix 2: a compare link must carry none of the reader's income. Before this,
@@ -179,6 +179,12 @@ test('a compare-tab link omits a non-default salary, budget and every other Find
   assert.ok(!query.includes('monthlyBudget'));
   assert.ok(!query.includes('savings'));
   assert.ok(!query.includes('bodyTypes'));
+});
+
+test('an All cars link carries only the tab and the comparison, never income', () => {
+  const defaults = defaultState(rates);
+  const state = { ...defaults, tab: 'browse', compare: ['kia-ev5-air'], grossSalary: 187500 };
+  assert.equal(toQueryString(state, defaults), '?tab=browse&compare=kia-ev5-air');
 });
 
 test('a find-tab link still carries a non-default salary', () => {
