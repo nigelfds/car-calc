@@ -692,6 +692,13 @@
     "licence": "CC BY-SA 4.0",
     "note": "Cropped and resized."
   },
+  "mg-cyberster": {
+    "file": "mg-cyberster.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:MG_Cyberster_IAA_2023_1X7A0265.jpg",
+    "author": "Alexander-93",
+    "licence": "CC BY-SA 4.0",
+    "note": "Cropped and resized."
+  },
   "mg-hs-phev": {
     "file": "mg-hs-phev.webp",
     "source": "https://commons.wikimedia.org/wiki/File:MG_HS_(second_generation)_DSC_7229.jpg",
@@ -1034,5 +1041,12 @@
     "author": "Matti Blume",
     "licence": "CC BY-SA",
     "note": "Cropped and resized."
+  },
+  "skoda-superb-phev": {
+    "file": "skoda-superb-phev.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:%C5%A0koda_Superb_IV_Combi_Automesse_Ludwigsburg_2024_IMG_1479.jpg",
+    "author": "Alexander-93",
+    "licence": "CC BY-SA 4.0",
+    "note": "Cropped and resized. Chosen by hand 2026-11-29. Curator flagged an older Superb; this is the current B9 Combi."
   }
 }

@@ -103,6 +103,107 @@
         "basis": "judged",
         "note": "BYD brand convention used by most BYD rows (Dolphin, Sealion 6, Shark 6); heavy BYD discounting ($4,000 cashback to 21 Dec 2026) supports below-mainstream retention."
       }
+    },
+    "byd-seal-6-touring-premium": {
+      "availability": {
+        "basis": "sourced",
+        "url": "https://evdealergroup-byd.com.au/configurator/byd-seal-6-touring",
+        "note": "Researched 2026-11-29. BYD AU configurator (dealer-hosted, as for the sedan) lists one Touring variant, 'BYD SEAL 6 Touring Premium' (make BYD, model 'SEAL 6 Touring', variant Premium, body WAGON, fuelType PHEV, driveTrain Front, NVIC 0I1526). bydautomotive.com.au/seal-6-touring shows only the Premium, '1.5L plug-in hybrid engine'. No BEV Touring is sold here: the earlier sweep's 'Seal 6 EV Touring' label was wrong. CarExpert's launch article confirms Sedan Essential only and Touring Premium only."
+      },
+      "listPrice": {
+        "value": 39990,
+        "basis": "sourced",
+        "url": "https://evdealergroup-byd.com.au/configurator/byd-seal-6-touring",
+        "note": "Configurator variant price 39990 with gst field 3635.45 (= 39990/11); drive-away computed separately after postcode. CarExpert (https://www.carexpert.com.au/car-news/2026-byd-seal-6-price-and-specs) says '$39,990 before on-road costs' in words; RACV Touring review gives $39,990 plus on-roads and $43,835.35 Vic private drive-away (above the app's $42,628 round-trip, so it is a genuine drive-away including dealer delivery, not a mislabelled list). $4,000 cashback to 21 Dec 2026 is a campaign, not in the list."
+      },
+      "batteryKwh": {
+        "value": 19,
+        "basis": "sourced",
+        "url": "https://bydautomotive.com.au/brochures/BYD-SEAL-6-TOURING-2026.pdf",
+        "note": "AU spec sheet 'Battery capacity (kWh) 19', unlabelled; BYD UK Touring Comfort (same pack, 352.0V nominal) 19; CarExpert spec page labels 19 kWh usable. No source gives gross and usable side by side."
+      },
+      "rangeKm": {
+        "value": 100,
+        "basis": "sourced",
+        "standard": "WLTP",
+        "url": "https://bydautomotive.com.au/brochures/BYD-SEAL-6-TOURING-2026.pdf",
+        "note": "AU spec sheet 'Electric range: WLTP Combined Cycle (km) 100' beside NEDC 125 (rejected). BYD UK Touring Comfort 62 miles = 99.8 km WLTP agrees."
+      },
+      "consumptionKwhPer100km": {
+        "value": 19.0,
+        "basis": "derived",
+        "note": "batteryKwh / rangeKm x 100 = 19 / 100 x 100 = 19.0. Not used: BYD UK 'Electric consumption combined 3.8 miles/kWh' (= 16.4 kWh/100km), treated as likely UF-weighted as on the sedan row."
+      },
+      "combinedRangeKm": {
+        "value": 1400,
+        "basis": "derived",
+        "note": "WLTP electric 100 km + 65 L / 5.0 L/100km x 100 (= 1300 km) = 1400 km. Tank 65 L from AU spec sheet and BYD UK. Cross-check: BYD UK WLTP 'Range - combined 839 miles' = 1350 km."
+      },
+      "fuelConsumptionL100km": {
+        "value": 5.0,
+        "basis": "sourced",
+        "url": "https://www.byd.com/material/byd-site/byd-uk/specifications/SEAL%206%20DM-i%20TOURING-1225-BPS-UK-V2-web.pdf",
+        "note": "Charge-sustaining WLTP: BYD UK Touring Comfort (19 kWh, 18in) 'Fuel Consumption - combined (mpg) 56.5' (listed with low/medium/high CS phases, separate from 166.2 mpg weighted) = 282.481/56.5 = 5.00 L/100km. Same method as the sedan row (UK Boost 4.4). Not used: AU spec sheet NEDC 'SoC insufficient' 4.1. RACV observed 5.48 L/100km over 996 km of Hume highway in hybrid mode. Ordering vs sedan (4.4, 1650 kg) and byd-sealion-6-essential (5.6, SUV) is consistent with mass (wagon 1800 kg)."
+      },
+      "isFuelEfficientForLct": {
+        "value": true,
+        "basis": "sourced",
+        "url": "https://bydautomotive.com.au/brochures/BYD-SEAL-6-TOURING-2026.pdf",
+        "note": "AU spec sheet combined fuel consumption 0.8 L/100km (SoC >= 25%), at or below 3.5. CarExpert spec page: 0.8 L/100km ADR 81/02."
+      },
+      "isGreenForVicDuty": {
+        "value": true,
+        "basis": "derived",
+        "url": "https://www.sro.vic.gov.au/vehicles-and-car-parks/motor-vehicle-duty/understanding-motor-vehicle-duty",
+        "note": "SRO: green cars are passenger cars with combined CO2 of 120 g/km or less. AU label 0.8 L/100km implies ~19 g/km; BYD UK Touring Comfort WLTP weighted CO2 38 g/km. Both well under 120."
+      },
+      "bootLitresSeatsUp": {
+        "value": 500,
+        "basis": "sourced",
+        "url": "https://www.byd.com/material/byd-site/byd-uk/specifications/SEAL%206%20DM-i%20TOURING-1225-BPS-UK-V2-web.pdf",
+        "note": "To-the-cover convention: BYD UK 'Boot Space - load height limited by rear seat headrest (L) 500' vs 'limited by head lining 675'. CarExpert spec page 500 L 'to the lower window'. AU spec sheet's 'Trunk capacity 670' and RACV's '670 litres to the ceiling' are to-the-roof figures and are not used."
+      },
+      "bootLitresSeatsDown": {
+        "value": 1535,
+        "basis": "sourced",
+        "url": "https://bydautomotive.com.au/brochures/BYD-SEAL-6-TOURING-2026.pdf",
+        "note": "AU spec sheet 'Trunk capacity with rear seats folded (L) 1,535'; BYD UK 1535. Measurement height not stated (convention asks belt line; may be to the roof)."
+      },
+      "seats": {
+        "value": 5,
+        "basis": "sourced",
+        "url": "https://bydautomotive.com.au/brochures/BYD-SEAL-6-TOURING-2026.pdf",
+        "note": "AU spec sheet 'Seating Capacity 5'."
+      },
+      "towKg": {
+        "value": 750,
+        "basis": "sourced",
+        "url": "https://www.carexpert.com.au/byd/seal-6/2026-premium-1-5l-station-wagon-fwd-electric-jskagaka20260407",
+        "note": "CarExpert spec page: 750 kg braked, 750 kg unbraked. BYD AU and UK sheets publish no towing figure (same gap as the sedan row)."
+      },
+      "warrantyYears": {
+        "value": 6,
+        "basis": "sourced",
+        "url": "https://bydautomotive.com.au/seal-6-touring",
+        "note": "BYD AU Seal 6 Touring page: vehicle 6 years or 150,000 km; traction battery 8 years or 160,000 km."
+      },
+      "insuranceAnnual": {
+        "value": 1400,
+        "basis": "judged",
+        "note": "Anchored between byd-seal-6-essential (1300 at $34,990) and byd-sealion-6-essential (1450 at $42,990); equal to byd-dolphin-premium (1400 at $36,990)."
+      },
+      "depreciationCurve": {
+        "value": [
+          1,
+          0.74,
+          0.63,
+          0.55,
+          0.48,
+          0.42
+        ],
+        "basis": "judged",
+        "note": "BYD brand convention shared with the sedan row, byd-seal and byd-sealion-6; $4,000 cashback to 21 Dec 2026 on this grade supports below-mainstream retention. No wagon resale data."
+      }
     }
   },
   "lowConfidence": [
@@ -112,6 +213,13 @@
     "byd-seal-6-essential.towKg: CarExpert database only; BYD AU and UK sheets publish no tow rating",
     "byd-seal-6-essential.fuelConsumptionL100km: UK WLTP 4.4 from the 135kW Boost tune (AU is 130kW); CarExpert saw 6.1 in real use; changed from held 5.0",
     "byd-seal-6-essential.insuranceAnnual: judged, anchored to Dolphin and Sealion 6 rows",
-    "byd-seal-6-essential.depreciationCurve: BYD brand convention, no Seal 6 resale data yet"
+    "byd-seal-6-essential.depreciationCurve: BYD brand convention, no Seal 6 resale data yet",
+    "byd-seal-6-touring-premium.towKg: CarExpert database only; BYD AU and UK sheets publish no tow rating",
+    "byd-seal-6-touring-premium.fuelConsumptionL100km: UK WLTP Comfort 5.0 (UK 18in car); AU NEDC sheet says 4.1, RACV observed 5.48 on the highway",
+    "byd-seal-6-touring-premium.bootLitresSeatsDown: 1535 measurement height unstated, may be to the roof",
+    "byd-seal-6-touring-premium.batteryKwh: 19 unlabelled on BYD sheets; only CarExpert's database calls it usable",
+    "byd-seal-6-touring-premium.consumptionKwhPer100km: derived from the unlabelled 19 kWh; BYD's 16.4 kWh/100km is likely UF-weighted",
+    "byd-seal-6-touring-premium.insuranceAnnual: judged, anchored to Seal 6 sedan, Dolphin Premium and Sealion 6 rows",
+    "byd-seal-6-touring-premium.depreciationCurve: BYD brand convention, no Seal 6 Touring resale data"
   ]
 }

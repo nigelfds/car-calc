@@ -21,7 +21,46 @@
     "towKg": 0,
     "warrantyYears": 5,
     "insuranceAnnual": 1750,
-    "depreciationCurve": [1, 0.68, 0.56, 0.47, 0.4, 0.34],
+    "depreciationCurve": [
+      1,
+      0.68,
+      0.56,
+      0.47,
+      0.4,
+      0.34
+    ],
     "sourcedAt": "2026-11-27"
+  },
+  {
+    "id": "cupra-leon-phev-sportstourer-vze",
+    "familyId": "cupra-leon-phev",
+    "make": "Cupra",
+    "model": "Leon",
+    "variant": "Sportstourer VZe",
+    "bodyType": "Wagon",
+    "powertrain": "phev",
+    "listPrice": 69990,
+    "batteryKwh": 19.7,
+    "rangeKm": 119,
+    "consumptionKwhPer100km": 16.6,
+    "combinedRangeKm": 846,
+    "fuelConsumptionL100km": 5.5,
+    "isFuelEfficientForLct": true,
+    "isGreenForVicDuty": true,
+    "bootLitresSeatsUp": 470,
+    "bootLitresSeatsDown": 1045,
+    "seats": 5,
+    "towKg": 1700,
+    "warrantyYears": 5,
+    "insuranceAnnual": 1950,
+    "depreciationCurve": [
+      1,
+      0.68,
+      0.56,
+      0.47,
+      0.4,
+      0.34
+    ],
+    "sourcedAt": "2026-11-29"
   }
 ]

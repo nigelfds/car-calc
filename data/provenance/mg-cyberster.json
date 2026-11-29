@@ -1,0 +1,172 @@
+{
+  "familyId": "mg-cyberster",
+  "researchedAt": "2026-11-29",
+  "mode": "new",
+  "variants": {
+    "mg-cyberster-rwd": {
+      "availability": {
+        "basis": "sourced",
+        "url": "https://www.mgmotor.com.au/configurator/cyberster?ref=website",
+        "note": "'CYBERSTER 77kWh RWD' live in the MG AU configurator with a price on 2026-11-29; two grades (RWD, AWD), matching CarExpert's pricing page and GoAuto's RWD launch report."
+      },
+      "listPrice": {
+        "value": 99900,
+        "basis": "sourced",
+        "url": "https://www.mgmotor.com.au/configurator/cyberster?ref=website",
+        "note": "MG configurator shows $99,900 '+ On-Road Costs' (in words), no strikethrough or campaign on 2026-11-29. GoAuto (2025-04-27): 'from $99,900 before on-road costs' at RWD launch; the RWD is an added grade, not a price cut."
+      },
+      "batteryKwh": {
+        "value": 74.4,
+        "basis": "sourced",
+        "url": "https://ev-database.org/car/2202/MG-Cyberster-Trophy",
+        "note": "usable 74.4 kWh; nominal 77.0 kWh on the same page, matching MG AU brochure 'Battery Capacity (kWh) 77' (nominal). Same pack in both grades."
+      },
+      "rangeKm": {
+        "value": 507,
+        "basis": "sourced",
+        "standard": "WLTP",
+        "url": "https://www.mgmotor.com.au/brochures/MG_CYBERSTER_2026_v2.pdf",
+        "note": "MG AU brochure 'Driving Range: WLTP Combined Cycle (km)' 507 (RWD, 19-inch wheels); brochure also lists NEDC 552, not used. Direction test: equal to EV Database WLTP (509 TEL / 507 TEH), so WLTP-derived; the lower TEH figure matches."
+      },
+      "consumptionKwhPer100km": {
+        "value": 16.7,
+        "basis": "sourced",
+        "url": "https://www.mgmotor.com.au/brochures/MG_CYBERSTER_2026_v2.pdf",
+        "note": "MG AU brochure 'Driving Efficiency (Wh/km)' 167, the WLTP rated figure incl. charging losses (EV Database WLTP TEL 167 Wh/km). batteryKwh / rangeKm x 100 = 14.7, within the 25% cross-check."
+      },
+      "bootLitresSeatsUp": {
+        "value": 249,
+        "basis": "sourced",
+        "url": "https://www.mgmotor.com.au/brochures/MG_CYBERSTER_2026_v2.pdf",
+        "note": "MG AU brochure 'Boot Volume (L) 249' for both grades; EV Database 249 L (frunk 0); Chasing Cars 249 L roof up or down. MG does not state the measurement method."
+      },
+      "bootLitresSeatsDown": {
+        "value": 249,
+        "basis": "derived",
+        "note": "Two-seater with no rear seats to fold: set equal to bootLitresSeatsUp (EV Database 'max 249 L'), the same convention as utes."
+      },
+      "seats": {
+        "value": 2,
+        "basis": "sourced",
+        "url": "https://ev-database.org/car/2202/MG-Cyberster-Trophy",
+        "note": "EV Database 'Seats 2 people'; MG AU brochure lists driver and passenger seats only."
+      },
+      "towKg": {
+        "value": 0,
+        "basis": "sourced",
+        "url": "https://www.carsguide.com.au/mg/cyberster/towing-capacity/2026",
+        "note": "CarsGuide lists 0kg braked for both 2026 grades; Choice lists 'No Towing' braked and unbraked; MG AU brochure has no towing row. A search snippet says CarExpert's 2WD database page lists 500kg (page not opened; it conflicts with CarExpert's own 4WD entries)."
+      },
+      "warrantyYears": {
+        "value": 7,
+        "basis": "sourced",
+        "url": "https://mgmotor.com.au/explore/warranty",
+        "note": "7 years/unlimited km standard; up to 10 years/250,000km only with every service at an authorised MG dealer (conditional, in pros). MG AU Cyberster brochure: '7 years unlimited as standard, plus a 3-year MG service-activated extension'. HV battery 7 years/150,000km."
+      },
+      "insuranceAnnual": {
+        "value": 2900,
+        "basis": "judged",
+        "note": "Anchored to ford-mustang-mach-e-gt ($98,490, 2,800) and kia-ev6-gt-awd ($99,865, 2,600); loaded by about $100-300 for a two-seat convertible sports car, low-volume parts and run-flat tyres at about $800-1,000 each (RACV)."
+      },
+      "depreciationCurve": {
+        "value": [
+          1,
+          0.78,
+          0.68,
+          0.6,
+          0.53,
+          0.47
+        ],
+        "basis": "judged",
+        "note": "MG mainstream default by owner decision 2026-11-26 (every MG row). Contrary evidence: the carsales indicative (EGC) guide for a 2025 Cyberster is $63,200-86,100 against $99,900-115,000 new (roughly 0.6-0.75 after about a year); only 19 sold to March 2025 (GoAuto); the RWD arrived $15,100 below the launch price within six months."
+      }
+    },
+    "mg-cyberster-awd": {
+      "availability": {
+        "basis": "sourced",
+        "url": "https://www.mgmotor.com.au/configurator/cyberster?ref=website",
+        "note": "'CYBERSTER 77kWh AWD' live in the MG AU configurator with a price on 2026-11-29; two grades (RWD, AWD), matching CarExpert's pricing page and GoAuto's RWD launch report."
+      },
+      "listPrice": {
+        "value": 115000,
+        "basis": "sourced",
+        "url": "https://www.mgmotor.com.au/configurator/cyberster?ref=website",
+        "note": "MG configurator shows $115,000 '+ On-Road Costs' (in words), no strikethrough or campaign on 2026-11-29. CarExpert launch review: $115,000 before on-road costs; unchanged since launch."
+      },
+      "batteryKwh": {
+        "value": 74.4,
+        "basis": "sourced",
+        "url": "https://ev-database.org/car/2203/MG-Cyberster-GT",
+        "note": "usable 74.4 kWh; nominal 77.0 kWh on the same page, matching MG AU brochure 'Battery Capacity (kWh) 77' (nominal). Same pack in both grades."
+      },
+      "rangeKm": {
+        "value": 443,
+        "basis": "sourced",
+        "standard": "WLTP",
+        "url": "https://www.mgmotor.com.au/brochures/MG_CYBERSTER_2026_v2.pdf",
+        "note": "MG AU brochure 'Driving Range: WLTP Combined Cycle (km)' 443 (AWD, 20-inch wheels); brochure also lists NEDC 500, not used. Direction test: equal to EV Database WLTP (444 TEL / 443 TEH), so WLTP-derived; the lower TEH figure matches."
+      },
+      "consumptionKwhPer100km": {
+        "value": 19.1,
+        "basis": "sourced",
+        "url": "https://www.mgmotor.com.au/brochures/MG_CYBERSTER_2026_v2.pdf",
+        "note": "MG AU brochure 'Driving Efficiency (Wh/km)' 191, the WLTP rated figure incl. charging losses (EV Database WLTP TEL 191 Wh/km). batteryKwh / rangeKm x 100 = 16.8, within the 25% cross-check. CarExpert quotes 19.1 claimed and measured 19.0 real-world."
+      },
+      "bootLitresSeatsUp": {
+        "value": 249,
+        "basis": "sourced",
+        "url": "https://www.mgmotor.com.au/brochures/MG_CYBERSTER_2026_v2.pdf",
+        "note": "MG AU brochure 'Boot Volume (L) 249' for both grades; EV Database 249 L (frunk 0); Chasing Cars 249 L roof up or down. MG does not state the measurement method."
+      },
+      "bootLitresSeatsDown": {
+        "value": 249,
+        "basis": "derived",
+        "note": "Two-seater with no rear seats to fold: set equal to bootLitresSeatsUp (EV Database 'max 249 L'), the same convention as utes."
+      },
+      "seats": {
+        "value": 2,
+        "basis": "sourced",
+        "url": "https://ev-database.org/car/2203/MG-Cyberster-GT",
+        "note": "EV Database 'Seats 2 people'; MG AU brochure lists driver and passenger seats only."
+      },
+      "towKg": {
+        "value": 0,
+        "basis": "sourced",
+        "url": "https://www.carsguide.com.au/mg/cyberster/towing-capacity/2026",
+        "note": "CarsGuide lists 0kg braked for both 2026 grades; Choice lists 'No Towing' braked and unbraked; MG AU brochure has no towing row. A search snippet says CarExpert's 2WD database page lists 500kg (page not opened; it conflicts with CarExpert's own 4WD entries)."
+      },
+      "warrantyYears": {
+        "value": 7,
+        "basis": "sourced",
+        "url": "https://mgmotor.com.au/explore/warranty",
+        "note": "7 years/unlimited km standard; up to 10 years/250,000km only with every service at an authorised MG dealer (conditional, in pros). MG AU Cyberster brochure: '7 years unlimited as standard, plus a 3-year MG service-activated extension'. HV battery 7 years/150,000km."
+      },
+      "insuranceAnnual": {
+        "value": 3300,
+        "basis": "judged",
+        "note": "Anchored to hyundai-ioniq-5-n / hyundai-ioniq-6-n ($115,000, 2,750) and tesla-model-3-performance ($80,900, 3,150, 3.1s); loaded for 375kW/3.2s in a two-seat convertible, low-volume parts and run-flat 20-inch tyres. Sits just above porsche-macan-electric-4 ($137,600, 3,200)."
+      },
+      "depreciationCurve": {
+        "value": [
+          1,
+          0.78,
+          0.68,
+          0.6,
+          0.53,
+          0.47
+        ],
+        "basis": "judged",
+        "note": "MG mainstream default by owner decision 2026-11-26 (every MG row). Contrary evidence: the carsales indicative (EGC) guide for a 2025 Cyberster is $63,200-86,100 against $99,900-115,000 new (roughly 0.6-0.75 after about a year); only 19 sold to March 2025 (GoAuto); the RWD arrived $15,100 below the launch price within six months."
+      }
+    }
+  },
+  "lowConfidence": [
+    "mg-cyberster-awd.depreciationCurve: MG mainstream default by owner rule; carsales EGC $63,200-86,100 for 2025 cars implies roughly 0.6-0.75 after a year against 0.78, and the AWD took the hit when the $99,900 RWD arrived",
+    "mg-cyberster-rwd.depreciationCurve: MG mainstream default by owner rule; same carsales evidence, and volume is tiny (19 sales to March 2025)",
+    "mg-cyberster-awd.insuranceAnnual: judged; no held two-seat convertible to anchor against, nearest are Ioniq 5 N and Tesla Model 3 Performance",
+    "mg-cyberster-rwd.insuranceAnnual: judged; no held two-seat convertible to anchor against, nearest are Mustang Mach-E GT and Kia EV6 GT",
+    "mg-cyberster-rwd.towKg: 0 from CarsGuide and Choice; MG publishes no towing figure and a search snippet says CarExpert's 2WD page shows 500kg",
+    "mg-cyberster-awd.towKg: 0 from CarsGuide and Choice; MG publishes no towing figure",
+    "mg-cyberster-rwd.bootLitresSeatsUp: MG's 249 L does not state the measurement method; a roadster boot has no cargo cover, so any difference should be small (applies to AWD too)"
+  ]
+}

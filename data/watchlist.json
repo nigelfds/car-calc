@@ -200,9 +200,9 @@
       "powertrain": "bev",
       "scope": "model",
       "status": "pre-launch",
-      "checkedAt": "2026-07-30",
-      "recheckAfter": "2026-11-26",
-      "note": "Wagon: out of scope even when it launches."
+      "checkedAt": "2026-11-29",
+      "recheckAfter": "2027-01-15",
+      "note": "BEV wagon, now in scope (bodyType Wagon). Register-interest only on zeekrlife.com/en-au as of 2026-11-29; no AU price. Three grades expected: RWD 75kWh LFP, Long Range RWD 100kWh, Performance AWD 100kWh. Deliveries Q1 2027. Press estimates $55-75k are not prices. Siblings: zeekr-7x, zeekr-x."
     },
     {
       "name": "Denza Z9 GT",
@@ -211,9 +211,9 @@
       "scope": "model",
       "status": "pre-launch",
       "familyId": "denza-z9-gt",
-      "checkedAt": "2026-07-30",
-      "recheckAfter": "2026-11-26",
-      "note": "Expected Q3 2026, $100k+. Shooting brake: confirm body type before researching."
+      "checkedAt": "2026-11-29",
+      "recheckAfter": "2027-03-01",
+      "note": "Electric shooting brake (bodyType Wagon), launch pushed to early 2027, no AU price (CarExpert). UK GBP105,000 suggests it may land near the $250,000 ceiling."
     },
     {
       "name": "Skoda Elroq Sportline 85",
@@ -400,16 +400,6 @@
       "note": "Emeya 900 (formerly R): $259,990 per CarExpert and CarsGuide, above the $250,000 schema ceiling."
     },
     {
-      "name": "MG Cyberster",
-      "make": "MG",
-      "powertrain": "bev",
-      "scope": "model",
-      "status": "unrepresentable",
-      "checkedAt": "2026-08-08",
-      "recheckAfter": "2027-07-01",
-      "note": "Two-seat roadster: no honest body type."
-    },
-    {
       "name": "Range Rover P460e, BMW XM Label, Porsche Cayenne Turbo E-Hybrid, Panamera E-Hybrids",
       "make": "various",
       "powertrain": "phev",
@@ -438,16 +428,6 @@
       "checkedAt": "2026-08-08",
       "recheckAfter": "2027-07-01",
       "note": "~12 km electric range, under the 30 km rangeKm floor."
-    },
-    {
-      "name": "Wagons: BMW i5 Touring, BYD Seal 6 EV Touring, Audi A5 Avant e-hybrid, Audi RS 5 Avant",
-      "make": "various",
-      "powertrain": "any",
-      "scope": "model",
-      "status": "out-of-scope",
-      "checkedAt": "2026-08-08",
-      "recheckAfter": "2027-07-01",
-      "note": "Wagons are excluded by decision. The Toyota bZ4X Touring (and its twin, the Subaru Trailseeker) are held as SUVs by owner decision 2026-11-26."
     },
     {
       "name": "Commercial vans and conversions",
@@ -1680,14 +1660,14 @@
     },
     {
       "checkedAt": "2026-11-29",
-      "name": "Porsche Taycan GTS, Turbo, Turbo S, Turbo GT",
+      "name": "Porsche Taycan GTS, Turbo, Turbo S, Turbo GT, Turbo Cross Turismo",
       "make": "Porsche",
       "powertrain": "bev",
       "scope": "variant",
       "status": "unrepresentable",
       "familyId": "porsche-taycan",
       "recheckAfter": "2027-07-01",
-      "note": "GTS $264,500, Turbo $307,500, Turbo S $374,200, Turbo GT $419,000 (CarsGuide 2027 MSRP): over the $250,000 ceiling. Cross Turismo (4 CT $204,100, 4S CT $229,800) excluded as wagons; Sport Turismo not sold in Australia."
+      "note": "GTS $264,500, Turbo $307,500, Turbo S $374,200, Turbo GT $419,000 (CarsGuide 2027 MSRP): over the $250,000 ceiling. Turbo Cross Turismo $321,000: over the ceiling. 4 CT and 4S CT now held as Wagon rows. Sport Turismo not sold in Australia."
     },
     {
       "checkedAt": "2026-11-29",
@@ -1776,6 +1756,37 @@
       "familyId": "land-rover-range-rover-sport-electric",
       "recheckAfter": "2027-04-01",
       "note": "Orders open, deliveries from March 2027. Confirm configurator price, AU-certified range and warranty once delivered."
+    },
+    {
+      "name": "Audi A6 allroad e-hybrid quattro",
+      "make": "Audi",
+      "powertrain": "phev",
+      "scope": "model",
+      "status": "pre-launch",
+      "checkedAt": "2026-11-29",
+      "recheckAfter": "2027-03-01",
+      "note": "Raised A6 Avant plug-in wagon (bodyType Wagon). $127,900 announced (EV Central), 270kW, up to 87km electric; deliveries 1H 2027. Research as a new family when orderable. Regular A6 Avant not confirmed for AU."
+    },
+    {
+      "name": "BMW M5 Touring",
+      "make": "BMW",
+      "powertrain": "phev",
+      "scope": "model",
+      "status": "unrepresentable",
+      "checkedAt": "2026-11-29",
+      "recheckAfter": "2027-07-01",
+      "note": "Plug-in V8 wagon at $263,900 (CarExpert): over the $250,000 ceiling."
+    },
+    {
+      "name": "Mercedes-Benz CLA 350 4MATIC Shooting Brake electric",
+      "make": "Mercedes-Benz",
+      "powertrain": "bev",
+      "scope": "variant",
+      "status": "backlog",
+      "familyId": "mercedes-cla-ev",
+      "checkedAt": "2026-11-29",
+      "recheckAfter": "2027-03-01",
+      "note": "Not offered at launch (CarExpert, RACV). Chasing Cars suggests about Q1 2027 at about $93k, unconfirmed. Add a Wagon row when priced."
     }
   ]
 }

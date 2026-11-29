@@ -1,15 +1,15 @@
 {
   "id": "mercedes-cla-ev",
-  "summary": "The battery-electric CLA sedan is the first car on Mercedes-Benz's MMA platform and, alongside the run-out EQA, the brand's entry point into electric motoring here, sold in two grades (the CLA Shooting Brake wagon is a separate body). Australian reviewers are near-unanimous that the efficiency and charging hardware are class-leading — an 800-volt system, 320kW DC peak and a 663km WLTP claim on the dual-motor grade — but split on the drive: CarExpert found it soft and 'a bit ordinary', Chasing Cars praised a polished ride and well-balanced handling, and both note the fastback roofline costs rear-seat headroom. It reads as a car chosen for range, charging speed and efficiency rather than driver engagement.",
+  "summary": "The battery-electric CLA is the first car on Mercedes-Benz's MMA platform and, alongside the run-out EQA, the brand's entry point into electric motoring here, sold as a sedan in two grades and, from orders opened 22 October 2026 (deliveries January 2027), as a single-grade CLA 200 Shooting Brake wagon. Australian reviewers are near-unanimous that the efficiency and charging hardware are class-leading — an 800-volt system, 320kW DC peak and a 663km WLTP claim on the dual-motor sedan — but split on the drive: CarExpert found it soft and 'a bit ordinary', Chasing Cars praised a polished ride and well-balanced handling, and both note the sedan's fastback roofline costs rear-seat headroom. It reads as a car chosen for range, charging speed and efficiency rather than driver engagement, with the Shooting Brake adding a 455-litre boot (1,290 litres folded) for $790 over the sedan.",
   "pros": [
     "The 350 4MATIC claims 663km WLTP, comfortably ahead of the BMW i4 eDrive35's 448km at similar money",
     "800-volt architecture peaks at 320kW DC, enough to add roughly 300km in about ten minutes — nothing else near this price charges as fast",
-    "The CLA 200 at $72,200 sits under the $75,000 cap that keeps the full FBT exemption from 1 April 2027; the 350 4MATIC at $91,300 clears the $91,661 LCT threshold by just $361 but loses the full exemption then",
+    "The CLA 200 sedan at $72,200 and CLA 200 Shooting Brake at $72,990 both sit under the $75,000 cap that keeps the full FBT exemption from 1 April 2027; the 350 4MATIC sedan at $91,300 clears the $91,661 LCT threshold by just $361 but loses the full exemption then",
     "Real-world efficiency matches the claims: Chasing Cars measured 13.4kWh/100km in the CLA 200 and 14.3kWh/100km in the 350 4MATIC, and CarExpert rated the ride 'almost pillow-like'",
-    "A 101-litre front boot supplements the 405-litre rear boot, and both grades are rated to tow braked (1500kg and 1800kg)"
+    "A 101-litre front boot supplements the rear boot (405 litres in the sedan, 455 litres rising to 1,290 litres in the Shooting Brake), and every grade is rated to tow braked (1500kg, or 1800kg for the 350 4MATIC)"
   ],
   "cons": [
-    "Rear headroom is tight for anyone over 1.8m and the high battery floor leaves thighs unsupported — the four-door-coupe roofline costs real space",
+    "In the sedan, rear headroom is tight for anyone over 1.8m and the high battery floor leaves thighs unsupported — the four-door-coupe roofline costs real space",
     "CarExpert's verdict is that it is 'a bit ordinary to drive', with muted steering feel and early understeer even in the 260kW 350 4MATIC",
     "The 800-volt-only design cannot use older 400V-limited DC chargers, including many Australian 50kW units, without the factory DC-DC converter",
     "Mercedes EV resale in Australia has been weak: the EQA and EQB needed repeated local price cuts, and run-out EQA stock is discounted well below list",
@@ -23,7 +23,11 @@
     "https://www.chasingcars.com.au/reviews/small-cars/mercedes-benz-cla-electric-2026-review/",
     "https://www.chasingcars.com.au/news/future-cars/mercedes-benz-cla-shooting-brake-2027-all-new-electric-and-hybrid-wagon-twins-hit-showrooms-priced-from-70800/",
     "https://ev-database.org/car/3370/Mercedes-Benz-CLA-200",
-    "https://ev-database.org/car/3140/Mercedes-Benz-CLA-350-4MATIC"
+    "https://ev-database.org/car/3140/Mercedes-Benz-CLA-350-4MATIC",
+    "https://www.carexpert.com.au/car-news/2027-mercedes-benz-cla-shooting-brake-price-and-specs-german-brand-returns-to-aussie-wagon-market",
+    "https://evcentral.com.au/fancy-an-electric-wagon-mercedes-benz-cla-shooting-brake-electric-priced-at-72990-for-australia-just-790-above-sedan/",
+    "https://www.racv.com.au/royalauto/transport/electric-vehicles/2027-mercedes-benz-cla-shooting-brake-price-specs-release-date.html",
+    "https://ev-database.org/car/3628/Mercedes-Benz-CLA-Shooting-Brake-200"
   ],
-  "sourcedAt": "2026-11-26"
+  "sourcedAt": "2026-11-29"
 }
