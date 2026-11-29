@@ -467,6 +467,8 @@ function boot(root, dataset) {
   // Models the reader has opened, so a rebuild (a + tap, a search) keeps
   // them open rather than snapping every row shut.
   const openFamilies = new Set();
+  // Which trim's full specs each open model is showing. Cheapest by default.
+  const specTrim = new Map();
 
   function fillBrowseDetail(familyId) {
     const target = root.querySelector(`[data-detail-for="${CSS.escape(familyId)}"]`);
@@ -479,7 +481,10 @@ function boot(root, dataset) {
       families.find(f => f.id === familyId) ?? null,
       {
         costFor: costContext ? v => cardModel(v, families, costContext).costs : () => null,
-        compare: normaliseCompare(state.compare)
+        compare: normaliseCompare(state.compare),
+        // The same rows the Compare tab builds, for one car at a time.
+        specsFor: v => comparisonRows([v], tables),
+        selectedId: specTrim.get(familyId) ?? null
       }
     );
   }
@@ -581,6 +586,14 @@ function boot(root, dataset) {
   }, true);
 
   root.querySelector('#browse-list')?.addEventListener('click', event => {
+    const specButton = event.target.closest?.('[data-spec-variant]');
+    if (specButton) {
+      const card = specButton.closest('.browse-card');
+      specTrim.set(card.dataset.family, specButton.dataset.specVariant);
+      fillBrowseDetail(card.dataset.family);
+      root.querySelector(`[data-spec-variant="${CSS.escape(specButton.dataset.specVariant)}"]`)?.focus();
+      return;
+    }
     const trim = event.target.closest?.('[data-compare-variant]');
     if (trim) {
       const id = trim.dataset.compareVariant;
