@@ -1,0 +1,6 @@
+# Everything is public. Leave dataset.json crawlable: Google renders the
+# calculator like a browser, and the car list needs that file to appear.
+User-agent: *
+Allow: /
+
+Sitemap: https://carcalc.fyi/sitemap.xml

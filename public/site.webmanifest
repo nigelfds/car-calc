@@ -1,0 +1,13 @@
+{
+  "name": "Car Calc: what's the best EV I could get?",
+  "short_name": "Car Calc",
+  "description": "Electric cars matched to your salary and budget, costed three ways for Victorian buyers.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#ffffff",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}

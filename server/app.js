@@ -12,6 +12,13 @@ import { escapeHtml } from '../public/ui/escape.js';
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const publicDir = join(root, 'public');
 const calcDir = join(root, 'calc');
+// The one address the site should be known by. index.html's canonical tag,
+// robots.txt and sitemap.xml all name it too.
+export const SITE_ORIGIN = 'https://carcalc.fyi';
+// Hosts that still serve this app but should send people (and Google) to
+// SITE_ORIGIN instead: the old Heroku address.
+const RETIRED_HOSTS = new Set(['carcalc.nig.fm']);
+
 const readJson = name => JSON.parse(readFileSync(join(root, 'data', name), 'utf8'));
 
 // Every module the browser will fetch for /ui/app.js, found by following its
@@ -76,11 +83,19 @@ export function createApp() {
   const { dataset, datasetBody, indexHtml } = renderSite();
 
   const app = express();
+  // A permanent redirect moves search rankings and old links over to the new
+  // domain. Path and query string are kept, so a shared link still lands on
+  // the same inputs.
+  app.use((req, res, next) => (RETIRED_HOSTS.has(req.hostname)
+    ? res.redirect(301, SITE_ORIGIN + req.originalUrl)
+    : next()));
   app.use(compression());
   app.use(express.json({ limit: '64kb' }));
   const sendIndex = (req, res) => res.type('html').send(indexHtml);
   app.get(['/', '/index.html'], sendIndex);
-  app.use(express.static(publicDir, { index: false }));
+  // extensions: /credits finds credits.html, matching Cloudflare, which
+  // serves every page without its .html.
+  app.use(express.static(publicDir, { index: false, extensions: ['html'] }));
   // ui/prompt-api.js imports calc/clamp.js directly by relative path (native ES
   // modules, no bundler) — the browser resolves that to /calc/clamp.js, so the
   // pure core needs to be reachable at that path too. Test files live
@@ -97,6 +112,9 @@ export function createApp() {
   app.get('/api/health', (req, res) => {
     res.json({ ok: true, vehicles: dataset.vehicles.length });
   });
+
+  // Anything else is a real 404 with the same page Cloudflare serves.
+  app.use((req, res) => res.status(404).sendFile(join(publicDir, '404.html')));
 
   // Catch-all error handler: log the real error server-side, but never leak
   // stack traces or internal details to the client (e.g. in production on Heroku).
