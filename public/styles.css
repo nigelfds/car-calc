@@ -3112,3 +3112,53 @@ input.switch:checked::after { transform: translateX(18px); }
    them, so the pill reads as one even shape. */
 .preset { align-items: center; line-height: 1.2; }
 .preset-row .preset { min-height: 32px; }
+
+/* ---- All cars: a model opens in place to show its trims ------------------ */
+.browse-item { position: relative; border-bottom: 1px solid var(--hairline); }
+.browse-item:last-child { border-bottom: 0; }
+.browse-item > .browse-add { position: absolute; top: 12px; right: 8px; }
+.browse-card > .browse-row {
+  border-bottom: 0;
+  padding-right: 60px;
+  list-style: none;
+  cursor: pointer;
+}
+.browse-card > .browse-row::-webkit-details-marker { display: none; }
+.browse-card > .browse-row:hover, .browse-card[open] > .browse-row { background: var(--paper); }
+.browse-row__meta, .browse-row__price { display: block; }
+.browse-detail {
+  padding: var(--space-3) var(--space-3) var(--space-4);
+  border-top: 1px solid var(--hairline);
+  background: var(--paper);
+  font-size: var(--text-sm);
+}
+.browse-detail__summary { margin: 0 0 var(--space-3); color: var(--ink-soft); line-height: 1.55; max-width: 72ch; }
+.browse-detail__scroll { overflow-x: auto; background: var(--paper-raised); border: 1px solid var(--hairline); border-radius: var(--radius-sm); }
+.browse-detail__table { width: 100%; border-collapse: collapse; font-size: var(--text-sm); }
+.browse-detail__table th, .browse-detail__table td { padding: 8px 10px; text-align: left; white-space: nowrap; border-top: 1px solid var(--hairline); }
+.browse-detail__table thead th { border-top: 0; font-size: 0.75rem; font-weight: 600; color: var(--ink-faint); }
+.browse-detail__table tbody th { font-weight: 600; white-space: normal; min-width: 9rem; }
+.browse-detail__table .browse-detail__lease { font-weight: 600; color: var(--accent); }
+.browse-detail__table thead .browse-detail__lease { color: var(--accent); }
+.browse-detail__act { text-align: right; }
+.browse-trim-add {
+  height: 30px;
+  padding: 0 10px;
+  border: 1px solid var(--accent);
+  border-radius: var(--radius-sm);
+  background: var(--paper-raised);
+  color: var(--accent);
+  font-size: 0.75rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+.browse-trim-add[aria-pressed="true"] { background: var(--accent); color: #fff; }
+.browse-trim-add:disabled { border-color: var(--border-input); color: var(--ink-faint); cursor: not-allowed; }
+.browse-detail__note { margin: var(--space-2) 0 0; font-size: 0.75rem; color: var(--ink-faint); }
+.browse-detail__review { margin-top: var(--space-3); }
+.browse-detail__review summary { cursor: pointer; color: var(--accent); font-weight: 600; }
+.browse-detail__review ul { margin: var(--space-2) 0 0; padding-left: 1.1em; color: var(--ink-soft); }
+@media (min-width: 900px) {
+  .browse-detail { padding: var(--space-3) var(--space-4) var(--space-4) 128px; }
+  .browse-item > .browse-add { top: 20px; right: 12px; }
+}

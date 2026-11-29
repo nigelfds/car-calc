@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { browseRows, toggleCompare, familyInCompare, renderBrowse, trayText, BROWSE_PAGE_SIZE } from './browse-tab.js';
+import { browseRows, toggleCompare, familyInCompare, renderBrowse, trayText, browseDetailMarkup, toggleVariantInCompare, firstSentence, BROWSE_PAGE_SIZE } from './browse-tab.js';
 
 const fleet = [
   { id: 'ev5-air', familyId: 'kia-ev5', make: 'Kia', model: 'EV5', variant: 'Air', bodyType: 'SUV', listPrice: 56000, rangeKm: 400 },
@@ -95,7 +95,7 @@ test('renderBrowse pages long lists and says how many match', () => {
   const rows = browseRows(many, []);
   renderBrowse(root, { rows: rows.slice(0, 44), total: 60 });
   const html = root.els['#browse-list'].innerHTML;
-  assert.equal((html.match(/class="browse-row"/g) ?? []).length, BROWSE_PAGE_SIZE);
+  assert.equal((html.match(/class="browse-card"/g) ?? []).length, BROWSE_PAGE_SIZE);
   assert.match(html, /Show 4 more/);
   assert.equal(root.els['#browse-stats'].textContent, '44 of 60 models');
   assert.equal(root.els['#compare-tray'].hidden, true);
@@ -105,4 +105,47 @@ test('renderBrowse says so when nothing matches', () => {
   const root = fakeRoot();
   renderBrowse(root, { rows: [], total: 4 });
   assert.match(root.els['#browse-list'].innerHTML, /No model matches/);
+});
+
+test('each model row opens in place, and its + sits outside the summary', () => {
+  const root = fakeRoot();
+  const rows = browseRows(fleet, families);
+  renderBrowse(root, { rows, total: rows.length });
+  const html = root.els['#browse-list'].innerHTML;
+  assert.match(html, /<details class="browse-card" data-family="kia-ev5">/);
+  assert.match(html, /<\/summary>\s*<div class="browse-detail" data-detail-for="kia-ev5"><\/div>/);
+  assert.match(html, /<\/details>\s*<button type="button" class="browse-add" data-add-family="kia-ev5"/);
+});
+
+test('the detail lists every trim cheapest first, with lease per month when costed', () => {
+  const ev5 = fleet.filter(v => v.familyId === 'kia-ev5').map(v => ({ ...v, bootLitresSeatsUp: 500 })).reverse();
+  const html = browseDetailMarkup(ev5, { summary: 'Roomy SUV.', pros: ['Big boot'], cons: [] }, {
+    costFor: v => ({ novated: { monthlyCost: v.listPrice / 70 } }),
+    compare: ['ev5-gt']
+  });
+  assert.ok(html.indexOf('Air') < html.indexOf('GT-Line'));
+  assert.match(html, /Roomy SUV\./);
+  assert.match(html, /Lease \/mo/);
+  assert.match(html, /\$800/);
+  assert.match(html, /data-compare-variant="ev5-gt"\s+aria-pressed="true">Added/);
+  assert.match(html, /What reviewers say/);
+});
+
+test('the detail leaves out the lease column with no costs', () => {
+  const html = browseDetailMarkup(fleet.slice(0, 1), null);
+  assert.doesNotMatch(html, /Lease \/mo/);
+});
+
+test('a trim Compare button adds or removes that exact trim', () => {
+  assert.deepEqual(toggleVariantInCompare(['dolphin'], 'ev5-gt'), ['dolphin', 'ev5-gt']);
+  assert.deepEqual(toggleVariantInCompare(['dolphin', 'ev5-gt'], 'ev5-gt'), ['dolphin']);
+  assert.deepEqual(toggleVariantInCompare(['a', 'b', 'c'], 'ev5-gt'), ['a', 'b', 'c']);
+});
+
+test('the detail opens with the first sentence of the review and keeps the rest behind a disclosure', () => {
+  assert.equal(firstSentence('From $50,040 before on-roads. Reviewers like it.'), 'From $50,040 before on-roads.');
+  assert.equal(firstSentence('No full stop here'), 'No full stop here');
+  const html = browseDetailMarkup(fleet.slice(0, 1).map(v => ({ ...v, bootLitresSeatsUp: 500 })), { summary: 'One. Two.' });
+  assert.match(html, /browse-detail__summary">One\.<\/p>/);
+  assert.match(html, /What reviewers say<\/summary>\s*<p>One\. Two\.<\/p>/);
 });

@@ -132,7 +132,7 @@ test('nextActiveId returns null for an empty list', () => {
 });
 
 // --- bindAutocomplete ----------------------------------------------------
-// bindAutocomplete delegates from #compare-panel and reads closest() off the
+// bindAutocomplete delegates from #panel-compare and reads closest() off the
 // event target, the same pattern as bindTabs (ui/tabs.js) — and ui/tabs.test.js
 // already stubs that pattern with a lightweight closest() that does a direct
 // selector check rather than walking a real ancestor chain. This is the same
@@ -190,7 +190,7 @@ function stubCompareRoot() {
     inputs,
     listboxes,
     querySelector(selector) {
-      if (selector === '#compare-panel') return panel;
+      if (selector === '#panel-compare') return panel;
       const inputMatch = selector.match(/^\[data-slot="(\d+)"\] \.compare-slot__input$/);
       if (inputMatch) return inputs[Number(inputMatch[1])];
       const listboxMatch = selector.match(/^#compare-listbox-(\d+)$/);
@@ -308,4 +308,14 @@ test('clicking a slot\'s clear button empties that slot without touching the oth
 test('bindAutocomplete does nothing when there is no compare panel in the DOM', () => {
   assert.doesNotThrow(() =>
     bindAutocomplete({ querySelector: () => null }, { getVehicles: () => fleet, onSelect: () => {} }));
+});
+
+// The 2026 redesign rewrote index.html and dropped #compare-panel, which
+// silently unbound every listener here: search on Compare stopped working with
+// no error. This pins the container to the real page.
+test('the compare panel bindAutocomplete delegates from exists in index.html', async () => {
+  const { readFileSync } = await import('node:fs');
+  const html = readFileSync(new URL('../index.html', import.meta.url), 'utf8');
+  assert.match(html, /id="panel-compare"/);
+  assert.match(html, /id="compare-slots"/);
 });

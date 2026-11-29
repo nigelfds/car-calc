@@ -25,7 +25,9 @@ import { renderSlots, renderComparison, renderBench, renderCompareCosts } from '
 import { renderNumbersSummary, bindNumbersSheet } from './numbers-sheet.js';
 import { bindHelpTips } from './help-tips.js';
 import { bindHelp } from './help.js';
-import { browseRows, renderBrowse, toggleCompare, BROWSE_PAGE_SIZE } from './browse-tab.js';
+import {
+  browseRows, renderBrowse, toggleCompare, browseDetailMarkup, toggleVariantInCompare, BROWSE_PAGE_SIZE
+} from './browse-tab.js';
 import { comparisonRows } from '../../calc/spec-compare.js';
 
 // purchasingPowerSeries measures ~2.4ms for these 25 points — it bisects 40
@@ -462,6 +464,26 @@ function boot(root, dataset) {
     return browseRows(vehicles, families, { query: browseQuery, body: browseBody });
   }
 
+  // Models the reader has opened, so a rebuild (a + tap, a search) keeps
+  // them open rather than snapping every row shut.
+  const openFamilies = new Set();
+
+  function fillBrowseDetail(familyId) {
+    const target = root.querySelector(`[data-detail-for="${CSS.escape(familyId)}"]`);
+    if (!target) return;
+    const costContext = hasValidSalary(state)
+      ? { inputs: buildInputs(state), tables, monthlyBudget: state.monthlyBudget }
+      : null;
+    target.innerHTML = browseDetailMarkup(
+      vehicles.filter(v => v.familyId === familyId),
+      families.find(f => f.id === familyId) ?? null,
+      {
+        costFor: costContext ? v => cardModel(v, families, costContext).costs : () => null,
+        compare: normaliseCompare(state.compare)
+      }
+    );
+  }
+
   function renderBrowseTab() {
     renderBrowse(root, {
       rows: currentBrowseRows(),
@@ -469,6 +491,12 @@ function boot(root, dataset) {
       limit: browseLimit,
       total: familyCount
     });
+    for (const familyId of openFamilies) {
+      const card = root.querySelector(`.browse-card[data-family="${CSS.escape(familyId)}"]`);
+      if (!card) continue;
+      card.open = true;
+      fillBrowseDetail(familyId);
+    }
   }
 
   function setTab(tab) {
@@ -539,7 +567,28 @@ function boot(root, dataset) {
     renderBrowseTab();
   });
 
+  // 'toggle' does not bubble, so this listens in the capture phase.
+  root.querySelector('#browse-list')?.addEventListener('toggle', event => {
+    const card = event.target;
+    if (!card.classList?.contains('browse-card')) return;
+    const familyId = card.dataset.family;
+    if (card.open) {
+      openFamilies.add(familyId);
+      fillBrowseDetail(familyId);
+    } else {
+      openFamilies.delete(familyId);
+    }
+  }, true);
+
   root.querySelector('#browse-list')?.addEventListener('click', event => {
+    const trim = event.target.closest?.('[data-compare-variant]');
+    if (trim) {
+      const id = trim.dataset.compareVariant;
+      state = { ...state, compare: normaliseCompare(toggleVariantInCompare(normaliseCompare(state.compare), id)) };
+      render();
+      root.querySelector(`[data-compare-variant="${CSS.escape(id)}"]`)?.focus();
+      return;
+    }
     if (event.target.closest?.('[data-browse-more]')) {
       browseLimit += BROWSE_PAGE_SIZE;
       renderBrowseTab();
