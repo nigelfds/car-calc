@@ -8,13 +8,14 @@ import { dirname, join } from 'node:path';
 import { loadDataset } from '../data/schema.js';
 import { datasetStats, datasetStatsLine } from '../public/ui/cars.js';
 import { escapeHtml } from '../public/ui/escape.js';
+import { renderCarPages, SITE_ORIGIN } from './car-pages.js';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const publicDir = join(root, 'public');
 const calcDir = join(root, 'calc');
-// The one address the site should be known by. index.html's canonical tag,
-// robots.txt and sitemap.xml all name it too.
-export const SITE_ORIGIN = 'https://carcalc.fyi';
+// The one address the site should be known by (defined beside the pages
+// that print it). index.html's canonical tag and robots.txt name it too.
+export { SITE_ORIGIN };
 // Hosts that still serve this app but should send people (and Google) to
 // SITE_ORIGIN instead: the old Heroku address.
 const RETIRED_HOSTS = new Set(['carcalc.nig.fm']);
@@ -76,11 +77,15 @@ export function renderSite() {
       `<p class="site-footer__stats" id="dataset-stats">${statsLine}</p>`)
     .replace('</head>', `${preloads}\n</head>`);
 
-  return { dataset, datasetBody, indexHtml };
+  // A static page per car family plus an index of them, and the sitemap
+  // that lists them (server/car-pages.js).
+  const { pages, sitemapXml } = renderCarPages(dataset, readJson('rates.json'), readJson('tax-tables.json'));
+
+  return { dataset, datasetBody, indexHtml, pages, sitemapXml };
 }
 
 export function createApp() {
-  const { dataset, datasetBody, indexHtml } = renderSite();
+  const { dataset, datasetBody, indexHtml, pages, sitemapXml } = renderSite();
 
   const app = express();
   // A permanent redirect moves search rankings and old links over to the new
@@ -104,6 +109,18 @@ export function createApp() {
   // them out of the mounted directory.
   app.use('/calc', (req, res, next) => (req.path.endsWith('.test.js') ? res.sendStatus(404) : next()));
   app.use('/calc', express.static(calcDir));
+
+  app.get('/sitemap.xml', (req, res) => res.type('xml').send(sitemapXml));
+  // Same addresses Cloudflare serves the built files at: /cars/ for the
+  // index, /cars/<id> for a family. /cars redirects to /cars/ as there.
+  // (Express routing ignores a trailing slash, hence the check on the raw URL.)
+  app.get('/cars', (req, res, next) => (req.originalUrl.split('?')[0] === '/cars'
+    ? res.redirect(301, '/cars/')
+    : next()));
+  app.get('/cars/{*rest}', (req, res, next) => {
+    const html = pages.get(req.path);
+    return html ? res.type('html').send(html) : next();
+  });
 
   app.get('/dataset.json', (req, res) => {
     res.type('json').send(datasetBody);

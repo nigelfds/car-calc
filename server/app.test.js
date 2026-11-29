@@ -98,3 +98,37 @@ test('an unknown path is a real 404 with the not-found page', async () => {
   assert.equal(res.status, 404);
   assert.ok((await res.text()).includes('Page not found'));
 });
+
+// --- Model pages: one crawlable page per car family ---
+
+test('every family has its own page, listed in the index and the sitemap', async () => {
+  const families = new Set(dataset.vehicles.map(v => v.familyId));
+  const sitemap = await (await fetch(`${base}/sitemap.xml`)).text();
+  const index = await (await fetch(`${base}/cars/`)).text();
+  for (const id of families) {
+    assert.ok(sitemap.includes(`<loc>${SITE_ORIGIN}/cars/${id}</loc>`), `${id} missing from sitemap`);
+    assert.ok(index.includes(`href="/cars/${id}"`), `${id} missing from /cars/`);
+  }
+  assert.ok(sitemap.includes(`<loc>${SITE_ORIGIN}/cars/</loc>`));
+});
+
+test('a model page has its own title, canonical, structured data and monthly costs', async () => {
+  const vehicle = dataset.vehicles.find(v => v.familyId === 'kia-ev3') ?? dataset.vehicles[0];
+  const res = await fetch(`${base}/cars/${vehicle.familyId}`);
+  assert.equal(res.status, 200);
+  const html = await res.text();
+  assert.match(html, new RegExp(`<title>${vehicle.make} [^<]*novated lease cost in Victoria \\| Car Calc</title>`));
+  assert.ok(html.includes(`<link rel="canonical" href="${SITE_ORIGIN}/cars/${vehicle.familyId}" />`));
+  assert.ok(html.includes(vehicle.variant), 'variant missing');
+  assert.match(html, /class="car-page__lease">\$[\d,]+</);
+  const ld = JSON.parse(html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1]);
+  assert.deepEqual(ld['@graph'].map(n => n['@type']), ['BreadcrumbList', 'Car']);
+  assert.equal(ld['@graph'][1].offers.priceCurrency, 'AUD');
+});
+
+test('/cars redirects to /cars/, and an unknown model is a 404', async () => {
+  const res = await fetch(`${base}/cars`, { redirect: 'manual' });
+  assert.equal(res.status, 301);
+  assert.equal(res.headers.get('location'), '/cars/');
+  assert.equal((await fetch(`${base}/cars/no-such-car`)).status, 404);
+});

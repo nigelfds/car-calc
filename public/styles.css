@@ -3222,3 +3222,56 @@ input.switch:checked::after { transform: translateX(18px); }
 .spec-group--costs .spec-row--loan { box-shadow: inset 3px 0 0 var(--line-loan); }
 .spec-group--costs .spec-row--cash { box-shadow: inset 3px 0 0 var(--line-cash); }
 .browse-detail__sources { margin: var(--space-2) 0 0; font-size: 0.75rem; }
+
+/* ---- Model pages (/cars/ and /cars/<id>, server/car-pages.js) ----------- */
+.car-page-nav { margin-left: auto; display: flex; gap: var(--space-4); font-size: var(--text-sm); font-weight: 500; }
+.car-page-nav a { color: var(--ink-soft); text-decoration: none; }
+.car-page-nav a:hover { color: var(--accent); }
+.car-page { max-width: 1080px; }
+.car-page h1 { margin: 0; font-size: var(--text-display); font-weight: 600; letter-spacing: -0.025em; line-height: 1.15; }
+.car-page h2 { margin: 0 0 var(--space-3); font-size: var(--text-lg); font-weight: 600; }
+.car-page__crumbs { font-size: var(--text-sm); color: var(--ink-faint); }
+.car-page__crumbs a { color: var(--ink-soft); }
+.car-page__muted { color: var(--ink-faint); font-size: var(--text-sm); }
+.car-page__kicker { margin: 0 0 var(--space-2); font-size: var(--text-sm); color: var(--ink-faint); font-weight: 500; }
+.car-page__hero { display: grid; gap: var(--space-5); align-items: center; }
+.car-page__facts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-3); margin: var(--space-4) 0; }
+.car-page__facts div { background: var(--paper-sunk); border-radius: var(--radius-sm); padding: var(--space-2) var(--space-3); }
+.car-page__facts dt { font-size: var(--text-xs); color: var(--ink-faint); text-transform: uppercase; letter-spacing: 0.04em; }
+.car-page__facts dd { margin: var(--space-1) 0 0; font-weight: 600; font-variant-numeric: tabular-nums; }
+.car-page__cta { display: flex; flex-wrap: wrap; gap: var(--space-2); margin: 0; }
+.car-page__cta .button { text-decoration: none; }
+.car-page__photo { margin: 0; }
+.car-page__photo img { width: 100%; height: auto; border-radius: var(--radius); display: block; background: var(--paper-sunk); }
+.car-page__photo figcaption { margin-top: var(--space-1); font-size: var(--text-xs); color: var(--ink-faint); }
+.car-page__summary { margin: 0; max-width: 72ch; line-height: 1.6; }
+.car-page__note { margin: var(--space-2) 0; font-size: var(--text-sm); color: var(--ink-soft); max-width: 72ch; }
+.car-page__scroll { overflow-x: auto; margin: var(--space-3) calc(-1 * var(--space-5)); padding: 0 var(--space-5); }
+.car-page__table { width: 100%; border-collapse: collapse; font-size: var(--text-sm); font-variant-numeric: tabular-nums; }
+.car-page__table th, .car-page__table td { text-align: left; padding: var(--space-2) var(--space-3) var(--space-2) 0; border-bottom: 1px solid var(--hairline); vertical-align: top; white-space: nowrap; }
+.car-page__table thead th { font-size: var(--text-xs); color: var(--ink-faint); text-transform: uppercase; letter-spacing: 0.04em; font-weight: 600; }
+.car-page__table tbody th { font-weight: 600; white-space: normal; min-width: 9rem; }
+.car-page__lease { color: var(--line-lease); font-weight: 600; }
+.car-page__loan { color: var(--line-loan); font-weight: 600; }
+.car-page__cash { color: var(--line-cash); font-weight: 600; }
+.car-page__procon { display: grid; gap: var(--space-5); }
+.car-page__list { margin: 0; padding-left: 1.1rem; line-height: 1.55; }
+.car-page__list li + li { margin-top: var(--space-2); }
+.car-page__list--pros li::marker { color: var(--line-lease); }
+.car-page__list--cons li::marker { color: var(--line-cash); }
+.car-page__related { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--space-2); grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); }
+.car-page__sources ul { margin: 0; padding-left: 1.1rem; font-size: var(--text-sm); word-break: break-all; }
+.car-index { columns: 3 260px; column-gap: var(--space-6); }
+.car-index__make { break-inside: avoid; margin-bottom: var(--space-5); }
+.car-index__make h2 { font-size: var(--text-md); margin-bottom: var(--space-2); }
+.car-index__make ul { list-style: none; margin: 0; padding: 0; }
+.car-index__make li { margin-bottom: var(--space-2); line-height: 1.35; }
+.car-index__make li a { display: block; font-weight: 500; }
+@media (min-width: 900px) {
+  .car-page__hero { grid-template-columns: 1.1fr 1fr; }
+  .car-page__procon { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 599px) {
+  .car-page-nav { display: none; }
+  .car-page__facts { grid-template-columns: 1fr; }
+}
