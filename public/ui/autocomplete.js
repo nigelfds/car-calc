@@ -65,7 +65,7 @@ export function nextActiveId(ids, activeId, step) {
 // Bound once, on the compare panel. `getVehicles` is a getter rather than an
 // array because the dataset arrives after boot.
 export function bindAutocomplete(root, { getVehicles, onSelect }) {
-  const panel = root.querySelector('#compare-panel');
+  const panel = root.querySelector('#panel-compare');
   if (!panel) return;
 
   // Which option the arrow keys have landed on, per slot. Not in app state:
