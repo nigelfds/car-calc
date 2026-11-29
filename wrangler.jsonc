@@ -5,7 +5,10 @@
   "name": "car-calc",
   "compatibility_date": "2026-11-01",
   "assets": {
-    "directory": "./dist"
+    "directory": "./dist",
+    // Unknown paths get dist/404.html with a real 404 status, so a crawler
+    // drops a dead link rather than indexing an empty page.
+    "not_found_handling": "404-page"
   },
   "routes": [
     { "pattern": "carcalc.fyi", "custom_domain": true }
