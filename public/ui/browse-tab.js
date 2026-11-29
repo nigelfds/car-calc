@@ -7,6 +7,7 @@ import { money } from './format.js';
 import { escapeHtml } from './escape.js';
 import { CAR_IMAGE_DIR } from './image-constants.js';
 import { MAX_COMPARE_SLOTS } from './state.js';
+import { formatValue } from './compare-tab.js';
 
 // Enough to fill a phone screen several times over without building 151 rows
 // of markup on every keystroke. "Show more" adds the next page.
@@ -95,7 +96,9 @@ export function firstSentence(text) {
   return match ? match[0] : String(text ?? '');
 }
 
-export function browseDetailMarkup(variants, family, { costFor = () => null, compare = [] } = {}) {
+export function browseDetailMarkup(variants, family, {
+  costFor = () => null, compare = [], specsFor = null, selectedId = null
+} = {}) {
   const picked = (compare ?? []).filter(Boolean);
   const full = picked.length >= MAX_COMPARE_SLOTS;
   const sorted = [...variants].sort((a, b) => a.listPrice - b.listPrice);
@@ -134,12 +137,70 @@ export function browseDetailMarkup(variants, family, { costFor = () => null, com
       </table>
     </div>
     ${showCosts ? '<p class="browse-detail__note">Lease per month uses your numbers from Find a car.</p>' : ''}
-    ${family?.summary || family?.pros?.length || family?.cons?.length ? `<details class="browse-detail__review">
+    ${specsFor ? specSheetMarkup(sorted, { costFor, specsFor, selectedId }) : ''}
+    ${reviewMarkup(family)}`;
+}
+
+// The full specification for one trim: the same rows, groups and caveats the
+// Compare tab shows (calc/spec-compare.js via `specsFor`), plus what that trim
+// costs on the reader's numbers, laid out as a two-column sheet rather than
+// side-by-side columns. A trim picker above switches between trims.
+export function specSheetMarkup(sorted, { costFor = () => null, specsFor, selectedId = null }) {
+  const vehicle = sorted.find(v => v.id === selectedId) ?? sorted[0];
+  if (!vehicle) return '';
+  const model = specsFor(vehicle);
+  const cost = costFor(vehicle);
+
+  const picker = sorted.length > 1 ? `
+    <div class="spec-picker" role="group" aria-label="Show the specs for">
+      ${sorted.map(v => `<button type="button" class="spec-picker__trim" data-spec-variant="${escapeHtml(v.id)}"
+        aria-pressed="${v.id === vehicle.id}">${escapeHtml(v.variant ?? '')}</button>`).join('')}
+    </div>` : '';
+
+  const costGroup = cost ? `
+    <section class="spec-group spec-group--costs">
+      <h4 class="spec-group__title">On your numbers</h4>
+      <dl>
+        <div class="spec-row spec-row--lease"><dt>Novated lease, per month</dt><dd>${money(cost.novated.monthlyCost)}</dd></div>
+        <div class="spec-row spec-row--loan"><dt>Car loan, per month</dt><dd>${money(cost.loan.monthlyCost)}</dd></div>
+        <div class="spec-row spec-row--cash"><dt>Cash, up front</dt><dd>${money(cost.upfront.detail.driveAway)}</dd></div>
+      </dl>
+    </section>` : '';
+
+  const groups = model.groups.filter(g => g.rows.length).map(group => `
+    <section class="spec-group">
+      <h4 class="spec-group__title">${escapeHtml(group.label)}</h4>
+      <dl>${group.rows.map(row => `
+        <div class="spec-row" data-row="${escapeHtml(row.key)}">
+          <dt>${escapeHtml(row.label)}</dt>
+          <dd>${escapeHtml(formatValue(row.values[0], row.format, row.unit))}</dd>
+          ${row.caveats.slice(0, 2).map(c => `<p class="spec-row__caveat">${escapeHtml(c.text)}</p>`).join('')}
+        </div>`).join('')}
+      </dl>
+    </section>`).join('');
+
+  return `
+    <div class="spec-sheet">
+      <h4 class="spec-sheet__title">Full specs</h4>
+      ${picker}
+      <div class="spec-sheet__groups">${costGroup}${groups}</div>
+    </div>`;
+}
+
+// Everything the Compare tab says about the car in prose: the review summary,
+// pros, cons and sources, folded so the specs stay the first thing seen.
+function reviewMarkup(family) {
+  if (!family?.summary && !family?.pros?.length && !family?.cons?.length) return '';
+  const list = (items, className) => (items ?? []).length
+    ? `<ul class="${className}">${items.map(i => `<li>${escapeHtml(i)}</li>`).join('')}</ul>` : '';
+  return `<details class="browse-detail__review">
       <summary>What reviewers say</summary>
       ${family.summary ? `<p>${escapeHtml(family.summary)}</p>` : ''}
-      ${family.pros?.length ? `<ul class="pros">${family.pros.map(p => `<li>${escapeHtml(p)}</li>`).join('')}</ul>` : ''}
-      ${family.cons?.length ? `<ul class="cons">${family.cons.map(c => `<li>${escapeHtml(c)}</li>`).join('')}</ul>` : ''}
-    </details>` : ''}`;
+      ${list(family.pros, 'pros')}
+      ${list(family.cons, 'cons')}
+      ${(family.sources ?? []).length ? `<p class="browse-detail__sources">${family.sources.map(src =>
+        `<a href="${escapeHtml(src)}" rel="noopener noreferrer" target="_blank">review</a>`).join(' · ')}</p>` : ''}
+    </details>`;
 }
 
 // The trim-level Compare button: adds that exact trim, or takes it out.
