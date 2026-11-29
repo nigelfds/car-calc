@@ -21,7 +21,7 @@ const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const PUBLIC_SKIP = new Set(['index.html', 'contact-sheet.html']);
 
 export function buildSite(outDir = join(root, 'dist')) {
-  const { datasetBody, indexHtml } = renderSite();
+  const { datasetBody, indexHtml, pages, sitemapXml } = renderSite();
   rmSync(outDir, { recursive: true, force: true });
   mkdirSync(outDir, { recursive: true });
 
@@ -36,6 +36,14 @@ export function buildSite(outDir = join(root, 'dist')) {
   });
   writeFileSync(join(outDir, 'index.html'), indexHtml);
   writeFileSync(join(outDir, 'dataset.json'), datasetBody);
+  writeFileSync(join(outDir, 'sitemap.xml'), sitemapXml);
+  // Cloudflare serves cars/index.html at /cars/ and cars/<id>.html at
+  // /cars/<id>, the same paths the Express server answers.
+  mkdirSync(join(outDir, 'cars'), { recursive: true });
+  for (const [path, html] of pages) {
+    const file = path.endsWith('/') ? `${path}index.html` : `${path}.html`;
+    writeFileSync(join(outDir, file), html);
+  }
   return outDir;
 }
 

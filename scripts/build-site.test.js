@@ -25,3 +25,12 @@ test('no test files and no contact sheet ship', () => {
   assert.ok(!existsSync(join(out, 'contact-sheet.html')));
   assert.ok(existsSync(join(out, 'credits.html')));
 });
+
+test('the model pages are written where Cloudflare serves them', () => {
+  const { pages, sitemapXml } = renderSite();
+  assert.equal(readFileSync(join(out, 'sitemap.xml'), 'utf8'), sitemapXml);
+  for (const [path, html] of pages) {
+    const file = path.endsWith('/') ? `${path}index.html` : `${path}.html`;
+    assert.equal(readFileSync(join(out, file), 'utf8'), html, file);
+  }
+});
