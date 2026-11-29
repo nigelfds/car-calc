@@ -62,7 +62,7 @@ grades" as options before believing them. Check one launch review agrees on the 
 - A new grade → add a row.
 
 **Done when** you have a grade list with a configurator URL for each grade and each excluded grade
-has a reason (wagon, REEV, BEV in a PHEV family, cab-chassis, out of bounds, other state only).
+has a reason (REEV, BEV in a PHEV family, cab-chassis, out of bounds, other state only).
 In `check` mode, stop here and report the grade list and its evidence.
 
 ### 3. Price every grade

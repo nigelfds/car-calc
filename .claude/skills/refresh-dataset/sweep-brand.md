@@ -10,9 +10,9 @@ In scope: new battery-electric (BEV) and plug-in hybrid (PHEV) passenger cars or
 priced between $15,000 and $250,000 before on-road costs, with body type SUV, Sedan, Hatch or dual-cab
 Ute. People movers count as SUV (passenger versions only).
 
-Out of scope, but report so the next sweep skips them: wagons, range-extenders (the engine only
-charges the battery), non-plug-in hybrids, vans and cab-chassis, anything over $250,000, and
-roadsters or coupés with no honest body type.
+Out of scope, but report so the next sweep skips them: range-extenders (the engine only
+charges the battery), non-plug-in hybrids, vans and cab-chassis, and anything over $250,000. Wagons are in scope (body `Wagon`); roadsters and convertibles are
+in scope as body `Other`.
 
 ## What counts as evidence
 
