@@ -23,6 +23,9 @@ export function filterVehicles(vehicles, filters) {
     // Opt-in. A plug-in hybrid is not an EV, does not get the FBT exemption,
     // and would change every answer on the page for someone who never asked.
     if (isPhev && !filters.includePhev) return false;
+    // "Other" (two-seat roadsters and the like) is listed in All cars only.
+    // It answers none of the questions this form asks, so it never ranks here.
+    if (v.bodyType === 'Other') return false;
     if (filters.bodyTypes?.length && !filters.bodyTypes.includes(v.bodyType)) return false;
     if (filters.minBootLitres && v.bootLitresSeatsUp < filters.minBootLitres) return false;
     // "Minimum range" means "how far before I have to stop", which for a

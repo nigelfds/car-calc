@@ -470,6 +470,164 @@
         "basis": "judged",
         "note": "Deliberately steeper than the Porsche brand curve (porsche-cayenne-phev 0.73-0.69 year one) on documented evidence: GoAuto (12 Jul 2024, https://www.goauto.com.au/amp/porsche/taycan/porsche-evaluating-ev-future-value-program/2024-07-12/94281.html) reports Red Book three-year projected retained values of 56.0% (Turbo S) to 60.0% (4S) for the MY25 Taycan against 66.8-69.3% for the Cayenne and 68.8-69.8% for the Macan, about 9-10 points lower, and Porsche Australia evaluating a guaranteed-future-value scheme over EV residuals. Scaling the Cayenne curve's year-3 0.54 by 58/68 gives 0.46, which is exactly the curve on the J1-platform twin audi-e-tron-gt (Audi brand curve), so that curve is used for every Taycan row."
       }
+    },
+    "porsche-taycan-4-cross-turismo": {
+      "availability": {
+        "basis": "sourced",
+        "url": "https://configurator.porsche.com/en-AU/mode/model/Y1BBN1",
+        "note": "Porsche AU MY27 configurator entry for model code Y1BBN1 (Taycan 4 Cross Turismo), one of three Cross Turismo models listed on https://www.porsche.com/australia/models/taycan/configure/ (Y1BBN1 4, Y1BDJ1 4S, Y1BFL1 Turbo). Configurator hides the base price, as for the sedans."
+      },
+      "listPrice": {
+        "value": 204100,
+        "basis": "sourced",
+        "url": "https://www.carsguide.com.au/porsche/taycan/price/2027",
+        "note": "CarsGuide 2027 Taycan price table (Glass's MSRP; 'The Price excludes costs such as stamp duty, other government charges and options'): $204,100. Porsche AU configurator states 'Recommended price includes GST and Luxury Car Tax (LCT), but excludes all other taxes, duties and Government/other charges' but hides the base price. CONFLICT: CarExpert's 2027 Taycan page (https://www.carexpert.com.au/porsche/taycan/2027, JATO data) lists this grade at price $211,800 (Sydney drive-away $224,508); the same feed lifts every sedan grade the sedan rows price from Glass's (RWD $188,200 vs $181,200, 4S $232,100 vs $222,100, 4S Black Edition $239,300 vs $229,700), so Glass's is used for consistency with the sedan rows. Under $250,000 on either figure."
+      },
+      "batteryKwh": {
+        "value": 97,
+        "basis": "sourced",
+        "url": "https://www.porsche.com/australia/models/taycan/taycan-cross-turismo-models/taycan-4-cross-turismo/",
+        "note": "Porsche AU model page: Performance Battery Plus standard, 'Gross battery energy content 105 kWh* (Net battery energy content 97 kWh*)'. Gross 105.0 kWh also in the AU technical data API. EV Database (https://ev-database.org/car/2110/Porsche-Taycan-4-Cross-Turismo) gives 97.0 usable / 105.0 gross."
+      },
+      "rangeKm": {
+        "value": 506,
+        "basis": "sourced",
+        "standard": "WLTP",
+        "url": "https://www.porsche.com/pcom-model-pages-isr/api/en-AU/technical-data/Y1BBN1/",
+        "note": "Porsche AU technical data for the Australian-spec car: 'WLTP Electric range combined (Vehicle High)' 506 km. Lower than EV Database's European WLTP TEH 531 km / TEL 615 km for the same pack, so by the direction test it is the WLTP-derived local worst-case figure; same treatment as the sedan rows."
+      },
+      "consumptionKwhPer100km": {
+        "value": 22.3,
+        "basis": "sourced",
+        "url": "https://www.porsche.com/pcom-model-pages-isr/api/en-AU/technical-data/Y1BBN1/",
+        "note": "Porsche AU 'Electric energy consumption combined (Vehicle High)' 22.3 kWh/100km, paired with the 506 km range (WLTP, includes charging losses). batteryKwh/rangeKm = 19.2, 14% below it, within the 25% cross-check."
+      },
+      "bootLitresSeatsUp": {
+        "value": 405,
+        "basis": "sourced",
+        "url": "https://www.carexpert.com.au/porsche/taycan/2027",
+        "note": "CarExpert MY27 (JATO) entry for this grade: 'cargoCapacityRearSeatUpToLowerWindowL' 405 (to-the-cover convention). Matches CarExpert's Australian review (https://www.carexpert.com.au/car-reviews/2022-porsche-taycan-cross-turismo-review): '405 litres with second row in place'. Lower than the 446 L that Porsche Europe, EV Database and Choice quote because Australian cars get the BOSE system as standard (AU configurator: BOSE Surround Sound fitted, read-only), and Porsche AU notes 'Reduced luggage compartment volume due to subwoofer underneath the rear luggage compartment floor'. Frunk (81 L Porsche AU / 84 L CarExpert) not added."
+      },
+      "bootLitresSeatsDown": {
+        "value": 1171,
+        "basis": "sourced",
+        "url": "https://www.carexpert.com.au/porsche/taycan/2027",
+        "note": "CarExpert MY27 (JATO) 'cargoCapacityRearSeatDownL' 1171, matching CarExpert's 2022 Australian review ('1171 litres with second row folded'); 1,212 L without the subwoofer (EV Database, Choice). The measuring method isn't stated. A Porsche maximum figure is probably to the roof, not the belt line (same caveat as mercedes-cla-ev-200-shooting-brake-eq), and no to-the-belt figure was found."
+      },
+      "seats": {
+        "value": 4,
+        "basis": "sourced",
+        "url": "https://configurator.porsche.com/en-AU/mode/model/Y1BBN1",
+        "note": "Standard 'Individual comfort rear seats' (2 rear seats, Porsche AU standard equipment list); the MY27 AU configurator lists '4+1 seats' as a $1,000 option, not included in listPrice. CarExpert MY27 seatingCapacity 4. Choice and EV Database say 5 (with the option). Matches the sedan rows' convention."
+      },
+      "towKg": {
+        "value": 0,
+        "basis": "sourced",
+        "url": "https://www.choice.com.au/products/transport/cars/eco-friendly/porsche-taycan-4s-cross-turismo",
+        "note": "Choice: braked and unbraked towing 'No Towing' (4S Cross Turismo, MY25). EV Database (https://ev-database.org/car/2110/Porsche-Taycan-4-Cross-Turismo): tow hitch not possible, 0 kg. CarExpert MY27 entry: trailer noseweight 0 kg. Porsche AU technical data lists only a 75 kg roof load, with no trailer load."
+      },
+      "warrantyYears": {
+        "value": 3,
+        "basis": "sourced",
+        "url": "https://www.carexpert.com.au/porsche/taycan/2027",
+        "note": "CarExpert MY27 (JATO) warranty block for this grade: powertrain 36 months / unlimited km; battery 96 months / 160,000 km (70% SoH). Same as the sedan rows. CarExpert's 2022 CT review: 'three-year, unlimited-kilometre warranty'."
+      },
+      "insuranceAnnual": {
+        "value": 4150,
+        "basis": "judged",
+        "note": "Matched to porsche-taycan-black-edition ($203,300, $4,150): same 97 kWh pack and price within $800, 320 kW like the sedan 4; slots between it and porsche-taycan-4-black-edition ($213,300, $4,300) on the Taycan scale. No wagon loading applied."
+      },
+      "depreciationCurve": {
+        "value": [
+          1,
+          0.67,
+          0.55,
+          0.46,
+          0.39,
+          0.33
+        ],
+        "basis": "judged",
+        "note": "Same curve as every Taycan sedan row (owner approved 2026-11-29): steeper than the Porsche brand curve on GoAuto's 12 Jul 2024 report of Red Book three-year projections (Taycan 56-60% vs Cayenne 66.8-69.3%), equal to the J1-twin audi-e-tron-gt curve. No separate Cross Turismo residual evidence found."
+      }
+    },
+    "porsche-taycan-4s-cross-turismo": {
+      "availability": {
+        "basis": "sourced",
+        "url": "https://configurator.porsche.com/en-AU/mode/model/Y1BDJ1",
+        "note": "Porsche AU MY27 configurator entry for model code Y1BDJ1 (Taycan 4S Cross Turismo), one of three Cross Turismo models listed on https://www.porsche.com/australia/models/taycan/configure/ (Y1BBN1 4, Y1BDJ1 4S, Y1BFL1 Turbo). Configurator hides the base price, as for the sedans."
+      },
+      "listPrice": {
+        "value": 229800,
+        "basis": "sourced",
+        "url": "https://www.carsguide.com.au/porsche/taycan/price/2027",
+        "note": "CarsGuide 2027 Taycan price table (Glass's MSRP; 'The Price excludes costs such as stamp duty, other government charges and options'): $229,800. Porsche AU configurator states 'Recommended price includes GST and Luxury Car Tax (LCT), but excludes all other taxes, duties and Government/other charges' but hides the base price. CONFLICT: CarExpert's 2027 Taycan page (https://www.carexpert.com.au/porsche/taycan/2027, JATO data) lists this grade at price $240,100 (Sydney drive-away $254,223); the same feed lifts every sedan grade the sedan rows price from Glass's (RWD $188,200 vs $181,200, 4S $232,100 vs $222,100, 4S Black Edition $239,300 vs $229,700), so Glass's is used for consistency with the sedan rows. Under $250,000 on either figure."
+      },
+      "batteryKwh": {
+        "value": 97,
+        "basis": "sourced",
+        "url": "https://www.porsche.com/australia/models/taycan/taycan-cross-turismo-models/taycan-4s-cross-turismo/",
+        "note": "Porsche AU model page: Performance Battery Plus standard, 'Gross battery energy content 105 kWh* (Net battery energy content 97 kWh*)'. Gross 105.0 kWh also in the AU technical data API. EV Database (https://ev-database.org/car/2110/Porsche-Taycan-4-Cross-Turismo) gives 97.0 usable / 105.0 gross."
+      },
+      "rangeKm": {
+        "value": 506,
+        "basis": "sourced",
+        "standard": "WLTP",
+        "url": "https://www.porsche.com/pcom-model-pages-isr/api/en-AU/technical-data/Y1BDJ1/",
+        "note": "Porsche AU technical data for the Australian-spec car: 'WLTP Electric range combined (Vehicle High)' 506 km. Lower than EV Database's European WLTP TEH 531 km / TEL 615 km for the same pack, so by the direction test it is the WLTP-derived local worst-case figure; same treatment as the sedan rows."
+      },
+      "consumptionKwhPer100km": {
+        "value": 22.3,
+        "basis": "sourced",
+        "url": "https://www.porsche.com/pcom-model-pages-isr/api/en-AU/technical-data/Y1BDJ1/",
+        "note": "Porsche AU 'Electric energy consumption combined (Vehicle High)' 22.3 kWh/100km, paired with the 506 km range (WLTP, includes charging losses). batteryKwh/rangeKm = 19.2, 14% below it, within the 25% cross-check."
+      },
+      "bootLitresSeatsUp": {
+        "value": 405,
+        "basis": "sourced",
+        "url": "https://www.carexpert.com.au/porsche/taycan/2027",
+        "note": "CarExpert MY27 (JATO) entry for this grade: 'cargoCapacityRearSeatUpToLowerWindowL' 405 (to-the-cover convention). Matches CarExpert's Australian review (https://www.carexpert.com.au/car-reviews/2022-porsche-taycan-cross-turismo-review): '405 litres with second row in place'. Lower than the 446 L that Porsche Europe, EV Database and Choice quote because Australian cars get the BOSE system as standard (AU configurator: BOSE Surround Sound fitted, read-only), and Porsche AU notes 'Reduced luggage compartment volume due to subwoofer underneath the rear luggage compartment floor'. Frunk (81 L Porsche AU / 84 L CarExpert) not added."
+      },
+      "bootLitresSeatsDown": {
+        "value": 1171,
+        "basis": "sourced",
+        "url": "https://www.carexpert.com.au/porsche/taycan/2027",
+        "note": "CarExpert MY27 (JATO) 'cargoCapacityRearSeatDownL' 1171, matching CarExpert's 2022 Australian review ('1171 litres with second row folded'); 1,212 L without the subwoofer (EV Database, Choice). The measuring method isn't stated. A Porsche maximum figure is probably to the roof, not the belt line (same caveat as mercedes-cla-ev-200-shooting-brake-eq), and no to-the-belt figure was found."
+      },
+      "seats": {
+        "value": 4,
+        "basis": "sourced",
+        "url": "https://configurator.porsche.com/en-AU/mode/model/Y1BDJ1",
+        "note": "Standard 'Individual comfort rear seats' (2 rear seats, Porsche AU standard equipment list); the MY27 AU configurator lists '4+1 seats' as a $1,000 option, not included in listPrice. CarExpert MY27 seatingCapacity 4. Choice and EV Database say 5 (with the option). Matches the sedan rows' convention."
+      },
+      "towKg": {
+        "value": 0,
+        "basis": "sourced",
+        "url": "https://www.choice.com.au/products/transport/cars/eco-friendly/porsche-taycan-4s-cross-turismo",
+        "note": "Choice: braked and unbraked towing 'No Towing' (4S Cross Turismo, MY25). EV Database (https://ev-database.org/car/2110/Porsche-Taycan-4-Cross-Turismo): tow hitch not possible, 0 kg. CarExpert MY27 entry: trailer noseweight 0 kg. Porsche AU technical data lists only a 75 kg roof load, with no trailer load."
+      },
+      "warrantyYears": {
+        "value": 3,
+        "basis": "sourced",
+        "url": "https://www.carexpert.com.au/porsche/taycan/2027",
+        "note": "CarExpert MY27 (JATO) warranty block for this grade: powertrain 36 months / unlimited km; battery 96 months / 160,000 km (70% SoH). Same as the sedan rows. CarExpert's 2022 CT review: 'three-year, unlimited-kilometre warranty'."
+      },
+      "insuranceAnnual": {
+        "value": 4550,
+        "basis": "judged",
+        "note": "Matched to porsche-taycan-4s-black-edition ($229,700, $4,550): same 380/440 kW 4S drivetrain and 97 kWh pack, $100 apart. No wagon loading applied."
+      },
+      "depreciationCurve": {
+        "value": [
+          1,
+          0.67,
+          0.55,
+          0.46,
+          0.39,
+          0.33
+        ],
+        "basis": "judged",
+        "note": "Same curve as every Taycan sedan row (owner approved 2026-11-29): steeper than the Porsche brand curve on GoAuto's 12 Jul 2024 report of Red Book three-year projections (Taycan 56-60% vs Cayenne 66.8-69.3%), equal to the J1-twin audi-e-tron-gt curve. No separate Cross Turismo residual evidence found."
+      }
     }
   },
   "lowConfidence": [
@@ -483,6 +641,12 @@
     "porsche-taycan-*.bootLitresSeatsUp: 366 L rests on CarsGuide's 2024 launch review and CarExpert's database ('to lower window'); Porsche's own tech data says 407 L (without the standard Bose subwoofer)",
     "porsche-taycan-rwd.rangeKm / porsche-taycan-4.rangeKm: Porsche AU 'Vehicle High' figure (468 / 441 km) is a worst-case configuration well below the EU WLTP band for the same pack (520-609 km for the RWD); the 19-inch base car likely does better",
     "porsche-taycan-*.seats: 4 standard; a $1,000 '4+1' option makes it 5. Chose the standard layout that matches listPrice",
-    "porsche-taycan-*.insuranceAnnual: judged on the Porsche scale plus a sports-sedan loading"
+    "porsche-taycan-*.insuranceAnnual: judged on the Porsche scale plus a sports-sedan loading",
+    "porsche-taycan-4-cross-turismo.listPrice / porsche-taycan-4s-cross-turismo.listPrice: Glass's (CarsGuide 2027) only; CarExpert's MY27 JATO feed gives $211,800 / $240,100 (same uplift pattern as the sedan conflict); Porsche AU base price hidden; no second database found agreeing",
+    "porsche-taycan-*-cross-turismo.bootLitresSeatsDown: 1,171 L is probably to the roof, not the belt line; no to-the-belt figure published",
+    "porsche-taycan-*-cross-turismo.seats: 4 standard; $1,000 '4+1' option makes it 5 (Choice and EV Database list 5)",
+    "porsche-taycan-*-cross-turismo.insuranceAnnual: judged, matched to same-price sedan rows with no wagon adjustment",
+    "porsche-taycan-*-cross-turismo.depreciationCurve: sedan curve applied; no Cross Turismo-specific residual data",
+    "porsche-taycan-*-cross-turismo.towKg: 0 rests on Choice (MY25 4S CT), EV Database and CarExpert's 0 kg noseweight; Porsche AU publishes no towing line either way"
   ]
 }

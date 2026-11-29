@@ -39,11 +39,14 @@ a different car.
 
 ### Identity
 
-- **`bodyType`** is exactly one of `SUV`, `Sedan`, `Hatch`, `Ute`. Binding decisions: `Sedan`
-  includes four-door liftbacks and fastbacks; people movers file as `SUV` (passenger versions only);
-  the Deepal E07 is an `SUV`. **Wagons are excluded**: write no row for a wagon, and for a model sold
-  as both, write only the non-wagon grades and name the wagon in your report. A missing car is
-  honest; a miscategorised one competes on boot space against the wrong shapes.
+- **`bodyType`** is exactly one of `SUV`, `Sedan`, `Hatch`, `Ute`, `Wagon`, `Other`. Binding decisions:
+  `Sedan` includes four-door liftbacks and fastbacks; people movers file as `SUV` (passenger
+  versions only); the Deepal E07 is an `SUV`. `Wagon` is an estate, Touring, Avant, Shooting Brake
+  or Cross Turismo body; the Toyota bZ4X Touring and Subaru Trailseeker stay `SUV` by owner
+  decision. A model sold as both a sedan and a wagon keeps both bodies in one family, each row with
+  its own `bodyType`. `Other` is for cars no other type describes honestly (two-seat roadsters,
+  convertibles): they are listed in All cars but left out of Find a car. A miscategorised car
+  competes on boot space against the wrong shapes, so when in doubt, ask.
 - Cab-chassis and panel-van variants are out of scope. Dual-cab pickups are in.
 - **`powertrain`**: omit it for a battery-electric car (absent means `bev`). Set `"phev"` on every
   plug-in hybrid row. Range-extenders (the engine only charges the battery) and non-plug-in hybrids

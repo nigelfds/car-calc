@@ -160,5 +160,59 @@
       0.33
     ],
     "sourcedAt": "2026-11-29"
+  },
+  {
+    "id": "porsche-taycan-4-cross-turismo",
+    "familyId": "porsche-taycan",
+    "make": "Porsche",
+    "model": "Taycan",
+    "variant": "4 Cross Turismo",
+    "bodyType": "Wagon",
+    "listPrice": 204100,
+    "batteryKwh": 97,
+    "rangeKm": 506,
+    "consumptionKwhPer100km": 22.3,
+    "bootLitresSeatsUp": 405,
+    "bootLitresSeatsDown": 1171,
+    "seats": 4,
+    "towKg": 0,
+    "warrantyYears": 3,
+    "insuranceAnnual": 4150,
+    "depreciationCurve": [
+      1,
+      0.67,
+      0.55,
+      0.46,
+      0.39,
+      0.33
+    ],
+    "sourcedAt": "2026-11-29"
+  },
+  {
+    "id": "porsche-taycan-4s-cross-turismo",
+    "familyId": "porsche-taycan",
+    "make": "Porsche",
+    "model": "Taycan",
+    "variant": "4S Cross Turismo",
+    "bodyType": "Wagon",
+    "listPrice": 229800,
+    "batteryKwh": 97,
+    "rangeKm": 506,
+    "consumptionKwhPer100km": 22.3,
+    "bootLitresSeatsUp": 405,
+    "bootLitresSeatsDown": 1171,
+    "seats": 4,
+    "towKg": 0,
+    "warrantyYears": 3,
+    "insuranceAnnual": 4550,
+    "depreciationCurve": [
+      1,
+      0.67,
+      0.55,
+      0.46,
+      0.39,
+      0.33
+    ],
+    "sourcedAt": "2026-11-29"
   }
 ]

@@ -170,3 +170,21 @@ test('the detail carries the same spec rows as Compare, for the chosen trim', ()
   html = browseDetailMarkup(trims, null, { specsFor: fakeSpecs });
   assert.match(html, /Braked towing<\/dt>\s*<dd>1,500 kg/);
 });
+
+test('a family sold in two bodies shows under each, priced from that body', () => {
+  const taycan = [
+    { id: 't-sedan', familyId: 'porsche-taycan', make: 'Porsche', model: 'Taycan', variant: 'RWD', bodyType: 'Sedan', listPrice: 181200, rangeKm: 500 },
+    { id: 't-ct', familyId: 'porsche-taycan', make: 'Porsche', model: 'Taycan', variant: '4 Cross Turismo', bodyType: 'Wagon', listPrice: 204100, rangeKm: 506 }
+  ];
+  const [all] = browseRows(taycan, [], {});
+  assert.equal(all.bodyType, 'Sedan / Wagon');
+  assert.equal(all.fromPrice, 181200);
+  assert.equal(all.trims, 2);
+  const [wagon] = browseRows(taycan, [], { body: 'Wagon' });
+  assert.equal(wagon.bodyType, 'Wagon');
+  assert.equal(wagon.fromPrice, 204100);
+  assert.equal(wagon.cheapestId, 't-ct');
+  assert.equal(wagon.trims, 1);
+  assert.deepEqual(wagon.variantIds, ['t-sedan', 't-ct']);
+  assert.equal(browseRows(taycan, [], { body: 'SUV' }).length, 0);
+});

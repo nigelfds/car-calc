@@ -36,7 +36,7 @@
     "listPrice": 215900,
     "batteryKwh": 81.2,
     "rangeKm": 506,
-    "consumptionKwhPer100km": 18.0,
+    "consumptionKwhPer100km": 18,
     "bootLitresSeatsUp": 490,
     "bootLitresSeatsDown": 785,
     "seats": 5,
@@ -52,5 +52,32 @@
       0.4
     ],
     "sourcedAt": "2026-11-26"
+  },
+  {
+    "id": "bmw-i5-m60-xdrive-touring",
+    "familyId": "bmw-i5",
+    "make": "BMW",
+    "model": "i5",
+    "variant": "M60 xDrive Touring",
+    "bodyType": "Wagon",
+    "listPrice": 219900,
+    "batteryKwh": 81.2,
+    "rangeKm": 501,
+    "consumptionKwhPer100km": 18.4,
+    "bootLitresSeatsUp": 570,
+    "bootLitresSeatsDown": 1700,
+    "seats": 5,
+    "towKg": 2000,
+    "warrantyYears": 5,
+    "insuranceAnnual": 4600,
+    "depreciationCurve": [
+      1,
+      0.72,
+      0.61,
+      0.53,
+      0.46,
+      0.4
+    ],
+    "sourcedAt": "2026-11-29"
   }
 ]

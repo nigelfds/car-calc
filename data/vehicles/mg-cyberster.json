@@ -1,0 +1,42 @@
+[
+  {
+    "id": "mg-cyberster-rwd",
+    "familyId": "mg-cyberster",
+    "make": "MG",
+    "model": "Cyberster",
+    "variant": "77kWh RWD",
+    "bodyType": "Other",
+    "listPrice": 99900,
+    "batteryKwh": 74.4,
+    "rangeKm": 507,
+    "consumptionKwhPer100km": 16.7,
+    "bootLitresSeatsUp": 249,
+    "bootLitresSeatsDown": 249,
+    "seats": 2,
+    "towKg": 0,
+    "warrantyYears": 7,
+    "insuranceAnnual": 2900,
+    "depreciationCurve": [1, 0.78, 0.68, 0.6, 0.53, 0.47],
+    "sourcedAt": "2026-11-29"
+  },
+  {
+    "id": "mg-cyberster-awd",
+    "familyId": "mg-cyberster",
+    "make": "MG",
+    "model": "Cyberster",
+    "variant": "77kWh AWD",
+    "bodyType": "Other",
+    "listPrice": 115000,
+    "batteryKwh": 74.4,
+    "rangeKm": 443,
+    "consumptionKwhPer100km": 19.1,
+    "bootLitresSeatsUp": 249,
+    "bootLitresSeatsDown": 249,
+    "seats": 2,
+    "towKg": 0,
+    "warrantyYears": 7,
+    "insuranceAnnual": 3300,
+    "depreciationCurve": [1, 0.78, 0.68, 0.6, 0.53, 0.47],
+    "sourcedAt": "2026-11-29"
+  }
+]

@@ -1,6 +1,6 @@
 {
   "familyId": "bmw-i5",
-  "researchedAt": "2026-11-26",
+  "researchedAt": "2026-11-29",
   "mode": "update",
   "variants": {
     "bmw-i5-edrive40-m-sport": {
@@ -106,7 +106,7 @@
         "note": "CarExpert 2026 M60 sedan spec page: 506 km WLTP combined on 20-inch. Inside EV Database MY25 WLTP band 475-533 km. No ADR sedan figure found (carsales gives ADR 501 for the wagon only)."
       },
       "consumptionKwhPer100km": {
-        "value": 18.0,
+        "value": 18,
         "basis": "sourced",
         "url": "https://www.carexpert.com.au/car-reviews/2024-bmw-i5-m60-xdrive-review",
         "note": "CarExpert M60 review: claimed 18.0 kWh/100km. Consistent with EV Database MY25 rated 17.3-19.4 interpolated to 506 km (~18.3)."
@@ -157,6 +157,83 @@
         "basis": "judged",
         "note": "owner convention 2026-11-26: one depreciation curve per brand, matched to bmw-ix3 (replaces held steeper [1,0.64,...]). Counter-evidence: carsales private-sale guide prices a 2026 eDrive40 M Sport at $81,000-89,500 vs $155,900 new (~55% retained), steeper than this curve's year-1 0.72"
       }
+    },
+    "bmw-i5-m60-xdrive-touring": {
+      "availability": {
+        "basis": "sourced",
+        "url": "https://www.carsguide.com.au/bmw/i5/price/2027",
+        "note": "CarsGuide 2026 and 2027 i5 price pages list Wagon M60 xDrive at $219,900 MSRP alongside the two sedans; carsales 2026 research lists the M60 xDrive Wagon (drive-away $230,357-240,160). bmw.com.au (incl. the Touring technical-data page) returned 503 throughout this run, so no configurator confirmation."
+      },
+      "listPrice": {
+        "value": 219900,
+        "basis": "sourced",
+        "url": "https://www.carexpert.com.au/car-reviews/2026-bmw-i5-touring-review",
+        "note": "CarExpert review 14 Feb 2026: 'list price of $219,900 before on-road costs'. CarsGuide 2027 MSRP $219,900 (excl. stamp duty/govt charges) and carsales 'price when new' $219,900 agree. Matches The Driven lead (Feb 2024 launch article, not opened). CarExpert Feb 2024 launch news says $219,990, treated as a typo. Configurator unreachable (503)."
+      },
+      "batteryKwh": {
+        "value": 81.2,
+        "basis": "sourced",
+        "url": "https://ev-database.org/uk/car/3117/BMW-i5-M60-xDrive-Touring",
+        "note": "EV Database MY25: 81.2 usable / 84.4 nominal. CarExpert/carsales quote 84 kWh (gross)."
+      },
+      "rangeKm": {
+        "value": 501,
+        "basis": "sourced",
+        "standard": "AU-certified",
+        "url": "https://www.carsales.com.au/research/bmw/i5/2026/m60-xdrive/f1d00779-3a0b-44da-8e34-afba7e1aea0c/",
+        "note": "carsales 2026 M60 xDrive Wagon: 501 km ADR, 506 km WLTP, 503 km manufacturer; 20-inch wheels standard. Below EV Database MY25 WLTP TEL 517 km (321 mi), so passes the direction test. CarExpert review quotes 503 km WLTP."
+      },
+      "consumptionKwhPer100km": {
+        "value": 18.4,
+        "basis": "derived",
+        "note": "linear interpolation of EV Database MY25 WLTP rated consumption (TEL 286 Wh/mi = 17.8 kWh/100km at 517 km; TEH 322 Wh/mi = 20.0 at 459 km; https://ev-database.org/uk/car/3117/BMW-i5-M60-xDrive-Touring) to the 501 km ADR range: 17.8 + (517-501)/(517-459) x 2.2 = 18.4. CarExpert launch news quotes WLTP 18.3-20.8 kWh/100km. Same method as the eDrive40 sedan row."
+      },
+      "bootLitresSeatsUp": {
+        "value": 570,
+        "basis": "sourced",
+        "url": "https://www.carexpert.com.au/car-news/2025-bmw-i5-touring-price-and-specs-electric-wagon-locked-in-for-australia",
+        "note": "CarExpert: '570 litres with the rear seats up'; carsales and EV Database 570 L. BMW VDA figure, to the load cover. CarExpert Feb 2026 review states 500 L behind the second row, unexplained; 570 kept as the figure three sources agree on."
+      },
+      "bootLitresSeatsDown": {
+        "value": 1700,
+        "basis": "sourced",
+        "url": "https://www.carexpert.com.au/car-news/2025-bmw-i5-touring-price-and-specs-electric-wagon-locked-in-for-australia",
+        "note": "CarExpert: '1700 litres when the rear seats are folded flat'; carsales and EV Database agree. Convention not stated; BMW wagon maxima are normally to the roof, which overstates against the belt-line convention. No review belt-line figure found."
+      },
+      "seats": {
+        "value": 5,
+        "basis": "sourced",
+        "url": "https://www.carsales.com.au/research/bmw/i5/2026/m60-xdrive/f1d00779-3a0b-44da-8e34-afba7e1aea0c/"
+      },
+      "towKg": {
+        "value": 2000,
+        "basis": "sourced",
+        "url": "https://www.carsales.com.au/research/bmw/i5/2026/m60-xdrive/f1d00779-3a0b-44da-8e34-afba7e1aea0c/",
+        "note": "2,000 kg braked, 750 unbraked (carsales); EV Database 2,000 kg. BMW AU technical data unreachable (503)."
+      },
+      "warrantyYears": {
+        "value": 5,
+        "basis": "sourced",
+        "url": "https://www.carexpert.com.au/car-reviews/2026-bmw-i5-touring-review",
+        "note": "'5 years, unlimited kilometres - vehicle'; battery 8 years/160,000 km"
+      },
+      "insuranceAnnual": {
+        "value": 4600,
+        "basis": "judged",
+        "note": "anchored to bmw-i5-m60-xdrive sedan (4500 at $215,900), scaled for the $4,000 (1.9%) higher price"
+      },
+      "depreciationCurve": {
+        "value": [
+          1,
+          0.72,
+          0.61,
+          0.53,
+          0.46,
+          0.4
+        ],
+        "basis": "judged",
+        "note": "owner convention 2026-11-26: one depreciation curve per brand, matching the i5 sedans and bmw-ix3. CarExpert review flags 'uncertain resale value'; thin wagon volume may mean steeper loss"
+      }
     }
   },
   "lowConfidence": [
@@ -169,6 +246,13 @@
     "bmw-i5-edrive40-m-sport.bootLitresSeatsDown: EV Database figure, convention unstated",
     "bmw-i5-m60-xdrive.bootLitresSeatsDown: EV Database figure, convention unstated",
     "bmw-i5-edrive40-m-sport.insuranceAnnual: judged",
-    "bmw-i5-m60-xdrive.insuranceAnnual: judged"
+    "bmw-i5-m60-xdrive.insuranceAnnual: judged",
+    "bmw-i5-m60-xdrive-touring.availability: BMW AU configurator returned 503 all run; availability rests on CarsGuide 2026/2027, carsales and CarExpert Feb 2026",
+    "bmw-i5-m60-xdrive-touring.bootLitresSeatsDown: 1700 L is very likely a to-the-roof figure, overstating against the belt-line convention",
+    "bmw-i5-m60-xdrive-touring.rangeKm: ADR 501 km from carsales (Redbook) only; BMW AU technical data unreachable",
+    "bmw-i5-m60-xdrive-touring.consumptionKwhPer100km: derived by interpolating EV Database UK WLTP band to the AU range",
+    "bmw-i5-m60-xdrive-touring.bootLitresSeatsUp: CarExpert Feb 2026 review says 500 L against 570 L elsewhere",
+    "bmw-i5-m60-xdrive-touring.depreciationCurve: brand curve by owner convention; low-volume wagon may lose value faster",
+    "bmw-i5-m60-xdrive-touring.insuranceAnnual: judged"
   ]
 }

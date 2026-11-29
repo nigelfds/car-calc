@@ -1,6 +1,6 @@
 {
   "familyId": "mercedes-cla-ev",
-  "researchedAt": "2026-11-26",
+  "researchedAt": "2026-11-29",
   "mode": "update",
   "variants": {
     "mercedes-cla-ev-200-eq": {
@@ -156,6 +156,85 @@
         "basis": "judged",
         "note": "one curve per Mercedes brand by owner convention: matches mercedes-eqa (refreshed 2026-11-26). Steeper than mainstream default on weak Mercedes EV resale (EQA run-out stock at ~$65,490 drive-away against $86,700 RRP)."
       }
+    },
+    "mercedes-cla-ev-200-shooting-brake-eq": {
+      "availability": {
+        "basis": "sourced",
+        "url": "https://www.carexpert.com.au/car-news/2027-mercedes-benz-cla-shooting-brake-price-and-specs-german-brand-returns-to-aussie-wagon-market",
+        "note": "CarExpert 22 Oct 2026: orders open, showroom arrival January 2027; EV Central and RACV agree orders opened 22 October 2026. Single electric Shooting Brake grade at launch; no AWD/350 4MATIC Shooting Brake offered (Chasing Cars says a 350 4MATIC may follow ~Q1 2027, unpriced). mercedes-benz.com.au returns 403, so no configurator check."
+      },
+      "listPrice": {
+        "value": 72990,
+        "basis": "sourced",
+        "url": "https://evcentral.com.au/fancy-an-electric-wagon-mercedes-benz-cla-shooting-brake-electric-priced-at-72990-for-australia-just-790-above-sedan/",
+        "note": "EV Central: 'priced its electric CLA Shooting Brake for Australia at $72,990 before on-road costs'; CarExpert '$72,990 plus on-roads'; Chasing Cars '$72,990 before on roads'; Carsauce/Zecar '$72,990 MRLP, before on-road costs and dealer delivery'. $790 above the held CLA 200 sedan ($72,200), consistent. Manufacturer price list unreachable (403)."
+      },
+      "batteryKwh": {
+        "value": 58,
+        "basis": "sourced",
+        "url": "https://ev-database.org/car/3628/Mercedes-Benz-CLA-Shooting-Brake-200",
+        "note": "usable; EV Database 58.0 kWh usable / 60.0 kWh nominal for the same variant. CarExpert AU gives 58kWh unlabelled; same pack as the CLA 200 sedan (58 kWh usable)."
+      },
+      "rangeKm": {
+        "value": 511,
+        "basis": "sourced",
+        "standard": "WLTP",
+        "url": "https://www.carexpert.com.au/car-news/2027-mercedes-benz-cla-shooting-brake-price-and-specs-german-brand-returns-to-aussie-wagon-market",
+        "note": "Australian claim 'up to 511km' WLTP (CarExpert, EV Central, RACV, Chasing Cars) on standard 18-inch wheels; 19-inch is a $1,200 Sport Package option. Below EV Database WLTP band top (525 km TEL / 445 km TEH), so passes the direction test."
+      },
+      "consumptionKwhPer100km": {
+        "value": 13.2,
+        "basis": "sourced",
+        "url": "https://www.carexpert.com.au/car-news/2027-mercedes-benz-cla-shooting-brake-price-and-specs-german-brand-returns-to-aussie-wagon-market",
+        "note": "Australian claimed 13.2kWh/100km (WLTP, includes charging losses); 58/511 = 11.4, 16% below, within the 25% cross-check."
+      },
+      "bootLitresSeatsUp": {
+        "value": 455,
+        "basis": "sourced",
+        "url": "https://www.carexpert.com.au/car-news/2027-mercedes-benz-cla-shooting-brake-price-and-specs-german-brand-returns-to-aussie-wagon-market",
+        "note": "455 L rear seats up (CarExpert, EV Central, RACV); Mercedes VDA seats-up figure is to the load cover. 101 L frunk not added."
+      },
+      "bootLitresSeatsDown": {
+        "value": 1290,
+        "basis": "sourced",
+        "url": "https://www.carexpert.com.au/car-news/2027-mercedes-benz-cla-shooting-brake-price-and-specs-german-brand-returns-to-aussie-wagon-market",
+        "note": "1,290 L seats folded (CarExpert, RACV, EV Database 1,290 L). Method not stated: a Mercedes maximum figure is probably to the roof rather than the belt line (same caveat as mercedes-glb-ev); no to-the-belt figure found."
+      },
+      "seats": {
+        "value": 5,
+        "basis": "sourced",
+        "url": "https://ev-database.org/car/3628/Mercedes-Benz-CLA-Shooting-Brake-200",
+        "note": "EV Database 5 seats; Australian articles give a 40:20:40 split rear bench."
+      },
+      "towKg": {
+        "value": 1500,
+        "basis": "sourced",
+        "url": "https://ev-database.org/car/3628/Mercedes-Benz-CLA-Shooting-Brake-200",
+        "note": "EV Database (European data) 1500 kg braked for this variant; matches the AU-sourced CLA 200 sedan (1500 kg). Australian Shooting Brake articles omit towing; Mercedes AU spec sheet unreachable (403)."
+      },
+      "warrantyYears": {
+        "value": 5,
+        "basis": "sourced",
+        "url": "https://www.carexpert.com.au/car-news/2027-mercedes-benz-cla-shooting-brake-price-and-specs-german-brand-returns-to-aussie-wagon-market",
+        "note": "5 years/unlimited km vehicle; high-voltage battery 8 years/160,000km"
+      },
+      "insuranceAnnual": {
+        "value": 1950,
+        "basis": "judged",
+        "note": "matches sibling mercedes-cla-ev-200-eq ($72,200, 1950) on the same drivetrain and $790 more; below mercedes-glb-ev-250-plus ($74,990, 2000)."
+      },
+      "depreciationCurve": {
+        "value": [
+          1,
+          0.7,
+          0.58,
+          0.49,
+          0.42,
+          0.36
+        ],
+        "basis": "judged",
+        "note": "one curve per Mercedes brand by owner convention: matches mercedes-cla-ev sedan rows, mercedes-glb-ev and mercedes-eqa. Steeper than mainstream default on weak Mercedes EV resale."
+      }
     }
   },
   "lowConfidence": [
@@ -168,6 +247,13 @@
     "mercedes-cla-ev-200-eq.depreciationCurve: judged, brand convention",
     "mercedes-cla-ev-350-4matic-eq.depreciationCurve: judged, brand convention",
     "mercedes-cla-ev-200-eq.insuranceAnnual: judged",
-    "mercedes-cla-ev-350-4matic-eq.insuranceAnnual: judged"
+    "mercedes-cla-ev-350-4matic-eq.insuranceAnnual: judged",
+    "mercedes-cla-ev-200-shooting-brake-eq.towKg: European EV Database figure; no Australian Shooting Brake towing figure published",
+    "mercedes-cla-ev-200-shooting-brake-eq.bootLitresSeatsDown: 1,290 L method unstated, probably to the roof rather than the belt line",
+    "mercedes-cla-ev-200-shooting-brake-eq.rangeKm: 'up to 511km' headline; sits 41 km above the AU-quoted CLA 200 sedan (470 km) on the same pack, so may be a best-case figure",
+    "mercedes-cla-ev-200-shooting-brake-eq.listPrice: press 'before on-road costs' (four outlets), not the manufacturer price list (403)",
+    "mercedes-cla-ev-200-shooting-brake-eq.availability: orders open per press 22 Oct 2026, deliveries January 2027; configurator unreachable (403)",
+    "mercedes-cla-ev-200-shooting-brake-eq.depreciationCurve: judged, brand convention",
+    "mercedes-cla-ev-200-shooting-brake-eq.insuranceAnnual: judged"
   ]
 }

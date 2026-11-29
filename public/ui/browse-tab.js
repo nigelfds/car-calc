@@ -19,8 +19,10 @@ const normalise = text => String(text ?? '').toLowerCase().normalize('NFKD').rep
 // "from" price, and it is the one + adds to the comparison), with the best
 // range and the trim count alongside.
 //
-// `body` is a body type ('SUV', 'Sedan', 'Hatch', 'Ute'), 'phev' for plug-in
-// hybrids, or '' for everything. The query matches make, model or any
+// `body` is a body type ('SUV', 'Sedan', 'Wagon', 'Other' and so on), 'phev'
+// for plug-in hybrids, or '' for everything. A family sold in two bodies (the
+// Taycan sedan and Cross Turismo wagon) shows under each, and under a body
+// filter its price, trims and range come from that body's trims only. The query matches make, model or any
 // variant name, so "long range" finds every family with a Long Range trim.
 export function browseRows(vehicles, families, { query = '', body = '' } = {}) {
   const words = normalise(query).split(/\s+/).filter(Boolean);
@@ -35,7 +37,9 @@ export function browseRows(vehicles, families, { query = '', body = '' } = {}) {
     const first = variants[0];
     const powertrain = first.powertrain ?? 'bev';
     if (body === 'phev' && powertrain !== 'phev') continue;
-    if (body && body !== 'phev' && first.bodyType !== body) continue;
+    const bodies = [...new Set(variants.map(v => v.bodyType))];
+    const shown = body && body !== 'phev' ? variants.filter(v => v.bodyType === body) : variants;
+    if (!shown.length) continue;
 
     if (words.length) {
       const haystack = normalise([
@@ -44,19 +48,19 @@ export function browseRows(vehicles, families, { query = '', body = '' } = {}) {
       if (!words.every(word => haystack.includes(word))) continue;
     }
 
-    const cheapest = variants.reduce((a, b) => (b.listPrice < a.listPrice ? b : a));
+    const cheapest = shown.reduce((a, b) => (b.listPrice < a.listPrice ? b : a));
     const family = families.find(f => f.id === familyId) ?? null;
     rows.push({
       familyId,
       make: first.make,
       model: first.model,
-      bodyType: first.bodyType,
+      bodyType: shown === variants ? bodies.join(' / ') : body,
       powertrain,
       fromPrice: cheapest.listPrice,
       cheapestId: cheapest.id,
       variantIds: variants.map(v => v.id),
-      trims: variants.length,
-      bestRangeKm: Math.max(...variants.map(v => (powertrain === 'phev' ? v.combinedRangeKm ?? v.rangeKm : v.rangeKm) ?? 0)),
+      trims: shown.length,
+      bestRangeKm: Math.max(...shown.map(v => (powertrain === 'phev' ? v.combinedRangeKm ?? v.rangeKm : v.rangeKm) ?? 0)),
       image: family?.image ?? null
     });
   }

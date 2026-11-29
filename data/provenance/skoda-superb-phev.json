@@ -1,0 +1,109 @@
+{
+  "familyId": "skoda-superb-phev",
+  "researchedAt": "2026-11-29",
+  "mode": "new",
+  "variants": {
+    "skoda-superb-phev-select-wagon": {
+      "availability": {
+        "basis": "sourced",
+        "url": "https://www.skoda.com.au/models/superb-family1/superb-wagon-phev",
+        "note": "Skoda AU Superb Wagon PHEV model page: 'From $66,990' MRDP for vehicles sold and delivered by 31/12/26, with a 'Build your own' configurator link (JS app, grade list not readable as text). skoda.com.au/buy/phev lists 'Škoda Superb Wagon Select Plug-in Hybrid'. MY26 Superb spec sheet has three columns: Sportline 195TSI 4x4 (Sedan), Wagon Select Plug-in Hybrid, Wagon Sportline 195TSI 4x4 — so one plug-in grade, wagon only. Chasing Cars (28 Jun 2026): PHEV 'currently restricted to the wagon body style'. CarExpert (7 Nov 2026) still quotes it on sale."
+      },
+      "listPrice": {
+        "value": 62990,
+        "basis": "sourced",
+        "url": "https://www.carexpert.com.au/car-news/top-five-sub-dollar100k-phevs-for-families-who-dont-want-an-suv",
+        "note": "CarExpert (7 Nov 2026): 'priced at $62,990 before on-road costs'. Agrees: Chasing Cars (5 Mar 2026, 'before on-road costs'), GoAuto (10 Mar 2026, 'from $62,990 before on-roads'), CarsGuide news (5 Mar 2026, 'before on-road costs pricing starting from $62,990') and CarsGuide price page (MSRP $62,990). Skoda AU publishes only the $66,990 MRDP (to 31/12/26); app round-trip of 62,990 gives $66,594, $396 under the MRDP, consistent with the MRDP's CTP and dealer-delivery estimate."
+      },
+      "batteryKwh": {
+        "value": 19.7,
+        "basis": "sourced",
+        "url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/skoda/superb/4generation/346780/",
+        "note": "ADAC Superb Combi iV 1.5 TSI PHEV Sportline (from 11/25, 235/40R19): 25.7 kWh gross / 19.7 kWh net. Skoda AU spec sheet prints 25.7 kWh under 'Gross / Nett', which is the gross figure. Usable used."
+      },
+      "rangeKm": {
+        "value": 125,
+        "basis": "sourced",
+        "standard": "WLTP",
+        "url": "https://www.skoda.com.au/_doc/e07c3f7f-c909-49ae-8913-2d539acb0870",
+        "note": "Skoda AU MY26 Superb spec sheet: 'ENERGY CONSUMPTION (WLTP) Range - Combined up to 125 km' for the Wagon Select PHEV on 235/40 R19. Below European WLTP for the same 19-inch wagon (ADAC 346780: 129 km) and best case (ADAC 346778, 17-inch: 137 km), so accepted per direction test. Launch news (CarExpert, GoAuto, CarsGuide, Mar 2026) quoted 112 km, an earlier European figure; Skoda's current sheet, Skoda's model page and Chasing Cars (Jun 2026) say 125."
+      },
+      "consumptionKwhPer100km": {
+        "value": 15.8,
+        "basis": "derived",
+        "note": "batteryKwh / rangeKm x 100 = 19.7 / 125 x 100 = 15.76 -> 15.8. Same method as skoda-kodiaq-phev. (ADAC's 13.0 kWh/100km is the European WLTP figure on a 129 km range; not used, to keep one standard.)"
+      },
+      "combinedRangeKm": {
+        "value": 974,
+        "basis": "derived",
+        "note": "rangeKm 125 + 45 L tank / 5.3 L/100km x 100 (849.1) = 974.1 -> 974. Tank 45 L from Skoda AU spec sheet (ADAC agrees)."
+      },
+      "fuelConsumptionL100km": {
+        "value": 5.3,
+        "basis": "sourced",
+        "url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/skoda/superb/4generation/346780/",
+        "note": "ADAC WLTP PHEV with empty battery 5.3 L/100km for the Superb Combi iV on 235/40R19 (AU Select tyre size). Same basis as skoda-kodiaq-phev and vw-tayron-phev (5.9, 19-inch SUVs); lower for the lower, lighter-drag wagon body (17-inch Selection 5.0). CarExpert's 800-1000 km real-world combined range is consistent."
+      },
+      "isFuelEfficientForLct": {
+        "value": true,
+        "basis": "sourced",
+        "url": "https://www.skoda.com.au/_doc/e07c3f7f-c909-49ae-8913-2d539acb0870",
+        "note": "Skoda AU spec sheet combined 1.4 (WLTP) L/100km, CO2 33 g/km; at or below 3.5."
+      },
+      "isGreenForVicDuty": {
+        "value": true,
+        "basis": "sourced",
+        "url": "https://www.sro.vic.gov.au/vehicles-and-car-parks/motor-vehicle-duty/understanding-motor-vehicle-duty",
+        "note": "SRO: green car = combined tailpipe CO2 120 g/km or less; Skoda AU spec sheet 33 g/km (WLTP)."
+      },
+      "bootLitresSeatsUp": {
+        "value": 510,
+        "basis": "sourced",
+        "url": "https://www.skoda.com.au/_doc/e07c3f7f-c909-49ae-8913-2d539acb0870",
+        "note": "Skoda AU spec sheet 'Luggage capacity, rear seats up (L) (VDA)' 510 for Wagon Select PHEV (battery fitted; petrol wagon 634). VDA seats-up is to the cover. ADAC and CarExpert agree."
+      },
+      "bootLitresSeatsDown": {
+        "value": 1770,
+        "basis": "sourced",
+        "url": "https://www.skoda.com.au/_doc/e07c3f7f-c909-49ae-8913-2d539acb0870",
+        "note": "Skoda AU spec sheet 'Luggage capacity, rear seats down (L) (VDA)' 1770. Not labelled; Skoda's folded wagon figures are normally to the roof. No belt-line figure found; kept as published, consistent with skoda-kodiaq-phev."
+      },
+      "seats": {
+        "value": 5,
+        "basis": "sourced",
+        "url": "https://www.carsguide.com.au/skoda/superb/price/2026/select-plug-in-hybrid",
+        "note": "CarsGuide price page: wagon, four doors, five seats. Spec sheet: 60/40 split rear bench."
+      },
+      "towKg": {
+        "value": 1800,
+        "basis": "sourced",
+        "url": "https://www.skoda.com.au/_doc/e07c3f7f-c909-49ae-8913-2d539acb0870",
+        "note": "Skoda AU spec sheet braked 1800 kg (750 unbraked) with genuine tow bar; ADAC agrees."
+      },
+      "warrantyYears": {
+        "value": 7,
+        "basis": "sourced",
+        "url": "https://www.skoda.com.au/own/warranty",
+        "note": "Skoda AU: '7 Year/Unlimited Kilometre Warranty for all new Škoda cars'; no servicing condition stated. CarExpert (7 Nov 2026) adds 8 yrs/160,000 km for the hybrid battery."
+      },
+      "insuranceAnnual": {
+        "value": 1800,
+        "basis": "judged",
+        "note": "Matched to skoda-kodiaq-phev-select $1800 at $63,490 and vw-tayron-phev-150tsi-ehybrid-elegance $1800 at $62,390 (same powertrain, near-identical price); vw-tiguan-phev-150tsi-elegance $1750 at $64,590."
+      },
+      "depreciationCurve": {
+        "value": [1, 0.75, 0.65, 0.57, 0.5, 0.44],
+        "basis": "judged",
+        "note": "Skoda brand convention (one curve per brand), as on skoda-kodiaq-phev and skoda-elroq. No model-specific resale evidence: on sale since Mar 2026 with the same $66,990 MRDP throughout."
+      }
+    }
+  },
+  "lowConfidence": [
+    "skoda-superb-phev-select-wagon.insuranceAnnual: judged, matched to Kodiaq PHEV and Tayron eHybrid at the same price",
+    "skoda-superb-phev-select-wagon.depreciationCurve: Skoda brand convention, not model evidence; large-wagon fleet sales may mean heavier loss",
+    "skoda-superb-phev-select-wagon.bootLitresSeatsDown: unlabelled VDA folded figure, probably to the roof; no belt-line figure published",
+    "skoda-superb-phev-select-wagon.fuelConsumptionL100km: European ADAC WLTP battery-empty figure for the 19-inch Sportline Combi, used for the AU Select on the same tyre size",
+    "skoda-superb-phev-select-wagon.listPrice: Skoda AU publishes no RRP, only MRDP; list from CarExpert (7 Nov 2026) and three launch sources",
+    "skoda-superb-phev-select-wagon.rangeKm: AU spec sheet 125 km 'up to' versus 112 km quoted at launch; 125 used as the current Australian manufacturer figure"
+  ]
+}

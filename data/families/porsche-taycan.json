@@ -1,16 +1,17 @@
 {
   "id": "porsche-taycan",
-  "summary": "The Taycan is Porsche's electric four-door sports sedan, and Australian reviewers agree it drives like a Porsche first and an EV second: CarExpert calls it 'a sports car that happens to be an EV' and praises the standard adaptive air suspension, while CarsGuide rates the dynamics superb but finds the rear seat cramped for adults over 180cm. Six of the eleven sedan grades fit under the app's $250,000 ceiling, from the rear-drive Taycan at $181,200 to the 4S Black Edition at $229,700 before on-road costs; the GTS, Turbo, Turbo S and both Turbo GTs are not listed, and the Cross Turismo wagons are excluded as wagons. The strongest arguments against it are cost: a three-year warranty, options that reviewers say can add $50,000-100,000, and Red Book projecting weaker resale than any other Porsche.",
+  "summary": "The Taycan is Porsche's electric four-door sports sedan, also sold as the raised Cross Turismo wagon, and Australian reviewers agree it drives like a Porsche first and an EV second: CarExpert calls it 'a sports car that happens to be an EV' and praises the standard adaptive air suspension, while CarsGuide rates the dynamics superb but finds the rear seat cramped for adults over 180cm. Six of the eleven sedan grades fit under the app's $250,000 ceiling, from the rear-drive Taycan at $181,200 to the 4S Black Edition at $229,700 before on-road costs, as do the 4 and 4S Cross Turismo wagons at $204,100 and $229,800, which CarExpert says handle like a car half their size but finds let down by a shallow boot and tight rear knee room; the GTS, Turbo, Turbo S, both Turbo GTs and the $321,000 Turbo Cross Turismo are not listed. The strongest arguments against it are cost: a three-year warranty, options that reviewers say can add $50,000-100,000, and Red Book projecting weaker resale than any other Porsche.",
   "pros": [
     "800-volt charging at up to 320kW takes the battery from 10 to 80 per cent in about 18 minutes (CarsGuide), down from 37 minutes before the 2024 update, and every grade shares that charging hardware",
     "Standard adaptive air suspension that CarExpert describes as 'very well tuned', with handling reviewers rate as the benchmark for electric sedans",
     "The $203,300 rear-drive Black Edition gets the 97kWh usable Performance Battery Plus and 540km on Porsche Australia's worst-case WLTP figure, the longest-range grade under $250,000",
-    "High-voltage battery covered for eight years or 160,000km, against a three-year vehicle warranty"
+    "High-voltage battery covered for eight years or 160,000km, against a three-year vehicle warranty",
+    "The Cross Turismo wagon rides 30mm higher than the sedan (CarExpert), with more rear headroom and a 405L boot (1,171L folded) against the sedan's 366L, and even the $204,100 4 Cross Turismo gets the 97kWh Performance Battery Plus and 506km as standard, a $12,020 option on the sedan Taycan 4"
   ],
   "cons": [
     "Only a three-year/unlimited-km vehicle warranty, two years short of the Audi e-tron GT's five on the same J1 platform and the Lotus Emeya's five",
     "Rear seat is effectively a two-seater: the centre '4+1' seat is a $1,000 option, and CarsGuide's 183cm tester hit his head on the roof",
-    "Australian sedans get a standard Bose subwoofer that cuts the boot to 366 litres (407L elsewhere), plus an 84L frunk; no towing is approved",
+    "Australian cars get a standard Bose subwoofer that cuts the boot to 366 litres in the sedan (407L elsewhere) and 405L in the Cross Turismo (446L elsewhere), plus an 81-84L frunk; neither body is approved to tow",
     "Red Book projected three-year retained values of 56-60 per cent for the Taycan against 67-69 per cent for the Cayenne and Macan, and every grade sits far above the $91,661 LCT threshold",
     "Entry RWD and Taycan 4 use the 82.3kWh usable battery rated at just 468km and 441km on Porsche Australia's worst-case figures; the bigger pack is a $12,020 option"
   ],
@@ -27,7 +28,15 @@
     "https://carexpert.com.au/car-reviews/2024-porsche-taycan-review-2",
     "https://www.carsguide.com.au/ev/porsche-taycan-94288",
     "https://www.goauto.com.au/amp/porsche/taycan/porsche-evaluating-ev-future-value-program/2024-07-12/94281.html",
-    "https://ev-database.org/car/2098/Porsche-Taycan"
+    "https://ev-database.org/car/2098/Porsche-Taycan",
+    "https://www.porsche.com/australia/models/taycan/taycan-cross-turismo-models/taycan-4-cross-turismo/",
+    "https://www.porsche.com/australia/models/taycan/taycan-cross-turismo-models/taycan-4s-cross-turismo/",
+    "https://configurator.porsche.com/en-AU/mode/model/Y1BBN1",
+    "https://configurator.porsche.com/en-AU/mode/model/Y1BDJ1",
+    "https://www.carexpert.com.au/porsche/taycan/2027",
+    "https://www.carexpert.com.au/car-reviews/2022-porsche-taycan-cross-turismo-review",
+    "https://ev-database.org/car/2110/Porsche-Taycan-4-Cross-Turismo",
+    "https://www.choice.com.au/products/transport/cars/eco-friendly/porsche-taycan-4s-cross-turismo"
   ],
   "sourcedAt": "2026-11-29"
 }

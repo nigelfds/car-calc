@@ -1,16 +1,16 @@
 {
   "id": "byd-seal-6",
-  "summary": "The Seal 6 is Australia's cheapest plug-in hybrid sedan, and reviewers agree the price is the argument: at $34,990 before on-roads it undercuts the petrol-hybrid Toyota Camry it targets while adding a plug, a 491-litre boot and a five-star ANCAP result. Where they are far less generous is the way it drives — the ride and steering draw the sharpest criticism of any recent BYD, and the 55km WLTP electric range is the shortest in the brand's local plug-in line-up. Only one grade, the Essential, is offered on the sedan body, so buyers wanting the sunroof, heated seats or DC charging have to move to the Touring wagon.",
+  "summary": "The Seal 6 is Australia's cheapest plug-in hybrid sedan, and reviewers agree the price is the argument: at $34,990 before on-roads it undercuts the petrol-hybrid Toyota Camry it targets while adding a plug, a 491-litre boot and a five-star ANCAP result. Where they are far less generous is the way it drives — the ride and steering draw the sharpest criticism of any recent BYD, and the 55km WLTP electric range is the shortest in the brand's local plug-in line-up. The sedan comes only as the Essential; the Touring wagon, sold only as the Premium at $39,990, adds a 19kWh battery good for 100km of WLTP electric range and DC charging, and RACV rated it practical and frugal (5.5L/100km over a 996km highway trip), though tyre roar and a firm ride draw criticism.",
   "pros": [
     "At $34,990 before on-road costs it is the cheapest plug-in hybrid sedan on sale in Australia, undercutting the non-plug-in Toyota Camry hybrid it is aimed at ($39,990) while adding 55km of electric-only running",
     "491-litre boot with the seats up and 1370 litres folded — larger than BYD's own Seal battery-electric sedan (400/950L), so the plug-in hardware costs almost nothing in load space",
     "Five-star ANCAP rating (2023-2025 criteria) with 92 per cent adult occupant protection, the highest adult score in ANCAP's release batch, and maximum points in the full-width frontal, side impact and oblique pole tests",
-    "65-litre tank behind a frugal engine (4.4L/100km WLTP with the battery depleted, per BYD UK's technical data) gives roughly 1500km between fills (BYD UK quotes 935 miles), so it does not trade touring range for the plug",
+    "Long touring range on both bodies: the 65-litre tank and a 4.4L/100km battery-depleted WLTP figure (BYD UK) give the sedan roughly 1500km between fills, and the Touring (5.0L/100km on the same basis) about 1400km",
     "Six-year/150,000km warranty with no servicing conditions attached, and the drive battery separately covered for eight years/160,000km"
   ],
   "cons": [
-    "55km of WLTP electric range is the shortest of any BYD plug-in hybrid sold here — half the Seal 6 Touring's 100km and well under the Sealion 6 Essential's 92km — so the petrol engine is involved on most days beyond a short commute",
-    "Charging is AC-only and capped at 3.3kW, with no DC fast-charge capability at all (the Touring Premium gets 6.6kW AC and 26kW DC), so the 10.08kWh pack takes about three hours from 15 to 100 per cent and cannot be topped up on a road trip",
+    "The sedan's 55km of WLTP electric range is the shortest of any BYD plug-in hybrid sold here — half the Seal 6 Touring's 100km and well under the Sealion 6 Essential's 92km — so the petrol engine is involved on most days beyond a short commute",
+    "On the sedan, charging is AC-only and capped at 3.3kW, with no DC fast-charge capability at all (the Touring Premium gets 6.6kW AC and 27kW DC), so the 10.08kWh pack takes about three hours from 15 to 100 per cent and cannot be topped up on a road trip",
     "CarExpert's launch drive described the ride as \"loose and slovenly\" with a floating feel at highway speed, numb steering and both understeer and snap-oversteer at the limit — the driving experience is the car's clear weak point rather than a minor demerit",
     "The 1.1L/100km label figure assumes you start every trip with a full battery; once the pack is depleted BYD's own WLTP figure is 4.4L/100km and CarExpert measured 6.1L/100km on a freeway-heavy test of the mechanically similar Premium, so a buyer who cannot charge at home is left with an ordinary hybrid carrying extra weight"
   ],
@@ -23,7 +23,13 @@
     "https://www.carexpert.com.au/car-reviews/2026-byd-seal-6-dm-i-review-quick-drive",
     "https://www.byd.com/material/byd-site/byd-uk/specifications/SEAL%206%20DM-i-1225-BPS-UK-V2-web.pdf",
     "https://www.ancap.com.au/safety-ratings/byd/seal-6/e9400f",
-    "https://www.sro.vic.gov.au/vehicles-and-car-parks/motor-vehicle-duty/understanding-motor-vehicle-duty"
+    "https://www.sro.vic.gov.au/vehicles-and-car-parks/motor-vehicle-duty/understanding-motor-vehicle-duty",
+    "https://evdealergroup-byd.com.au/configurator/byd-seal-6-touring",
+    "https://bydautomotive.com.au/seal-6-touring",
+    "https://bydautomotive.com.au/brochures/BYD-SEAL-6-TOURING-2026.pdf",
+    "https://www.byd.com/material/byd-site/byd-uk/specifications/SEAL%206%20DM-i%20TOURING-1225-BPS-UK-V2-web.pdf",
+    "https://www.carexpert.com.au/byd/seal-6/2026-premium-1-5l-station-wagon-fwd-electric-jskagaka20260407",
+    "https://www.racv.com.au/royalauto/car-reviews/byd/2026-byd-seal-6-touring-review.html"
   ],
-  "sourcedAt": "2026-11-26"
+  "sourcedAt": "2026-11-29"
 }

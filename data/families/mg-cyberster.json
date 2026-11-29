@@ -1,0 +1,35 @@
+{
+  "id": "mg-cyberster",
+  "summary": "The Cyberster is MG's electric two-seat roadster with scissor doors and a powered fabric roof, sold in Australia as a rear-drive 77kWh RWD at $99,900 and a dual-motor 77kWh AWD at $115,000 before on-road costs, both well past the LCT threshold. Australian reviewers agree it is a head-turning, comfortable and surprisingly liveable grand tourer rather than a sharp sports car: CarExpert and RACV praise the supple ride and the AWD's 3.2-second sprint, while Chasing Cars and RACV call it heavy at close to two tonnes and less engaging than its looks promise. It is a niche, low-volume car with no comparison class in this app, so it appears in All cars but not in Find a car.",
+  "pros": [
+    "The AWD's 375kW/725Nm claims 0-100km/h in 3.2 seconds; even the cheaper RWD's 250kW/475Nm does it in 5.2 seconds",
+    "The RWD claims 507km WLTP from the same 77kWh pack (74.4kWh usable), 64km more than the AWD's 443km, for $15,100 less, and swaps the AWD's Alcantara for Nappa leather on 19-inch wheels",
+    "Reviewers rate it a comfortable everyday roadster: CarExpert calls the suspension 'more supple than you'd expect' and RACV found the ride a pleasant surprise on 20-inch wheels; the electric roof works at up to 50km/h",
+    "249-litre flat-floored boot that is the same roof up or down, which RACV found enough for a week away for two",
+    "Seven years/unlimited km warranty unconditionally, extended to 10 years/250,000km if every service is done at an MG dealer; the high-voltage battery is covered for 7 years/150,000km"
+  ],
+  "cons": [
+    "Heavy for a roadster at 1,885kg (RWD) to 1,985kg (AWD) tare, and Chasing Cars found the ride busy on lumpy roads while CarExpert and RACV judged it less engaging than a sports car should be",
+    "Strictly two seats, no frunk or under-floor storage, no spare tyre (repair kit only), and RACV quotes about $800-1,000 per run-flat tyre",
+    "Scissor doors are awkward in tight parking spaces and at chargers, and DC charging peaks at 144kW, with MG quoting 34 minutes for 30-80 per cent",
+    "Not rated to tow in the AU spec data most sources carry (CarsGuide lists 0kg, Choice 'No Towing')",
+    "Resale is the big unknown: only 19 were sold to the end of March 2025, MG added the RWD at $15,100 under the launch price within six months, and carsales' indicative guide for 2025 cars is $63,200-86,100"
+  ],
+  "sources": [
+    "https://www.mgmotor.com.au/configurator/cyberster?ref=website",
+    "https://www.mgmotor.com.au/vehicles/cyberster",
+    "https://www.mgmotor.com.au/brochures/MG_CYBERSTER_2026_v2.pdf",
+    "https://mgmotor.com.au/explore/warranty",
+    "https://www.carexpert.com.au/car-reviews/2025-mg-cyberster-review",
+    "https://www.carexpert.com.au/car-news/mg-cyberster-new-rwd-drop-top-ev-adds-more-range-for-less-cash",
+    "https://goauto.com.au/new-models/mg/cyberster/rwd/2025-04-27/96277.html",
+    "https://chasingcars.com.au/reviews/sports-cars/mg-cyberster-2025-review",
+    "https://www.racv.com.au/royalauto/car-reviews/mg/2025-mg-cyberster-review.html",
+    "https://ev-database.org/car/2202/MG-Cyberster-Trophy",
+    "https://ev-database.org/car/2203/MG-Cyberster-GT",
+    "https://www.carsguide.com.au/mg/cyberster/towing-capacity/2026",
+    "https://www.choice.com.au/products/transport/cars/eco-friendly/mg-cyberster",
+    "https://www.carsales.com.au/research/mg/cyberster/2025/"
+  ],
+  "sourcedAt": "2026-11-29"
+}
