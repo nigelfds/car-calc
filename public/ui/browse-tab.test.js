@@ -149,3 +149,24 @@ test('the detail opens with the first sentence of the review and keeps the rest 
   assert.match(html, /browse-detail__summary">One\.<\/p>/);
   assert.match(html, /What reviewers say<\/summary>\s*<p>One\. Two\.<\/p>/);
 });
+
+test('the detail carries the same spec rows as Compare, for the chosen trim', () => {
+  const trims = [
+    { ...fleet[0], bootLitresSeatsUp: 513, bootLitresSeatsDown: 1300, seats: 5, towKg: 1500, warrantyYears: 7 },
+    { ...fleet[1], bootLitresSeatsUp: 513, bootLitresSeatsDown: 1300, seats: 5, towKg: 1800, warrantyYears: 7 }
+  ];
+  const fakeSpecs = v => ({ groups: [
+    { key: 'practicality', label: 'Practicality', rows: [
+      { key: 'towKg', label: 'Braked towing', format: 'integer', unit: 'kg', values: [v.towKg], caveats: [] }
+    ] }
+  ] });
+  let html = browseDetailMarkup(trims, null, { specsFor: fakeSpecs, selectedId: 'ev5-gt',
+    costFor: () => ({ novated: { monthlyCost: 900 }, loan: { monthlyCost: 1500 }, upfront: { detail: { driveAway: 60000 } } }) });
+  assert.match(html, /Full specs/);
+  assert.match(html, /data-spec-variant="ev5-gt"\s+aria-pressed="true"/);
+  assert.match(html, /Braked towing<\/dt>\s*<dd>1,800 kg/);
+  assert.match(html, /Novated lease, per month<\/dt><dd>\$900/);
+  // Defaults to the cheapest trim when none is chosen.
+  html = browseDetailMarkup(trims, null, { specsFor: fakeSpecs });
+  assert.match(html, /Braked towing<\/dt>\s*<dd>1,500 kg/);
+});
