@@ -2,7 +2,7 @@
 // state to the DOM, and keeps the verdict, chart, shortlist and URL in
 // sync. Ranking and filtering are local and deterministic (calc/rank.js,
 // ui/cars.js) so they can run on every keystroke or drag with no network
-// call. After the one /api/dataset fetch at boot this file makes no network
+// call. After the one /dataset.json fetch at boot this file makes no network
 // calls at all: the free-text parse and the verdict explanation that used
 // them are currently unwired (see the note where maybeExplain used to be).
 
@@ -11,7 +11,7 @@ import { renderInputs, bindPresets, syncPresets, renderEchoes } from './sections
 import { verdictAt, renderVerdict, renderRatesPanel, debounce } from './slider.js';
 import { renderChart } from './crossover-chart.js';
 import {
-  filterVehicles, cardModel, renderCards, datasetStats, diagnoseEmptyFilters
+  filterVehicles, cardModel, renderCards, datasetStats, datasetStatsLine, diagnoseEmptyFilters
 } from './cars.js';
 import { rankVehicles, bracketAroundPrice } from '../../calc/rank.js';
 import { fbtCliff } from '../../calc/compare.js';
@@ -129,10 +129,10 @@ function syncFieldInputs(root, state) {
 }
 
 export function start(root = document) {
-  return fetch('/api/dataset')
+  return fetch('/dataset.json')
     .then(res => res.json())
     .then(dataset => boot(root, dataset))
-    .catch(err => console.error('Could not load /api/dataset', err));
+    .catch(err => console.error('Could not load /dataset.json', err));
 }
 
 function boot(root, dataset) {
@@ -542,15 +542,7 @@ function boot(root, dataset) {
   // during a session, so this does not belong in render().
   const statsEl = root.querySelector('#dataset-stats');
   if (statsEl) {
-    const stats = datasetStats({ vehicles, families });
-    statsEl.textContent = [
-      // "cars" for the model count was ambiguous — it read as either the
-      // number of brands or the number of buyable variants, and was neither.
-      `${stats.brands} brands`,
-      `${stats.models} models`,
-      `${stats.variants} variants`,
-      stats.updated ? `last updated ${stats.updated}` : null
-    ].filter(Boolean).join(' · ');
+    statsEl.textContent = datasetStatsLine(datasetStats({ vehicles, families }));
   }
 
   const slider = root.querySelector('#budgetSlider');
