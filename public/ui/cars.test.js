@@ -19,6 +19,18 @@ test('body type filters the fleet', () => {
   assert.deepEqual(filterVehicles(fleet, { bodyTypes: ['SUV'] }).map(v => v.id), ['a']);
 });
 
+test('an Other body (a roadster) never ranks in Find a car, even with no body filter', () => {
+  const withRoadster = [...fleet, { id: 'r', familyId: 'fr', make: 'MG', model: 'Cyberster', bodyType: 'Other', bootLitresSeatsUp: 249, rangeKm: 443, seats: 2, listPrice: 99000 }];
+  assert.deepEqual(filterVehicles(withRoadster, {}).map(v => v.id), ['a', 'b']);
+  assert.deepEqual(filterVehicles(withRoadster, { bodyTypes: ['Other'] }).map(v => v.id), []);
+});
+
+test('Wagon filters like any other body type', () => {
+  const withWagon = [...fleet, { id: 'w', familyId: 'fw', make: 'Mercedes-Benz', model: 'CLA Shooting Brake', bodyType: 'Wagon', bootLitresSeatsUp: 455, rangeKm: 760, seats: 5, listPrice: 72990 }];
+  assert.deepEqual(filterVehicles(withWagon, { bodyTypes: ['Wagon'] }).map(v => v.id), ['w']);
+  assert.deepEqual(filterVehicles(withWagon, {}).map(v => v.id), ['a', 'b', 'w']);
+});
+
 test('a boot minimum excludes cars that fall short', () => {
   assert.deepEqual(filterVehicles(fleet, { minBootLitres: 500 }).map(v => v.id), ['a']);
 });
