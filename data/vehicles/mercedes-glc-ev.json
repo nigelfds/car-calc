@@ -1,0 +1,22 @@
+[
+  {
+    "id": "mercedes-glc-ev-400-4matic",
+    "familyId": "mercedes-glc-ev",
+    "make": "Mercedes-Benz",
+    "model": "GLC",
+    "variant": "400 4MATIC",
+    "bodyType": "SUV",
+    "listPrice": 112200,
+    "batteryKwh": 94,
+    "rangeKm": 630,
+    "consumptionKwhPer100km": 17.1,
+    "bootLitresSeatsUp": 570,
+    "bootLitresSeatsDown": 1740,
+    "seats": 5,
+    "towKg": 2400,
+    "warrantyYears": 5,
+    "insuranceAnnual": 2900,
+    "depreciationCurve": [1, 0.7, 0.58, 0.49, 0.42, 0.36],
+    "sourcedAt": "2026-11-29"
+  }
+]

@@ -1,0 +1,110 @@
+{
+  "familyId": "vw-touareg-phev",
+  "researchedAt": "2026-11-29",
+  "mode": "new",
+  "variants": {
+    "vw-touareg-phev-r-ehybrid": {
+      "availability": {
+        "basis": "sourced",
+        "url": "https://www.volkswagen.com.au/en/models/touareg-r.html",
+        "note": "RUN-OUT, stock only. VW AU Touareg R page carries an MRDP disclaimer for 'new MY26 Touareg R eHybrid 8-Speed Automatic purchased from 01/10/2026 and delivered by 31/12/2026' and an offer-and-pricing link for model code RC8RZJ/26 (the only R model code; Touareg range page lists four diesel grades plus Touareg R). John Hughes VW dealer page carries the same MY26 MRDP offer and a purchase window to 31/12/2026. CarExpert (20 May 2026): production ended at Bratislava end of March 2026, VW AU secured final units to supply the market 'toward the end of the year'; CarExpert (17 Oct 2025): order books closed March 2026. MRDP dollar amount not readable (JS app)."
+      },
+      "listPrice": {
+        "value": 139990,
+        "basis": "sourced",
+        "url": "https://www.carexpert.com.au/volkswagen/touareg/2026-r-3l-suv-4x4-electric-jsfwsmka20260701",
+        "note": "CarExpert spec record (release 3 July 2026): from $139,990 'before on-road costs'; drive-away $149,107 Sydney. Same $139,990 on CarExpert's 7 March 2026 record. EV Central lists $139,990 plus on-road costs (flagged estimate). Price history: $129,990 at 2024 launch (CarExpert, Chasing Cars), $133,490 (2025), $136,790 (1 Dec 2025 record), $139,990 from March 2026. CarsGuide 2027 page lists both 'R Ehybrid' $133,490 and 'R Ehybrid Final Edition' $139,990 MSRP; VW AU shows only one R model code, so treated as one grade at the current price. Lead of ~$129,990 contradicted (that was the 2024 launch price)."
+      },
+      "batteryKwh": {
+        "value": 14.3,
+        "basis": "sourced",
+        "url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/touareg/iii-facelift/345206/",
+        "note": "ADAC Touareg R Final Edition: Brutto 17,9 kWh, Netto 14,3 kWh. VW AU MY26 brochure gives 17.9 kWh labelled gross; CarExpert 2024 review gives 14.3 kWh net."
+      },
+      "rangeKm": {
+        "value": 46,
+        "basis": "sourced",
+        "standard": "WLTP",
+        "url": "https://www.carexpert.com.au/volkswagen/touareg/2026-r-3l-suv-4x4-electric-jsfwsmka20260701",
+        "note": "CarExpert record for the current ($139,990, 2026) build: 46 km WLTP all-electric, paired with the 5.7 L/100km, 130 g/km UF-weighted label. VW AU MY26 brochure and web page still print 51 km (ADR 81/02), which is the older WLTP figure (ADAC 328692, 10/23-10/25, 20-inch: 51 km); the current EU Final Edition is 49 km on 20-inch (ADAC 345206) and the AU car runs 22-inch, so 51 fails the direction test and 46 is used. Chasing Cars achieved 43 km real-world."
+      },
+      "consumptionKwhPer100km": {
+        "value": 31.1,
+        "basis": "derived",
+        "note": "batteryKwh / rangeKm x 100 = 14.3 / 46 x 100 = 31.09. Chasing Cars measured 33 kWh/100km on battery. VW AU's 211 Wh/km is a different (weighted) quantity and not used."
+      },
+      "combinedRangeKm": {
+        "value": 844,
+        "basis": "derived",
+        "note": "rangeKm 46 + 75 L tank / 9.4 L/100km x 100 (797.9) = 843.9, rounded 844. Tank 75 L from VW AU MY26 brochure and ADAC."
+      },
+      "fuelConsumptionL100km": {
+        "value": 9.4,
+        "basis": "sourced",
+        "url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/touareg/iii-facelift/345206/",
+        "note": "ADAC 'Verbrauch kombiniert (WLTP) PHEV (Batterie leer)' 9,4 L/100km for Touareg R Final Edition on 285/45R20 (pre-Final Edition 328692: 9,2). AU car is on 22-inch so the local figure is likely slightly higher; Chasing Cars estimated about 10 L/100km battery-depleted. Same ADAC battery-empty basis as vw-tayron-phev. Sibling check: below porsche-cayenne-phev 10.2 (same platform, newer larger-battery car)."
+      },
+      "isFuelEfficientForLct": {
+        "value": false,
+        "basis": "sourced",
+        "url": "https://www.volkswagen.com.au/content/dam/onehub_pkw/importers/au/pdfs/showroom-brochures-live/Touareg-MY26-Brochure.pdf",
+        "note": "VW AU MY26 brochure technical specifications: R combined 5.7 L/100km (ADR 81/02), above 3.5. CarExpert's 2026 records agree (5.7 L/100km, 130 g/km, 'HEV UF Weighted'). The VW AU web page still shows 3.3 L/100km and the MY25 spec sheet 3.0 L/100km / 67 g/km: superseded certification."
+      },
+      "isGreenForVicDuty": {
+        "value": false,
+        "basis": "sourced",
+        "url": "https://www.sro.vic.gov.au/vehicles-and-car-parks/motor-vehicle-duty/understanding-motor-vehicle-duty",
+        "note": "SRO green passenger car = combined tailpipe CO2 120 g/km or less; VW AU MY26 brochure gives 130 g/km for the R. MY25 certification was 67 g/km (would have qualified)."
+      },
+      "bootLitresSeatsUp": {
+        "value": 665,
+        "basis": "sourced",
+        "url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/touareg/iii-facelift/345206/",
+        "note": "ADAC 'Kofferraumvolumen normal' 665 L for the Touareg R (battery fitted), VDA to the cover. VW AU brochure and CarExpert/Chasing Cars quote 810 L for every grade including R, which is the diesel figure (brochure marks luggage data as 'sourced from overseas data') - the petrol-twin trap."
+      },
+      "bootLitresSeatsDown": {
+        "value": 1675,
+        "basis": "sourced",
+        "url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/touareg/iii-facelift/345206/",
+        "note": "ADAC 1675 L 'dachhoch mit umgeklappter Ruecksitzbank' (to the roof, not belt line); consistent with vw-tayron-phev's to-roof convention. No belt-line folded figure found. AU brochure 1800 L is the diesel figure."
+      },
+      "seats": {
+        "value": 5,
+        "basis": "sourced",
+        "url": "https://www.carexpert.com.au/volkswagen/touareg/2026-r-3l-suv-4x4-electric-jsfwsmka20260701",
+        "note": "CarExpert: 5 seats (2+3); ADAC: 5."
+      },
+      "towKg": {
+        "value": 3500,
+        "basis": "sourced",
+        "url": "https://www.volkswagen.com.au/content/dam/onehub_pkw/importers/au/pdfs/showroom-brochures-live/Touareg-MY26-Brochure.pdf",
+        "note": "VW AU towing table: 340PHEV R, model code RC8RZJ, braked 3,500 kg, unbraked 750 kg, max downball 220 kg (table footnote says data valid for MY2024 vehicles). ADAC and CarExpert agree on 3500."
+      },
+      "warrantyYears": {
+        "value": 5,
+        "basis": "sourced",
+        "url": "https://www.carexpert.com.au/volkswagen/touareg/2026-r-3l-suv-4x4-electric-jsfwsmka20260701",
+        "note": "CarExpert: 60 months / unlimited km, battery 96 months / 160,000 km. VW AU's 5-year warranty is unconditional (as recorded for vw-tayron-phev). VW AU warranty page URL returned 404."
+      },
+      "insuranceAnnual": {
+        "value": 3100,
+        "basis": "judged",
+        "note": "Anchors: land-rover-defender-phev-110-p300e-x-dynamic-se $3000 at $136,800, zeekr-009-6-seat-awd $3200 at $139,900, porsche-macan-electric-4 $3200 at $137,600, porsche-cayenne-phev-e-hybrid $3400 at $164,800 (same platform). VW badge and dealer network below Porsche; 340kW R performance rating above a Defender P300e."
+      },
+      "depreciationCurve": {
+        "value": [1, 0.72, 0.61, 0.53, 0.46, 0.4],
+        "basis": "judged",
+        "note": "VW brand convention, identical to vw-tiguan-phev, vw-tayron-phev and vw-id5 rows (one curve per brand). Run-out/discontinuation with no successor could depress resale further, but no residual-value evidence found, so no deviation."
+      }
+    }
+  },
+  "lowConfidence": [
+    "vw-touareg-phev-r-ehybrid.availability: run-out stock only; order books closed March 2026 and VW AU expects stock to be exhausted around end of 2026; MRDP offer runs to 31/12/2026 delivery; no VW AU configurator price was readable",
+    "vw-touareg-phev-r-ehybrid.listPrice: $139,990 from CarExpert (and EV Central, flagged estimate), not from a VW AU price list; CarsGuide splits it into $133,490 R and $139,990 R Final Edition; dealers are likely discounting run-out stock",
+    "vw-touareg-phev-r-ehybrid.rangeKm: 46 km from CarExpert's database record for the current certification; VW AU brochure and web page still print 51 km (older WLTP)",
+    "vw-touareg-phev-r-ehybrid.isGreenForVicDuty / isFuelEfficientForLct: false rests on the MY26 brochure's 5.7 L/100km and 130 g/km; the VW AU web page still shows 3.3 L/100km and MY25 stock was certified at 67 g/km, so an older-build unit could qualify for both (worth about $3,900 in Victorian duty at this price)",
+    "vw-touareg-phev-r-ehybrid.fuelConsumptionL100km: European WLTP battery-empty on 20-inch wheels; AU car is on 22-inch, likely slightly higher (Chasing Cars ~10 L/100km)",
+    "vw-touareg-phev-r-ehybrid.bootLitresSeatsUp/bootLitresSeatsDown: ADAC European figures; VW AU publishes only the diesel's 810/1800; folded figure is to the roof",
+    "vw-touareg-phev-r-ehybrid.insuranceAnnual and depreciationCurve: judged"
+  ]
+}

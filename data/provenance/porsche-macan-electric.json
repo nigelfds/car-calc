@@ -1,0 +1,411 @@
+{
+  "familyId": "porsche-macan-electric",
+  "researchedAt": "2026-11-29",
+  "mode": "new",
+  "variants": {
+    "porsche-macan-electric-rwd": {
+      "availability": {
+        "basis": "sourced",
+        "url": "https://configurator.porsche.com/en-AU/mode/model/XABAA1",
+        "note": "Live 2027 Macan configurator entry (en-AU) linked from Porsche AU model page; base price not rendered to fetch, only option prices and 'Calculate Price' drive-away link."
+      },
+      "listPrice": {
+        "value": 129800,
+        "basis": "sourced",
+        "url": "https://www.carexpert.com.au/car-news/2026-porsche-macan-gts-ev-revealed-and-priced-for-australia",
+        "note": "CarExpert 22 Oct 2025: entry rear-drive Macan '$129,800 before on-roads'; EVCentral review updated 25 Oct 2026 repeats '$129,800 before on-road costs'; CarsGuide 2027 price table $129,800 MSRP. Cross-check: Porsche AU configurator hides base prices; CarExpert's current (2026-07-01) Sydney drive-away listings ($138,303 / $146,493 / $158,778 / $198,993 for RWD / 4 / 4S / Turbo) minus NSW duty on these list prices leave an identical $2,913 non-duty remainder on every grade, which a wrong list price would not replicate. GTS listing (2025-10-22, $181,773) leaves $3,018."
+      },
+      "batteryKwh": {
+        "value": 94.9,
+        "basis": "sourced",
+        "url": "https://ev-database.org/car/3703/Porsche-Macan-Electric",
+        "note": "Usable 94.9 kWh of 100.0 kWh gross (EV Database, MY27). Porsche newsroom: 'gross energy content of 100 kWh, of which roughly 95 kWh can be actively used' (https://newsroom.porsche.com/en/press-kits/the-new-porsche-macan/Batterie-und-Laden.html); Porsche AU page shows the same 100.0 kWh gross pack on every grade."
+      },
+      "rangeKm": {
+        "value": 529,
+        "basis": "sourced",
+        "standard": "WLTP",
+        "url": "https://www.porsche.com/australia/models/macan/macan-electric-models/macan-electric/",
+        "note": "Porsche AU 2027 technical data 'WLTP Electric range combined (Vehicle High)'. Lower than the EU WLTP band (porsche.com/international), so per the direction test this is a WLTP-derived local figure; it is the worst-equipped (Vehicle High) case, so a standard 20-inch car likely does somewhat better."
+      },
+      "consumptionKwhPer100km": {
+        "value": 19.9,
+        "basis": "sourced",
+        "url": "https://www.porsche.com/australia/models/macan/macan-electric-models/macan-electric/",
+        "note": "Porsche AU 'Electric energy consumption combined (Vehicle High)', same configuration as rangeKm; includes charging losses, so it sits 11-15% above batteryKwh/rangeKm."
+      },
+      "bootLitresSeatsUp": {
+        "value": 518,
+        "basis": "sourced",
+        "url": "https://www.porsche.com/australia/models/macan/macan-electric-models/macan-electric/",
+        "note": "Porsche AU 'up to the upper edge of the rear seats', taken as to-the-cover (same convention as porsche-cayenne-phev). 518 L is the figure without the Bose/Burmester sub-floor; 480 L with Bose. 84 L frunk not added."
+      },
+      "bootLitresSeatsDown": {
+        "value": 1326,
+        "basis": "sourced",
+        "url": "https://www.porsche.com/australia/models/macan/macan-electric-models/macan-electric/",
+        "note": "Porsche AU 'behind front seats, up to roof' - to the roof, not the belt line; no to-belt-line figure found (as porsche-cayenne-phev)."
+      },
+      "seats": {
+        "value": 5,
+        "basis": "sourced",
+        "url": "https://www.porsche.com/australia/models/macan/macan-electric-models/macan-electric/",
+        "note": "Porsche AU '4+1 seats'."
+      },
+      "towKg": {
+        "value": 2000,
+        "basis": "sourced",
+        "url": "https://www.porsche.com/australia/models/macan/macan-electric-models/macan-electric/",
+        "note": "Porsche AU technical data 'Max. towing load (braked)'."
+      },
+      "warrantyYears": {
+        "value": 3,
+        "basis": "sourced",
+        "url": "https://www.carsguide.com.au/luxury/porsche-macan-gts-101933",
+        "note": "'three-year/unlimited kilometre warranty'; HV battery 8 years/160,000 km. Same per EVCentral Oct 2026 and CarExpert Sep 2025."
+      },
+      "insuranceAnnual": {
+        "value": 3100,
+        "basis": "judged",
+        "note": "Porsche scale from porsche-cayenne-phev ($3,400 at $164,800, ~$100 per $5-7k; S E-Hybrid $3,800 at $187,800) extended down by list price, checked against audi-q6-e-tron-sq6 ($3,500 at $129,900), polestar-3-dual-motor ($3,200 at $131,100) and bmw-ix-xdrive45-m-sport ($3,200 at $142,900)."
+      },
+      "depreciationCurve": {
+        "value": [
+          1,
+          0.73,
+          0.62,
+          0.54,
+          0.47,
+          0.41
+        ],
+        "basis": "judged",
+        "note": "Porsche brand convention from porsche-cayenne-phev, stepped by list price (lowest step); not extended above the Cayenne's top step. No Porsche-specific BEV resale data; weak Macan EV sales (EVCentral: 97 in Jan-Feb 2026) noted but not treated as resale evidence. audi-q6-e-tron on the same platform uses a steeper 0.67 year-one."
+      }
+    },
+    "porsche-macan-electric-4": {
+      "availability": {
+        "basis": "sourced",
+        "url": "https://configurator.porsche.com/en-AU/mode/model/XABBB1",
+        "note": "Live 2027 Macan configurator entry (en-AU) linked from Porsche AU model page; base price not rendered to fetch, only option prices and 'Calculate Price' drive-away link."
+      },
+      "listPrice": {
+        "value": 137600,
+        "basis": "sourced",
+        "url": "https://www.carexpert.com.au/car-news/2026-porsche-macan-gts-ev-revealed-and-priced-for-australia",
+        "note": "CarExpert 22 Oct 2025: Macan 4 '$137,600 plus ORCs'; CarsGuide 2027 price table $137,600 MSRP. Cross-check: Porsche AU configurator hides base prices; CarExpert's current (2026-07-01) Sydney drive-away listings ($138,303 / $146,493 / $158,778 / $198,993 for RWD / 4 / 4S / Turbo) minus NSW duty on these list prices leave an identical $2,913 non-duty remainder on every grade, which a wrong list price would not replicate. GTS listing (2025-10-22, $181,773) leaves $3,018."
+      },
+      "batteryKwh": {
+        "value": 94.9,
+        "basis": "sourced",
+        "url": "https://ev-database.org/car/3703/Porsche-Macan-Electric",
+        "note": "Usable 94.9 kWh of 100.0 kWh gross (EV Database, MY27). Porsche newsroom: 'gross energy content of 100 kWh, of which roughly 95 kWh can be actively used' (https://newsroom.porsche.com/en/press-kits/the-new-porsche-macan/Batterie-und-Laden.html); Porsche AU page shows the same 100.0 kWh gross pack on every grade."
+      },
+      "rangeKm": {
+        "value": 509,
+        "basis": "sourced",
+        "standard": "WLTP",
+        "url": "https://www.porsche.com/australia/models/macan/macan-electric-models/macan-4-electric/",
+        "note": "Porsche AU 2027 technical data 'WLTP Electric range combined (Vehicle High)'. Lower than the EU WLTP band (porsche.com/international), so per the direction test this is a WLTP-derived local figure; it is the worst-equipped (Vehicle High) case, so a standard 20-inch car likely does somewhat better."
+      },
+      "consumptionKwhPer100km": {
+        "value": 21.0,
+        "basis": "sourced",
+        "url": "https://www.porsche.com/australia/models/macan/macan-electric-models/macan-4-electric/",
+        "note": "Porsche AU 'Electric energy consumption combined (Vehicle High)', same configuration as rangeKm; includes charging losses, so it sits 11-15% above batteryKwh/rangeKm."
+      },
+      "bootLitresSeatsUp": {
+        "value": 518,
+        "basis": "sourced",
+        "url": "https://www.porsche.com/australia/models/macan/macan-electric-models/macan-4-electric/",
+        "note": "Porsche AU 'up to the upper edge of the rear seats', taken as to-the-cover (same convention as porsche-cayenne-phev). 518 L is the figure without the Bose/Burmester sub-floor; 480 L with Bose. 84 L frunk not added."
+      },
+      "bootLitresSeatsDown": {
+        "value": 1326,
+        "basis": "sourced",
+        "url": "https://www.porsche.com/australia/models/macan/macan-electric-models/macan-4-electric/",
+        "note": "Porsche AU 'behind front seats, up to roof' - to the roof, not the belt line; no to-belt-line figure found (as porsche-cayenne-phev)."
+      },
+      "seats": {
+        "value": 5,
+        "basis": "sourced",
+        "url": "https://www.porsche.com/australia/models/macan/macan-electric-models/macan-4-electric/",
+        "note": "Porsche AU '4+1 seats'."
+      },
+      "towKg": {
+        "value": 2500,
+        "basis": "sourced",
+        "url": "https://www.porsche.com/australia/models/macan/macan-electric-models/macan-4-electric/",
+        "note": "Porsche AU technical data 'Max. towing load (braked)'."
+      },
+      "warrantyYears": {
+        "value": 3,
+        "basis": "sourced",
+        "url": "https://www.carsguide.com.au/luxury/porsche-macan-gts-101933",
+        "note": "'three-year/unlimited kilometre warranty'; HV battery 8 years/160,000 km. Same per EVCentral Oct 2026 and CarExpert Sep 2025."
+      },
+      "insuranceAnnual": {
+        "value": 3200,
+        "basis": "judged",
+        "note": "Porsche scale from porsche-cayenne-phev ($3,400 at $164,800, ~$100 per $5-7k; S E-Hybrid $3,800 at $187,800) extended down by list price, checked against audi-q6-e-tron-sq6 ($3,500 at $129,900), polestar-3-dual-motor ($3,200 at $131,100) and bmw-ix-xdrive45-m-sport ($3,200 at $142,900)."
+      },
+      "depreciationCurve": {
+        "value": [
+          1,
+          0.73,
+          0.62,
+          0.54,
+          0.47,
+          0.41
+        ],
+        "basis": "judged",
+        "note": "Porsche brand convention from porsche-cayenne-phev, stepped by list price (lowest step); not extended above the Cayenne's top step. No Porsche-specific BEV resale data; weak Macan EV sales (EVCentral: 97 in Jan-Feb 2026) noted but not treated as resale evidence. audi-q6-e-tron on the same platform uses a steeper 0.67 year-one."
+      }
+    },
+    "porsche-macan-electric-4s": {
+      "availability": {
+        "basis": "sourced",
+        "url": "https://configurator.porsche.com/en-AU/mode/model/XABDC1",
+        "note": "Live 2027 Macan configurator entry (en-AU) linked from Porsche AU model page; base price not rendered to fetch, only option prices and 'Calculate Price' drive-away link."
+      },
+      "listPrice": {
+        "value": 149300,
+        "basis": "sourced",
+        "url": "https://www.carexpert.com.au/car-news/2026-porsche-macan-gts-ev-revealed-and-priced-for-australia",
+        "note": "CarExpert 22 Oct 2025: Macan 4S '$149,300 plus ORCs'; CarsGuide 2027 price table $149,300 MSRP. Cross-check: Porsche AU configurator hides base prices; CarExpert's current (2026-07-01) Sydney drive-away listings ($138,303 / $146,493 / $158,778 / $198,993 for RWD / 4 / 4S / Turbo) minus NSW duty on these list prices leave an identical $2,913 non-duty remainder on every grade, which a wrong list price would not replicate. GTS listing (2025-10-22, $181,773) leaves $3,018."
+      },
+      "batteryKwh": {
+        "value": 94.9,
+        "basis": "sourced",
+        "url": "https://ev-database.org/car/3703/Porsche-Macan-Electric",
+        "note": "Usable 94.9 kWh of 100.0 kWh gross (EV Database, MY27). Porsche newsroom: 'gross energy content of 100 kWh, of which roughly 95 kWh can be actively used' (https://newsroom.porsche.com/en/press-kits/the-new-porsche-macan/Batterie-und-Laden.html); Porsche AU page shows the same 100.0 kWh gross pack on every grade."
+      },
+      "rangeKm": {
+        "value": 507,
+        "basis": "sourced",
+        "standard": "WLTP",
+        "url": "https://www.porsche.com/australia/models/macan/macan-electric-models/macan-4s-electric/",
+        "note": "Porsche AU 2027 technical data 'WLTP Electric range combined (Vehicle High)'. Lower than the EU WLTP band (porsche.com/international), so per the direction test this is a WLTP-derived local figure; it is the worst-equipped (Vehicle High) case, so a standard 20-inch car likely does somewhat better."
+      },
+      "consumptionKwhPer100km": {
+        "value": 21.0,
+        "basis": "sourced",
+        "url": "https://www.porsche.com/australia/models/macan/macan-electric-models/macan-4s-electric/",
+        "note": "Porsche AU 'Electric energy consumption combined (Vehicle High)', same configuration as rangeKm; includes charging losses, so it sits 11-15% above batteryKwh/rangeKm."
+      },
+      "bootLitresSeatsUp": {
+        "value": 480,
+        "basis": "sourced",
+        "url": "https://www.porsche.com/australia/models/macan/macan-electric-models/macan-4s-electric/",
+        "note": "Porsche AU 'up to the upper edge of the rear seats', taken as to-the-cover (same convention as porsche-cayenne-phev). 480 L with the Bose system standard on this grade (CarsGuide GTS review also quotes 480 L); Burmester option 472 L. 84 L frunk not added."
+      },
+      "bootLitresSeatsDown": {
+        "value": 1288,
+        "basis": "sourced",
+        "url": "https://www.porsche.com/australia/models/macan/macan-electric-models/macan-4s-electric/",
+        "note": "Porsche AU 'behind front seats, up to roof' - to the roof, not the belt line; no to-belt-line figure found (as porsche-cayenne-phev)."
+      },
+      "seats": {
+        "value": 5,
+        "basis": "sourced",
+        "url": "https://www.porsche.com/australia/models/macan/macan-electric-models/macan-4s-electric/",
+        "note": "Porsche AU '4+1 seats'."
+      },
+      "towKg": {
+        "value": 2500,
+        "basis": "sourced",
+        "url": "https://www.porsche.com/australia/models/macan/macan-electric-models/macan-4s-electric/",
+        "note": "Porsche AU technical data 'Max. towing load (braked)'."
+      },
+      "warrantyYears": {
+        "value": 3,
+        "basis": "sourced",
+        "url": "https://www.carsguide.com.au/luxury/porsche-macan-gts-101933",
+        "note": "'three-year/unlimited kilometre warranty'; HV battery 8 years/160,000 km. Same per EVCentral Oct 2026 and CarExpert Sep 2025."
+      },
+      "insuranceAnnual": {
+        "value": 3350,
+        "basis": "judged",
+        "note": "Porsche scale from porsche-cayenne-phev ($3,400 at $164,800, ~$100 per $5-7k; S E-Hybrid $3,800 at $187,800) extended down by list price, checked against audi-q6-e-tron-sq6 ($3,500 at $129,900), polestar-3-dual-motor ($3,200 at $131,100) and bmw-ix-xdrive45-m-sport ($3,200 at $142,900)."
+      },
+      "depreciationCurve": {
+        "value": [
+          1,
+          0.73,
+          0.62,
+          0.54,
+          0.47,
+          0.41
+        ],
+        "basis": "judged",
+        "note": "Porsche brand convention from porsche-cayenne-phev, stepped by list price (lowest step); not extended above the Cayenne's top step. No Porsche-specific BEV resale data; weak Macan EV sales (EVCentral: 97 in Jan-Feb 2026) noted but not treated as resale evidence. audi-q6-e-tron on the same platform uses a steeper 0.67 year-one."
+      }
+    },
+    "porsche-macan-electric-gts": {
+      "availability": {
+        "basis": "sourced",
+        "url": "https://configurator.porsche.com/en-AU/mode/model/XABDE1",
+        "note": "Live 2027 Macan configurator entry (en-AU) linked from Porsche AU model page; base price not rendered to fetch, only option prices and 'Calculate Price' drive-away link."
+      },
+      "listPrice": {
+        "value": 171100,
+        "basis": "sourced",
+        "url": "https://www.carsguide.com.au/luxury/porsche-macan-gts-101933",
+        "note": "CarsGuide review 6 Jul 2026: 'The base price of a Macan GTS is $171,100 before on-road costs'; CarExpert 22 Oct 2025 same figure 'before on-road costs'. Cross-check: Porsche AU configurator hides base prices; CarExpert's current (2026-07-01) Sydney drive-away listings ($138,303 / $146,493 / $158,778 / $198,993 for RWD / 4 / 4S / Turbo) minus NSW duty on these list prices leave an identical $2,913 non-duty remainder on every grade, which a wrong list price would not replicate. GTS listing (2025-10-22, $181,773) leaves $3,018."
+      },
+      "batteryKwh": {
+        "value": 94.9,
+        "basis": "sourced",
+        "url": "https://ev-database.org/car/3703/Porsche-Macan-Electric",
+        "note": "Usable 94.9 kWh of 100.0 kWh gross (EV Database, MY27). Porsche newsroom: 'gross energy content of 100 kWh, of which roughly 95 kWh can be actively used' (https://newsroom.porsche.com/en/press-kits/the-new-porsche-macan/Batterie-und-Laden.html); Porsche AU page shows the same 100.0 kWh gross pack on every grade."
+      },
+      "rangeKm": {
+        "value": 513,
+        "basis": "sourced",
+        "standard": "WLTP",
+        "url": "https://www.porsche.com/australia/models/macan/macan-electric-models/macan-gts-electric/",
+        "note": "Porsche AU 2027 technical data 'WLTP Electric range combined (Vehicle High)'. Lower than the EU WLTP band (porsche.com/international), so per the direction test this is a WLTP-derived local figure; it is the worst-equipped (Vehicle High) case, so a standard 21-inch car likely does somewhat better."
+      },
+      "consumptionKwhPer100km": {
+        "value": 21.2,
+        "basis": "sourced",
+        "url": "https://www.porsche.com/australia/models/macan/macan-electric-models/macan-gts-electric/",
+        "note": "Porsche AU 'Electric energy consumption combined (Vehicle High)', same configuration as rangeKm; includes charging losses, so it sits 11-15% above batteryKwh/rangeKm."
+      },
+      "bootLitresSeatsUp": {
+        "value": 480,
+        "basis": "sourced",
+        "url": "https://www.porsche.com/australia/models/macan/macan-electric-models/macan-gts-electric/",
+        "note": "Porsche AU 'up to the upper edge of the rear seats', taken as to-the-cover (same convention as porsche-cayenne-phev). 480 L with the Bose system standard on this grade (CarsGuide GTS review also quotes 480 L); Burmester option 472 L. 84 L frunk not added."
+      },
+      "bootLitresSeatsDown": {
+        "value": 1288,
+        "basis": "sourced",
+        "url": "https://www.porsche.com/australia/models/macan/macan-electric-models/macan-gts-electric/",
+        "note": "Porsche AU 'behind front seats, up to roof' - to the roof, not the belt line; no to-belt-line figure found (as porsche-cayenne-phev)."
+      },
+      "seats": {
+        "value": 5,
+        "basis": "sourced",
+        "url": "https://www.porsche.com/australia/models/macan/macan-electric-models/macan-gts-electric/",
+        "note": "Porsche AU '4+1 seats'."
+      },
+      "towKg": {
+        "value": 2500,
+        "basis": "sourced",
+        "url": "https://www.porsche.com/australia/models/macan/macan-electric-models/macan-gts-electric/",
+        "note": "Porsche AU technical data 'Max. towing load (braked)'."
+      },
+      "warrantyYears": {
+        "value": 3,
+        "basis": "sourced",
+        "url": "https://www.carsguide.com.au/luxury/porsche-macan-gts-101933",
+        "note": "'three-year/unlimited kilometre warranty'; HV battery 8 years/160,000 km. Same per EVCentral Oct 2026 and CarExpert Sep 2025."
+      },
+      "insuranceAnnual": {
+        "value": 3600,
+        "basis": "judged",
+        "note": "Porsche scale from porsche-cayenne-phev ($3,400 at $164,800, ~$100 per $5-7k; S E-Hybrid $3,800 at $187,800) extended down by list price, checked against audi-q6-e-tron-sq6 ($3,500 at $129,900), polestar-3-dual-motor ($3,200 at $131,100) and bmw-ix-xdrive45-m-sport ($3,200 at $142,900)."
+      },
+      "depreciationCurve": {
+        "value": [
+          1,
+          0.72,
+          0.61,
+          0.53,
+          0.46,
+          0.4
+        ],
+        "basis": "judged",
+        "note": "Porsche brand convention from porsche-cayenne-phev, stepped by list price (priced alongside Cayenne E-Hybrid Coupe ($171,400, 0.72)); not extended above the Cayenne's top step. No Porsche-specific BEV resale data; weak Macan EV sales (EVCentral: 97 in Jan-Feb 2026) noted but not treated as resale evidence. audi-q6-e-tron on the same platform uses a steeper 0.67 year-one."
+      }
+    },
+    "porsche-macan-electric-turbo": {
+      "availability": {
+        "basis": "sourced",
+        "url": "https://configurator.porsche.com/en-AU/mode/model/XABFD1",
+        "note": "Live 2027 Macan configurator entry (en-AU) linked from Porsche AU model page; base price not rendered to fetch, only option prices and 'Calculate Price' drive-away link."
+      },
+      "listPrice": {
+        "value": 187600,
+        "basis": "sourced",
+        "url": "https://www.carexpert.com.au/car-news/2026-porsche-macan-gts-ev-revealed-and-priced-for-australia",
+        "note": "CarExpert 22 Oct 2025: Macan Turbo '$187,600 plus ORCs'; CarsGuide 2027 price table $187,600 MSRP. Cross-check: Porsche AU configurator hides base prices; CarExpert's current (2026-07-01) Sydney drive-away listings ($138,303 / $146,493 / $158,778 / $198,993 for RWD / 4 / 4S / Turbo) minus NSW duty on these list prices leave an identical $2,913 non-duty remainder on every grade, which a wrong list price would not replicate. GTS listing (2025-10-22, $181,773) leaves $3,018."
+      },
+      "batteryKwh": {
+        "value": 94.9,
+        "basis": "sourced",
+        "url": "https://ev-database.org/car/3703/Porsche-Macan-Electric",
+        "note": "Usable 94.9 kWh of 100.0 kWh gross (EV Database, MY27). Porsche newsroom: 'gross energy content of 100 kWh, of which roughly 95 kWh can be actively used' (https://newsroom.porsche.com/en/press-kits/the-new-porsche-macan/Batterie-und-Laden.html); Porsche AU page shows the same 100.0 kWh gross pack on every grade."
+      },
+      "rangeKm": {
+        "value": 513,
+        "basis": "sourced",
+        "standard": "WLTP",
+        "url": "https://www.porsche.com/australia/models/macan/macan-electric-models/macan-turbo-electric/",
+        "note": "Porsche AU 2027 technical data 'WLTP Electric range combined (Vehicle High)'. Lower than the EU WLTP band (porsche.com/international), so per the direction test this is a WLTP-derived local figure; it is the worst-equipped (Vehicle High) case, so a standard 20-inch car likely does somewhat better."
+      },
+      "consumptionKwhPer100km": {
+        "value": 21.2,
+        "basis": "sourced",
+        "url": "https://www.porsche.com/australia/models/macan/macan-electric-models/macan-turbo-electric/",
+        "note": "Porsche AU 'Electric energy consumption combined (Vehicle High)', same configuration as rangeKm; includes charging losses, so it sits 11-15% above batteryKwh/rangeKm."
+      },
+      "bootLitresSeatsUp": {
+        "value": 480,
+        "basis": "sourced",
+        "url": "https://www.porsche.com/australia/models/macan/macan-electric-models/macan-turbo-electric/",
+        "note": "Porsche AU 'up to the upper edge of the rear seats', taken as to-the-cover (same convention as porsche-cayenne-phev). 480 L with the Bose system standard on this grade (CarsGuide GTS review also quotes 480 L); Burmester option 472 L. 84 L frunk not added."
+      },
+      "bootLitresSeatsDown": {
+        "value": 1288,
+        "basis": "sourced",
+        "url": "https://www.porsche.com/australia/models/macan/macan-electric-models/macan-turbo-electric/",
+        "note": "Porsche AU 'behind front seats, up to roof' - to the roof, not the belt line; no to-belt-line figure found (as porsche-cayenne-phev)."
+      },
+      "seats": {
+        "value": 5,
+        "basis": "sourced",
+        "url": "https://www.porsche.com/australia/models/macan/macan-electric-models/macan-turbo-electric/",
+        "note": "Porsche AU '4+1 seats'."
+      },
+      "towKg": {
+        "value": 2500,
+        "basis": "sourced",
+        "url": "https://www.porsche.com/australia/models/macan/macan-electric-models/macan-turbo-electric/",
+        "note": "Porsche AU technical data 'Max. towing load (braked)'."
+      },
+      "warrantyYears": {
+        "value": 3,
+        "basis": "sourced",
+        "url": "https://www.carsguide.com.au/luxury/porsche-macan-gts-101933",
+        "note": "'three-year/unlimited kilometre warranty'; HV battery 8 years/160,000 km. Same per EVCentral Oct 2026 and CarExpert Sep 2025."
+      },
+      "insuranceAnnual": {
+        "value": 3800,
+        "basis": "judged",
+        "note": "Porsche scale from porsche-cayenne-phev ($3,400 at $164,800, ~$100 per $5-7k; S E-Hybrid $3,800 at $187,800) extended down by list price, checked against audi-q6-e-tron-sq6 ($3,500 at $129,900), polestar-3-dual-motor ($3,200 at $131,100) and bmw-ix-xdrive45-m-sport ($3,200 at $142,900)."
+      },
+      "depreciationCurve": {
+        "value": [
+          1,
+          0.71,
+          0.6,
+          0.52,
+          0.45,
+          0.39
+        ],
+        "basis": "judged",
+        "note": "Porsche brand convention from porsche-cayenne-phev, stepped by list price (priced alongside Cayenne S E-Hybrid ($187,800, 0.71)); not extended above the Cayenne's top step. No Porsche-specific BEV resale data; weak Macan EV sales (EVCentral: 97 in Jan-Feb 2026) noted but not treated as resale evidence. audi-q6-e-tron on the same platform uses a steeper 0.67 year-one."
+      }
+    }
+  },
+  "lowConfidence": [
+    "porsche-macan-electric-*.listPrice: no Porsche-published list price readable (AU site and configurator hide base prices); figures from CarExpert Oct 2025 / CarsGuide Jul 2026 'before on-road costs' text and CarsGuide 2027 MSRP table, cross-checked by a constant $2,913 NSW drive-away remainder; a MY27 price change after Oct 2025 cannot be fully ruled out",
+    "porsche-macan-electric-*.depreciationCurve: judged, Porsche Cayenne PHEV convention applied to a BEV without Porsche BEV resale data; same-platform Audi Q6 uses a steeper curve",
+    "porsche-macan-electric-*.insuranceAnnual: judged",
+    "porsche-macan-electric-*.rangeKm: Porsche AU 'Vehicle High' (worst-equipped) WLTP figure; EU WLTP bands run 523-641 km, so a standard-spec car likely exceeds the row",
+    "porsche-macan-electric-*.bootLitresSeatsDown: to the roof, not belt line",
+    "porsche-macan-electric-rwd.bootLitresSeatsUp and porsche-macan-electric-4.bootLitresSeatsUp: 518 L assumes no Bose sub-floor; EVCentral quotes 501 L and older reviews 540 L",
+    "porsche-macan-electric-gts.bootLitresSeatsUp: 480 L assumes Bose standard on GTS (Porsche AU page lists 518 L first); CarsGuide review agrees on 480 L"
+  ]
+}

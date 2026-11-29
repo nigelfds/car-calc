@@ -28,3 +28,11 @@ land-rover-range-rover-velar-phev, land-rover-range-rover-sport-phev, vw-touareg
 
 Branch claude/project-thread-lzi0vf-wave2 from main after PR #8. All 17 remaining families above
 dispatched at once, one research agent each.
+
+Batch 2 result:
+- 15 families added (382 variants across 166 families).
+- bmw-ix4 not written: priced but not orderable; watchlist pre-launch, recheck 2027-01-15.
+- mercedes-eqv not written: looks like a run-out with no supply (0 sales Jan-Oct 2026); watchlist not-on-sale, VLE successor added as pre-launch.
+- polestar-4-suv entered as its own family (distinct body, own configurator); no free photo yet.
+- Sibling diff: Range Rover Sport Electric insurance lowered to $4,600/$5,000 to sit on the Land Rover scale.
+- The new-model wave is complete.

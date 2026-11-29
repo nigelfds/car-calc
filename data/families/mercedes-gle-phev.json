@@ -1,0 +1,31 @@
+{
+  "id": "mercedes-gle-phev",
+  "summary": "The GLE 450e 4MATIC is the first plug-in hybrid GLE sold in Australia, launched in October 2026 as an SUV ($156,900) and a Coupe ($160,900) before on-road costs, pairing a 3.0-litre inline-six with a 135kW motor for 320kW and 680Nm. Its 25.7kWh usable battery gives a claimed 87km (SUV) or 91km (Coupe) of WLTP electric range, less than the cheaper GLC 350e's 107km, and at the time of writing Australian outlets had covered only its pricing and specification, not a local road test. The case for it rests on six-cylinder performance and 3500kg towing in a car that can still do a Melbourne commute on battery; the case against is a 2.7-tonne kerb weight, a boot smaller than the diesel's, and petrol use of around 9.5L/100km once the battery is flat.",
+  "pros": [
+    "Combined outputs of 320kW and 680Nm give a claimed 0-100km/h of 5.6 seconds from a 3.0-litre inline-six, for $14,600 more than the GLE350d diesel",
+    "A claimed 87km (SUV) or 91km (Coupe) of WLTP electric range from a 25.7kWh usable battery covers a typical Melbourne round-trip commute without starting the engine, and 11kW AC charging refills it from flat in about 2 hours 45 minutes",
+    "Rated to tow 3500kg braked, the same as the diesel and ahead of the GLC 350e's 2400kg, although it needs the $3800 AIRMATIC and $3000 Towbar packages",
+    "Generously equipped for the price: AMG Line exterior, Night Package, Burmester audio, head-up display and 20-inch wheels are standard, and the Coupe adds 21-inch wheels and AMG Line sports seats for $4000 more",
+    "Mercedes-Benz Australia's five-year, unlimited-kilometre warranty is unconditional"
+  ],
+  "cons": [
+    "The plug-in compromise is heavy: an EU kerb weight of about 2.7 tonnes, a boot of 485 litres in the SUV against 630 litres in the diesel, and a charge-sustaining claim of 9.6L/100km (SUV) on premium unleaded, so a buyer without home charging is running a thirstier car than the GLE350d",
+    "Its 3.9L/100km (SUV) and 3.7L/100km (Coupe) combined labels sit above the 3.5L/100km fuel-efficient cut-off, so both grades pay Luxury Car Tax from the lower $80,809 threshold, and at $156,900 there is no FBT or novated-lease advantage left since plug-in hybrids lost the exemption in April 2025",
+    "DC fast charging is not standard: the 60kW DC charger is a $1100 option, without which there is no public quick-charge top-up on a road trip",
+    "Mercedes-Benz Australia quotes less electric range than the European car (87km against 102km WLTP for the SUV) and has not explained the gap, and no Australian outlet had published a road test by late November 2026, so real-world figures are unverified",
+    "Air suspension is a $3800 option on a car of this price, and it is a prerequisite for the full towing rating"
+  ],
+  "sources": [
+    "https://www.carexpert.com.au/car-news/2027-mercedes-benz-gle450e-phev-priced-for-australia",
+    "https://thebeep.com.au/car-news/mercedes-benz-gle-450-e-plug-in-hybrid-australia",
+    "https://www.chasingcars.com.au/news/new-car-prices/mercedes-benz-gle-2027-debut-phev-power-launches-local-for-german-suv-and-coupe-twins/",
+    "https://www.cars24.com.au/car-news/2027-mercedes-benz-gle-450e-price-specs-australia/",
+    "https://evcentral.com.au/cars/mercedes-benz/gle/",
+    "https://www.carexpert.com.au/car-news/2027-mercedes-benz-gle-updated-large-suv-range-priced-for-australia-including-amg-versions",
+    "https://www.carexpert.com.au/mercedes-benz/gle/2026",
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mercedes-benz/gle/167-facelift-2/351270/",
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mercedes-benz/gle/167-facelift-2/351280/",
+    "https://www.sro.vic.gov.au/motor-vehicle-duty-current-rates"
+  ],
+  "sourcedAt": "2026-11-29"
+}

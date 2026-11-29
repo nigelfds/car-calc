@@ -1,0 +1,333 @@
+{
+  "familyId": "porsche-cayenne-electric",
+  "researchedAt": "2026-11-29",
+  "mode": "new",
+  "variants": {
+    "porsche-cayenne-electric-base": {
+      "availability": {
+        "basis": "sourced",
+        "url": "https://configurator.porsche.com/en-AU/mode/model/X1AAA1",
+        "note": "Live MY2027 en-AU configurator entry, listed on Porsche AU's Cayenne model overview; base price is not rendered to fetch (only option prices and a 'Calculate Price' drive-away button). Porsche AU newsroom: 'available to order now', arriving from Q3 2026; CarExpert's 2027 review says the range is 'hitting Australia now'."
+      },
+      "listPrice": {
+        "value": 167800,
+        "basis": "sourced",
+        "url": "https://www.chasingcars.com.au/reviews/large-suvs/porsche-cayenne-electric-2026-review/",
+        "note": "Chasing Cars review (28 May 2026, updated with S pricing): Cayenne Electric $167,800 'before on-road costs'; GoAuto (24 Nov 2025): 'priced from $167,800 plus on-road costs'; CarExpert news and CarsGuide's MSRP table agree. CarExpert's 2027 review and CarsGuide's review text give $167,700, and carsales $167,700, but carsales runs $100 under Porsche's figure on every grade it lists (S $193,000 v Porsche $193,100; Coupé $173,500 v $173,600), so $167,800 kept. Porsche AU configurator hides base prices."
+      },
+      "batteryKwh": {
+        "value": 108,
+        "basis": "sourced",
+        "url": "https://www.chasingcars.com.au/reviews/large-suvs/porsche-cayenne-electric-2026-review/",
+        "note": "Chasing Cars: '113kWh gross (108kWh usable)' on all grades; CarExpert news also '108 kWh usable'. Porsche AU page lists 113.0 kWh gross only."
+      },
+      "rangeKm": {
+        "value": 542,
+        "basis": "sourced",
+        "standard": "WLTP",
+        "url": "https://www.porsche.com/australia/models/cayenne/cayenne-electric-models/cayenne-electric/",
+        "note": "Porsche AU MY2027 technical data 'WLTP Electric range combined (Vehicle High)'. Below the EU WLTP band (568-641 km, porsche.com/international), so a WLTP-derived local figure per the direction test; it is the worst-equipped (Vehicle High) case, so a lightly optioned car likely does better."
+      },
+      "consumptionKwhPer100km": {
+        "value": 22.9,
+        "basis": "sourced",
+        "url": "https://www.porsche.com/australia/models/cayenne/cayenne-electric-models/cayenne-electric/",
+        "note": "Porsche AU 'Electric energy consumption combined (Vehicle High)', same configuration as rangeKm; includes charging losses so it sits above batteryKwh/rangeKm (19.9), matching the porsche-macan-electric and bmw-ix convention."
+      },
+      "bootLitresSeatsUp": {
+        "value": 781,
+        "basis": "sourced",
+        "url": "https://www.porsche.com/australia/models/cayenne/cayenne-electric-models/cayenne-electric/",
+        "note": "Porsche AU: 'Open luggage compartment volume (up to the upper edge of the rear seats)', taken as to-the-cover (sibling convention). 90 L frunk not added. Porsche AU newsroom quotes 747-781 L across grades; CarExpert puts the Turbo (excluded) at the low end."
+      },
+      "bootLitresSeatsDown": {
+        "value": 1588,
+        "basis": "sourced",
+        "url": "https://www.porsche.com/australia/models/cayenne/cayenne-electric-models/cayenne-electric/",
+        "note": "Porsche AU: 'behind front seats, up to roof'. No belt-line folded figure published; to-the-roof figure kept, as on porsche-cayenne-phev and porsche-macan-electric."
+      },
+      "seats": {
+        "value": 5,
+        "basis": "sourced",
+        "url": "https://www.porsche.com/australia/models/cayenne/cayenne-electric-models/cayenne-electric/",
+        "note": "Porsche AU: electric rear seats (2+1) standard."
+      },
+      "towKg": {
+        "value": 3500,
+        "basis": "sourced",
+        "url": "https://www.porsche.com/australia/models/cayenne/cayenne-electric-models/cayenne-electric/",
+        "note": "Porsche AU technical data 'Max. towing load (braked, AUS/NZL)': 3,500 kg with trailer hitch without tow ball, 3,000 kg with the extending towbar. Porsche AU newsroom (Oct 2026): fixed towbar 3,500 kg braked."
+      },
+      "warrantyYears": {
+        "value": 3,
+        "basis": "sourced",
+        "url": "https://www.carexpert.com.au/car-reviews/2027-porsche-cayenne-electric-review",
+        "note": "3 years/unlimited km; HV battery 8 years/160,000 km; 12-year rust (CarExpert). Same as porsche-cayenne-phev."
+      },
+      "insuranceAnnual": {
+        "value": 3450,
+        "basis": "judged",
+        "note": "Porsche scale from porsche-cayenne-phev ($3,400 at $164,800, $3,500 at $171,400, $3,800 at $187,800, $3,900 at $194,700) placed by list price; consistent with porsche-macan-electric ($3,600 at $171,100, $3,800 at $187,600) and above bmw-ix-xdrive45-m-sport ($3,200 at $142,900) and mercedes-eqs-400 ($3,900 at $184,900)."
+      },
+      "depreciationCurve": {
+        "value": [
+          1,
+          0.73,
+          0.62,
+          0.54,
+          0.47,
+          0.41
+        ],
+        "basis": "judged",
+        "note": "Porsche brand convention from porsche-cayenne-phev, stepped by list price to the PHEV row nearest in price (E-Hybrid $164,800 -> 0.73; E-Hybrid Coupé $171,400 -> 0.72; S E-Hybrid Coupé $194,700 -> 0.70), as porsche-macan-electric does. No Cayenne Electric resale data yet (deliveries began H2 2026); not steepened."
+      }
+    },
+    "porsche-cayenne-electric-coupe": {
+      "availability": {
+        "basis": "sourced",
+        "url": "https://configurator.porsche.com/en-AU/mode/model/X1BAA1",
+        "note": "Live MY2027 en-AU configurator entry, listed on Porsche AU's Cayenne model overview; base price is not rendered to fetch (only option prices and a 'Calculate Price' drive-away button). Porsche AU newsroom: 'can be ordered immediately' (Coupé Electric, 2026)."
+      },
+      "listPrice": {
+        "value": 173600,
+        "basis": "sourced",
+        "url": "https://newsroom.porsche.com/en_AU/2026/products/porsche-the-new-cayenne-coupe-electric-42224.html",
+        "note": "Porsche AU newsroom: Cayenne Coupé Electric 'from $173,600', 'recommended retail price before statutory on-road and dealer delivery charges'. Chasing Cars review agrees ($173,600 before on-road costs)."
+      },
+      "batteryKwh": {
+        "value": 108,
+        "basis": "sourced",
+        "url": "https://www.chasingcars.com.au/reviews/large-suvs/porsche-cayenne-electric-2026-review/",
+        "note": "Chasing Cars: '113kWh gross (108kWh usable)' on all grades; CarExpert news also '108 kWh usable'. Porsche AU page lists 113.0 kWh gross only."
+      },
+      "rangeKm": {
+        "value": 542,
+        "basis": "sourced",
+        "standard": "WLTP",
+        "url": "https://www.porsche.com/australia/models/cayenne/cayenne-coupe-electric-models/cayenne-coupe-electric/",
+        "note": "Porsche AU MY2027 technical data 'WLTP Electric range combined (Vehicle High)'. Below the EU WLTP band (587-661 km, porsche.com/international), so a WLTP-derived local figure per the direction test; it is the worst-equipped (Vehicle High) case, so a lightly optioned car likely does better. The Coupé page shows the same figure as the SUV although the EU Coupé band is higher; kept as published."
+      },
+      "consumptionKwhPer100km": {
+        "value": 22.9,
+        "basis": "sourced",
+        "url": "https://www.porsche.com/australia/models/cayenne/cayenne-coupe-electric-models/cayenne-coupe-electric/",
+        "note": "Porsche AU 'Electric energy consumption combined (Vehicle High)', same configuration as rangeKm; includes charging losses so it sits above batteryKwh/rangeKm (19.9), matching the porsche-macan-electric and bmw-ix convention."
+      },
+      "bootLitresSeatsUp": {
+        "value": 534,
+        "basis": "sourced",
+        "url": "https://www.porsche.com/australia/models/cayenne/cayenne-coupe-electric-models/cayenne-coupe-electric/",
+        "note": "Porsche AU: 'Open luggage compartment volume (up to the upper edge of the rear seats)', taken as to-the-cover (sibling convention). 90 L frunk not added."
+      },
+      "bootLitresSeatsDown": {
+        "value": 1347,
+        "basis": "sourced",
+        "url": "https://www.porsche.com/australia/models/cayenne/cayenne-coupe-electric-models/cayenne-coupe-electric/",
+        "note": "Porsche AU: 'behind front seats, up to roof'. No belt-line folded figure published; to-the-roof figure kept, as on porsche-cayenne-phev and porsche-macan-electric."
+      },
+      "seats": {
+        "value": 5,
+        "basis": "sourced",
+        "url": "https://configurator.porsche.com/en-AU/mode/model/X1BAA1",
+        "note": "Porsche AU page lists 'Electric rear seats (2 seats)' as standard; the en-AU configurator (X1BAA1) offers 'Electric rear seats (2+1 seats)', so maximum seating is 5."
+      },
+      "towKg": {
+        "value": 3500,
+        "basis": "sourced",
+        "url": "https://www.porsche.com/australia/models/cayenne/cayenne-coupe-electric-models/cayenne-coupe-electric/",
+        "note": "Porsche AU technical data 'Max. towing load (braked, AUS/NZL)': 3,500 kg with trailer hitch without tow ball, 3,000 kg with the extending towbar. Porsche AU newsroom (Oct 2026): fixed towbar 3,500 kg braked."
+      },
+      "warrantyYears": {
+        "value": 3,
+        "basis": "sourced",
+        "url": "https://www.carexpert.com.au/car-reviews/2027-porsche-cayenne-electric-review",
+        "note": "3 years/unlimited km; HV battery 8 years/160,000 km; 12-year rust (CarExpert). Same as porsche-cayenne-phev."
+      },
+      "insuranceAnnual": {
+        "value": 3550,
+        "basis": "judged",
+        "note": "Porsche scale from porsche-cayenne-phev ($3,400 at $164,800, $3,500 at $171,400, $3,800 at $187,800, $3,900 at $194,700) placed by list price; consistent with porsche-macan-electric ($3,600 at $171,100, $3,800 at $187,600) and above bmw-ix-xdrive45-m-sport ($3,200 at $142,900) and mercedes-eqs-400 ($3,900 at $184,900)."
+      },
+      "depreciationCurve": {
+        "value": [
+          1,
+          0.72,
+          0.61,
+          0.53,
+          0.46,
+          0.4
+        ],
+        "basis": "judged",
+        "note": "Porsche brand convention from porsche-cayenne-phev, stepped by list price to the PHEV row nearest in price (E-Hybrid $164,800 -> 0.73; E-Hybrid Coupé $171,400 -> 0.72; S E-Hybrid Coupé $194,700 -> 0.70), as porsche-macan-electric does. No Cayenne Electric resale data yet (deliveries began H2 2026); not steepened."
+      }
+    },
+    "porsche-cayenne-electric-s": {
+      "availability": {
+        "basis": "sourced",
+        "url": "https://configurator.porsche.com/en-AU/mode/model/X1ABB1",
+        "note": "Live MY2027 en-AU configurator entry, listed on Porsche AU's Cayenne model overview; base price is not rendered to fetch (only option prices and a 'Calculate Price' drive-away button). Porsche AU newsroom: 'available to order now', arriving from Q3 2026; CarExpert's 2027 review says the range is 'hitting Australia now'."
+      },
+      "listPrice": {
+        "value": 193100,
+        "basis": "sourced",
+        "url": "https://newsroom.porsche.com/en_AU/2026/products/porsche-the-new-cayenne-s-electric-41872.html",
+        "note": "Porsche AU newsroom: 'Prices in Australia start at $193,100', recommended retail price 'before statutory on-road and dealer delivery charges'; 'available to order now'. Chasing Cars and CarsGuide's MSRP table agree."
+      },
+      "batteryKwh": {
+        "value": 108,
+        "basis": "sourced",
+        "url": "https://www.chasingcars.com.au/reviews/large-suvs/porsche-cayenne-electric-2026-review/",
+        "note": "Chasing Cars: '113kWh gross (108kWh usable)' on all grades; CarExpert news also '108 kWh usable'. Porsche AU page lists 113.0 kWh gross only."
+      },
+      "rangeKm": {
+        "value": 571,
+        "basis": "sourced",
+        "standard": "WLTP",
+        "url": "https://www.porsche.com/australia/models/cayenne/cayenne-electric-models/cayenne-s-electric/",
+        "note": "Porsche AU MY2027 technical data 'WLTP Electric range combined (Vehicle High)'. Below the EU WLTP band (584-653 km, porsche.com/international), so a WLTP-derived local figure per the direction test; it is the worst-equipped (Vehicle High) case, so a lightly optioned car likely does better."
+      },
+      "consumptionKwhPer100km": {
+        "value": 22.2,
+        "basis": "sourced",
+        "url": "https://www.porsche.com/australia/models/cayenne/cayenne-electric-models/cayenne-s-electric/",
+        "note": "Porsche AU 'Electric energy consumption combined (Vehicle High)', same configuration as rangeKm; includes charging losses so it sits above batteryKwh/rangeKm (18.9), matching the porsche-macan-electric and bmw-ix convention."
+      },
+      "bootLitresSeatsUp": {
+        "value": 781,
+        "basis": "sourced",
+        "url": "https://www.porsche.com/australia/models/cayenne/cayenne-electric-models/cayenne-s-electric/",
+        "note": "Porsche AU: 'Open luggage compartment volume (up to the upper edge of the rear seats)', taken as to-the-cover (sibling convention). 90 L frunk not added. Porsche AU newsroom quotes 747-781 L across grades; CarExpert puts the Turbo (excluded) at the low end."
+      },
+      "bootLitresSeatsDown": {
+        "value": 1588,
+        "basis": "sourced",
+        "url": "https://www.porsche.com/australia/models/cayenne/cayenne-electric-models/cayenne-s-electric/",
+        "note": "Porsche AU: 'behind front seats, up to roof'. No belt-line folded figure published; to-the-roof figure kept, as on porsche-cayenne-phev and porsche-macan-electric."
+      },
+      "seats": {
+        "value": 5,
+        "basis": "sourced",
+        "url": "https://www.porsche.com/australia/models/cayenne/cayenne-electric-models/cayenne-s-electric/",
+        "note": "Porsche AU: electric rear seats (2+1) standard."
+      },
+      "towKg": {
+        "value": 3500,
+        "basis": "sourced",
+        "url": "https://www.porsche.com/australia/models/cayenne/cayenne-electric-models/cayenne-s-electric/",
+        "note": "Porsche AU technical data 'Max. towing load (braked, AUS/NZL)': 3,500 kg with trailer hitch without tow ball, 3,000 kg with the extending towbar. Porsche AU newsroom (Oct 2026): fixed towbar 3,500 kg braked."
+      },
+      "warrantyYears": {
+        "value": 3,
+        "basis": "sourced",
+        "url": "https://www.carexpert.com.au/car-reviews/2027-porsche-cayenne-electric-review",
+        "note": "3 years/unlimited km; HV battery 8 years/160,000 km; 12-year rust (CarExpert). Same as porsche-cayenne-phev."
+      },
+      "insuranceAnnual": {
+        "value": 3900,
+        "basis": "judged",
+        "note": "Porsche scale from porsche-cayenne-phev ($3,400 at $164,800, $3,500 at $171,400, $3,800 at $187,800, $3,900 at $194,700) placed by list price; consistent with porsche-macan-electric ($3,600 at $171,100, $3,800 at $187,600) and above bmw-ix-xdrive45-m-sport ($3,200 at $142,900) and mercedes-eqs-400 ($3,900 at $184,900)."
+      },
+      "depreciationCurve": {
+        "value": [
+          1,
+          0.7,
+          0.59,
+          0.51,
+          0.44,
+          0.38
+        ],
+        "basis": "judged",
+        "note": "Porsche brand convention from porsche-cayenne-phev, stepped by list price to the PHEV row nearest in price (E-Hybrid $164,800 -> 0.73; E-Hybrid Coupé $171,400 -> 0.72; S E-Hybrid Coupé $194,700 -> 0.70), as porsche-macan-electric does. No Cayenne Electric resale data yet (deliveries began H2 2026); not steepened."
+      }
+    },
+    "porsche-cayenne-electric-s-coupe": {
+      "availability": {
+        "basis": "sourced",
+        "url": "https://configurator.porsche.com/en-AU/mode/model/X1BBB1",
+        "note": "Live MY2027 en-AU configurator entry, listed on Porsche AU's Cayenne model overview; base price is not rendered to fetch (only option prices and a 'Calculate Price' drive-away button). Porsche AU newsroom: 'can be ordered immediately' (Coupé Electric, 2026)."
+      },
+      "listPrice": {
+        "value": 194600,
+        "basis": "sourced",
+        "url": "https://newsroom.porsche.com/en_AU/2026/products/porsche-the-new-cayenne-coupe-electric-42224.html",
+        "note": "Porsche AU newsroom: Cayenne S Coupé Electric 'from $194,600', recommended retail price before statutory on-road and dealer delivery charges. Chasing Cars agrees ($194,600 before on-road costs)."
+      },
+      "batteryKwh": {
+        "value": 108,
+        "basis": "sourced",
+        "url": "https://www.chasingcars.com.au/reviews/large-suvs/porsche-cayenne-electric-2026-review/",
+        "note": "Chasing Cars: '113kWh gross (108kWh usable)' on all grades; CarExpert news also '108 kWh usable'. Porsche AU page lists 113.0 kWh gross only."
+      },
+      "rangeKm": {
+        "value": 571,
+        "basis": "sourced",
+        "standard": "WLTP",
+        "url": "https://www.porsche.com/australia/models/cayenne/cayenne-coupe-electric-models/cayenne-s-coupe-electric/",
+        "note": "Porsche AU MY2027 technical data 'WLTP Electric range combined (Vehicle High)'. Below the EU WLTP band (601-669 km, porsche.com/international), so a WLTP-derived local figure per the direction test; it is the worst-equipped (Vehicle High) case, so a lightly optioned car likely does better. The Coupé page shows the same figure as the SUV although the EU Coupé band is higher; kept as published."
+      },
+      "consumptionKwhPer100km": {
+        "value": 22.2,
+        "basis": "sourced",
+        "url": "https://www.porsche.com/australia/models/cayenne/cayenne-coupe-electric-models/cayenne-s-coupe-electric/",
+        "note": "Porsche AU 'Electric energy consumption combined (Vehicle High)', same configuration as rangeKm; includes charging losses so it sits above batteryKwh/rangeKm (18.9), matching the porsche-macan-electric and bmw-ix convention."
+      },
+      "bootLitresSeatsUp": {
+        "value": 534,
+        "basis": "sourced",
+        "url": "https://www.porsche.com/australia/models/cayenne/cayenne-coupe-electric-models/cayenne-s-coupe-electric/",
+        "note": "Porsche AU: 'Open luggage compartment volume (up to the upper edge of the rear seats)', taken as to-the-cover (sibling convention). 90 L frunk not added."
+      },
+      "bootLitresSeatsDown": {
+        "value": 1347,
+        "basis": "sourced",
+        "url": "https://www.porsche.com/australia/models/cayenne/cayenne-coupe-electric-models/cayenne-s-coupe-electric/",
+        "note": "Porsche AU: 'behind front seats, up to roof'. No belt-line folded figure published; to-the-roof figure kept, as on porsche-cayenne-phev and porsche-macan-electric."
+      },
+      "seats": {
+        "value": 5,
+        "basis": "sourced",
+        "url": "https://configurator.porsche.com/en-AU/mode/model/X1BBB1",
+        "note": "Porsche AU page lists 'Electric rear seats (2 seats)' as standard; the en-AU configurator (X1BBB1) offers 'Electric rear seats (2+1 seats)', so maximum seating is 5."
+      },
+      "towKg": {
+        "value": 3500,
+        "basis": "sourced",
+        "url": "https://www.porsche.com/australia/models/cayenne/cayenne-coupe-electric-models/cayenne-s-coupe-electric/",
+        "note": "Porsche AU technical data 'Max. towing load (braked, AUS/NZL)': 3,500 kg with trailer hitch without tow ball, 3,000 kg with the extending towbar. Porsche AU newsroom (Oct 2026): fixed towbar 3,500 kg braked."
+      },
+      "warrantyYears": {
+        "value": 3,
+        "basis": "sourced",
+        "url": "https://www.carexpert.com.au/car-reviews/2027-porsche-cayenne-electric-review",
+        "note": "3 years/unlimited km; HV battery 8 years/160,000 km; 12-year rust (CarExpert). Same as porsche-cayenne-phev."
+      },
+      "insuranceAnnual": {
+        "value": 3900,
+        "basis": "judged",
+        "note": "Porsche scale from porsche-cayenne-phev ($3,400 at $164,800, $3,500 at $171,400, $3,800 at $187,800, $3,900 at $194,700) placed by list price; consistent with porsche-macan-electric ($3,600 at $171,100, $3,800 at $187,600) and above bmw-ix-xdrive45-m-sport ($3,200 at $142,900) and mercedes-eqs-400 ($3,900 at $184,900)."
+      },
+      "depreciationCurve": {
+        "value": [
+          1,
+          0.7,
+          0.59,
+          0.51,
+          0.44,
+          0.38
+        ],
+        "basis": "judged",
+        "note": "Porsche brand convention from porsche-cayenne-phev, stepped by list price to the PHEV row nearest in price (E-Hybrid $164,800 -> 0.73; E-Hybrid Coupé $171,400 -> 0.72; S E-Hybrid Coupé $194,700 -> 0.70), as porsche-macan-electric does. No Cayenne Electric resale data yet (deliveries began H2 2026); not steepened."
+      }
+    }
+  },
+  "lowConfidence": [
+    "porsche-cayenne-electric-coupe.rangeKm and porsche-cayenne-electric-s-coupe.rangeKm: Porsche AU publishes the same Vehicle High range and consumption for Coupé as SUV, though the EU Coupé WLTP band is 19-16 km higher; may be a copied figure, reads conservative",
+    "porsche-cayenne-electric-base.listPrice: $167,800 from Chasing Cars/GoAuto/CarsGuide MSRP table, but CarExpert's 2027 review and CarsGuide review text say $167,700; Porsche's own base price is not readable (configurator hides it, no en_AU newsroom page found for the base SUV)",
+    "porsche-cayenne-electric-*.depreciationCurve: judged, Porsche Cayenne PHEV convention applied to a new BEV with no resale history",
+    "porsche-cayenne-electric-*.insuranceAnnual: judged, Porsche scale",
+    "porsche-cayenne-electric-*.rangeKm: Porsche AU 'Vehicle High' (worst-equipped) WLTP figure; EU bands run 568-669 km, so a standard-spec car likely exceeds the row",
+    "porsche-cayenne-electric-*.bootLitresSeatsDown: to the roof, not belt line",
+    "porsche-cayenne-electric-coupe.seats and porsche-cayenne-electric-s-coupe.seats: 5 relies on the 2+1 rear seat option in the en-AU configurator; Porsche AU page lists 2 rear seats as standard",
+    "porsche-cayenne-electric-*.towKg: 3,500 kg needs the fixed hitch; 3,000 kg with the extending towbar"
+  ]
+}

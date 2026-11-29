@@ -1,0 +1,85 @@
+{
+  "familyId": "genesis-g80-electrified",
+  "researchedAt": "2026-11-29",
+  "mode": "new",
+  "variants": {
+    "genesis-g80-electrified-signature-awd": {
+      "availability": {
+        "basis": "sourced",
+        "url": "https://www.genesis.com/content/dam/genesis/au/en/ecomm/g80evmy26/G80EV_2026.json",
+        "note": "Genesis AU Build & Price menu lists 'G80 EV' (shop/g80ev); the model selector (genesis-model-selector.json) maps g80ev to G80EV_2026.json (MY26, isLatestModel true), which carries exactly one variant, 'Electrified G80 AWD', option set VARIANT = SIGNATURE, hideOnShop false. Highlights page carries Build & Price and no register-interest CTA. Genesis's calculate-cash-price API returned a live VIC 3000 drive-away quote ($168,320.90) for model code JIS4YBZ7ZHH59H2026 on the research date. Single-grade count agrees with CarExpert launch story (13 Jun 2025) and CarsGuide review."
+      },
+      "listPrice": {
+        "value": 156418,
+        "basis": "sourced",
+        "url": "https://www.genesis.com/content/dam/genesis/au/en/ecomm/g80evmy26/G80EV_2026.json",
+        "note": "Genesis configurator data: vehicleMlp 156418.0 (manufacturer list price incl. GST and LCT, before on-roads); actualMlp 141474.08 is the pre-LCT GST-inclusive value, and (156418 + 0.3 x 91661) / 1.3 = 141474.08 exactly, confirming vehicleMlp is the LCT-inclusive list price. Corroborated by CarExpert ('prices starting at $156,418' before on-road costs, 1 Jul 2026 entry) and CarsGuide MSRP $156,418. Launch price was $155,000 before on-roads (CarExpert Jun 2025, CarsGuide Jul 2025). Genesis VIC drive-away $168,320.90 includes a $3,000 dealer delivery fee and LCT on it; the app's model gives $163,946 without delivery."
+      },
+      "batteryKwh": {
+        "value": 90,
+        "basis": "sourced",
+        "url": "https://ev-database.org/car/3238/Genesis-G80-Electrified",
+        "note": "usable 90.0 kWh; nominal 94.5 kWh on the same page. Genesis AU spec sheet prints 'Capacity 94.5kWh' unlabelled (gross per Hyundai Group convention). UK MY27 price list prints 97.5 kWh, unexplained; AU sheet followed."
+      },
+      "rangeKm": {
+        "value": 570,
+        "basis": "sourced",
+        "standard": "WLTP",
+        "url": "https://www.genesis.com/content/dam/genesis/au/en/documents/g80ev/GENESIS_Specification_Sheet_Electrified_G80.pdf",
+        "note": "'All Electric Range (AER)* 570 km', footnoted WLTP combined; only wheel is 19-inch (245/45 ZR19 / 275/40 ZR19). Matches UK MY27 list 354 miles WLTP and EV Database 570 km."
+      },
+      "consumptionKwhPer100km": {
+        "value": 18.1,
+        "basis": "sourced",
+        "url": "https://www.genesis.com/content/dam/genesis/au/en/documents/g80ev/GENESIS_Specification_Sheet_Electrified_G80.pdf",
+        "note": "WLTP combined 181 Wh/km / 18.1 kWh/100km (grid-side), 14.6% above usable 90 / 570 x 100 = 15.8; same convention as the genesis-gv70-electrified row"
+      },
+      "bootLitresSeatsUp": {
+        "value": 334,
+        "basis": "sourced",
+        "url": "https://www.genesis.com/content/dam/genesis/au/en/documents/g80ev/GENESIS_Specification_Sheet_Electrified_G80.pdf",
+        "note": "'Cargo area - VDA 334L' on the current AU spec sheet; UK MY27 list also 'Trunk volume 334 l'. Reviews quote 354 L for the pre-update car (CarsGuide, CarExpert spec page)."
+      },
+      "bootLitresSeatsDown": {
+        "value": 334,
+        "basis": "judged",
+        "note": "Rear seats do not fold (CarsGuide 2026 review: 'the rear seats don't fold'; CarExpert 2023 review mentions only a ski-port; UK list 'Through-load hatch'), so set equal to seats-up. CarExpert's Jun 2025 news story quotes '1024L cargo capacity (VDA)', which conflicts with non-folding seats and is unexplained; not used."
+      },
+      "seats": {
+        "value": 5,
+        "basis": "sourced",
+        "url": "https://www.carexpert.com.au/genesis/g80/2026-signature-sedan-4x4-electric-jsff858m20260701",
+        "note": "'Seating capacity: 5'; UK list 4 doors / 5 seats"
+      },
+      "towKg": {
+        "value": 0,
+        "basis": "sourced",
+        "url": "https://ev-database.org/car/3238/Genesis-G80-Electrified",
+        "note": "EV Database: braked towing 0 kg, tow hitch not possible. Genesis AU spec sheet and UK price list publish no towing capacity; CarExpert spec page shows trailer noseweight 0 kg; CarsGuide braked field blank. The AU spec sheet does list a 'Trailer Mode' feature, which is unexplained."
+      },
+      "warrantyYears": {
+        "value": 5,
+        "basis": "sourced",
+        "url": "https://www.genesis.com/au/en/terms-of-use/warranty.html",
+        "note": "60 months from first registration; service history may be stamped by a 'suitably qualified motor vehicle repairer', so unconditional. HV battery 96 months / 160,000 km."
+      },
+      "insuranceAnnual": {
+        "value": 3300,
+        "basis": "judged",
+        "note": "matched to bmw-i5-edrive40-m-sport 3300 at $155,900 (250kW sedan, nearest price and body rival); genesis-gv60-magma-awd 3300 at $130,000 and genesis-gv70-electrified 3100 at $132,718 bracket it"
+      },
+      "depreciationCurve": {
+        "value": [1, 0.64, 0.52, 0.43, 0.36, 0.3],
+        "basis": "judged",
+        "note": "Genesis brand curve, matching both genesis-gv60 rows and genesis-gv70-electrified: steeper than mainstream for thin local volume, a small four-state network and a $150k+ luxury EV. Steeper than the bmw-i5 curve [1,0.72,0.61,0.53,0.46,0.4], consistent with Genesis's weaker brand resale."
+      }
+    }
+  },
+  "lowConfidence": [
+    "genesis-g80-electrified-signature-awd.depreciationCurve: judged; Genesis brand curve applied, no G80 EV resale data consulted",
+    "genesis-g80-electrified-signature-awd.insuranceAnnual: judged against bmw-i5 and Genesis siblings",
+    "genesis-g80-electrified-signature-awd.bootLitresSeatsDown: judged equal to seats-up because the rear seats do not fold; CarExpert's 1024 L VDA figure is unexplained",
+    "genesis-g80-electrified-signature-awd.towKg: 0 rests on EV Database and absent AU/UK ratings; the AU spec sheet lists a 'Trailer Mode' feature",
+    "genesis-g80-electrified-signature-awd.batteryKwh: usable 90 kWh from EV Database only; UK MY27 list prints 97.5 kWh against the AU sheet's 94.5 kWh"
+  ]
+}

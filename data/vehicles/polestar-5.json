@@ -1,0 +1,42 @@
+[
+  {
+    "id": "polestar-5-dual-motor",
+    "familyId": "polestar-5",
+    "make": "Polestar",
+    "model": "5",
+    "variant": "Dual Motor",
+    "bodyType": "Sedan",
+    "listPrice": 171100,
+    "batteryKwh": 106,
+    "rangeKm": 678,
+    "consumptionKwhPer100km": 17.8,
+    "bootLitresSeatsUp": 365,
+    "bootLitresSeatsDown": 1128,
+    "seats": 5,
+    "towKg": 1800,
+    "warrantyYears": 5,
+    "insuranceAnnual": 4100,
+    "depreciationCurve": [1, 0.66, 0.55, 0.46, 0.39, 0.33],
+    "sourcedAt": "2026-11-29"
+  },
+  {
+    "id": "polestar-5-performance",
+    "familyId": "polestar-5",
+    "make": "Polestar",
+    "model": "5",
+    "variant": "Performance",
+    "bodyType": "Sedan",
+    "listPrice": 193100,
+    "batteryKwh": 106,
+    "rangeKm": 558,
+    "consumptionKwhPer100km": 21.2,
+    "bootLitresSeatsUp": 365,
+    "bootLitresSeatsDown": 1128,
+    "seats": 5,
+    "towKg": 1800,
+    "warrantyYears": 5,
+    "insuranceAnnual": 4600,
+    "depreciationCurve": [1, 0.66, 0.55, 0.46, 0.39, 0.33],
+    "sourcedAt": "2026-11-29"
+  }
+]
