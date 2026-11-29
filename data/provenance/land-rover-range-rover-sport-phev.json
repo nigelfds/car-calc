@@ -1,0 +1,215 @@
+{
+  "familyId": "land-rover-range-rover-sport-phev",
+  "researchedAt": "2026-11-29",
+  "mode": "new",
+  "variants": {
+    "land-rover-range-rover-sport-phev-p460e-dynamic-hse": {
+      "availability": {
+        "basis": "sourced",
+        "url": "https://www.rangerover.com/en-au/range-rover-sport/models-and-specifications.html",
+        "note": "Range Rover AU Models and Specifications page (MY27) lists 'P460e Petrol Plug-in Electric Hybrid' in the engine selector of Dynamic HSE and Autobiography only, each with a BUILD AND ORDER link; Dynamic SE is petrol/diesel only (P380, D250, D300); SV grades P635 only; no P550e anywhere in the selectors. CarExpert MY27 variant page (https://www.carexpert.com.au/land-rover/range-rover-sport/2027-dynamic-hse-3l-suv-4x4-electric-jsfomfag20260501) 'released to the Australian market' 5 May 2026 with a price; CarsGuide 2027 price list (https://www.carsguide.com.au/land-rover/range-rover-sport/price/2027) has 17 variants with exactly two P460e grades and no P550e. Configurator itself is JS-rendered and could not be read"
+      },
+      "listPrice": {
+        "value": 188500,
+        "basis": "sourced",
+        "url": "https://www.carsguide.com.au/land-rover/range-rover-sport/price/2027",
+        "note": "CarsGuide 2027 MSRP list, which 'excludes costs such as stamp duty, other government charges'; same figure on the CarExpert MY27 variant page ('prices starting at $188,500' before on-road costs, https://www.carexpert.com.au/land-rover/range-rover-sport/2027-dynamic-hse-3l-suv-4x4-electric-jsfomfag20260501), beside a separate $200,295 Sydney drive-away figure. CarsGuide P460e review notes the Q4 model-year update raised the Dynamic HSE from $181,018 to $188,500. Land Rover AU publishes only MRDP drive-away figures on a JS configurator that could not be read"
+      },
+      "batteryKwh": {
+        "value": 31.8,
+        "basis": "sourced",
+        "url": "https://landrover.co.uk/l461-wltp",
+        "note": "Land Rover UK Range Rover Sport Technical Specification 2026: P460e 'Battery capacity Total (Usable) kWh 38.2 (31.8)'; ADAC and CarExpert AU give the same 38.2 gross / 31.8 net"
+      },
+      "rangeKm": {
+        "value": 118,
+        "basis": "sourced",
+        "standard": "WLTP",
+        "url": "https://landrover.co.uk/l461-wltp",
+        "note": "Land Rover UK Technical Specification 2026: P460e 'EV Range Combined (WLTP*) miles (km) 73 (118)'; ADAC gives 118 km WLTP for a P460e on 285/45R22, the wheel the AU Dynamic HSE and Autobiography ship on. The AU figure of 126 km (rangerover.com/en-au, ADR 81/02; CarExpert AU spec) is above the manufacturer's WLTP figure and is rejected by the direction test, as the Defender sibling's AU figure was"
+      },
+      "consumptionKwhPer100km": {
+        "value": 26.9,
+        "basis": "derived",
+        "note": "batteryKwh / rangeKm x 100 = 31.8 / 118 x 100 = 26.95. ADAC's 21.5 kWh/100km WLTP electricity figure not used: likely the utility-factor-weighted quantity"
+      },
+      "combinedRangeKm": {
+        "value": 887,
+        "basis": "derived",
+        "note": "118 km WLTP electric + 71.5 L usable tank (Land Rover UK Technical Specification 'Fuel tank capacity - useable litres 71.5'; CarExpert AU 71 L) / 9.3 L/100km x 100 = 118 + 768.8 = 887"
+      },
+      "fuelConsumptionL100km": {
+        "value": 9.3,
+        "basis": "sourced",
+        "url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/land-rover/range-rover-sport/iii/350785/",
+        "note": "ADAC catalogue, P460e Battersea Edition (from 04/26), 'Verbrauch bei entladener Batterie' (WLTP charge-sustaining) 9.3 l/100km on 285/45R22; same P460e powertrain and wheel as both AU grades. CarsGuide's 6.1 L/100km over ~300 km in Hybrid mode included battery use, so is not charge-sustaining"
+      },
+      "isFuelEfficientForLct": {
+        "value": true,
+        "basis": "sourced",
+        "url": "https://www.carexpert.com.au/land-rover/range-rover-sport/2027-dynamic-hse-3l-suv-4x4-electric-jsfomfag20260501",
+        "note": "CarExpert MY27 AU variant page: combined 1.7 L/100km (ADR 81/02), at or below 3.5"
+      },
+      "isGreenForVicDuty": {
+        "value": true,
+        "basis": "sourced",
+        "url": "https://www.sro.vic.gov.au/vehicles-and-car-parks/motor-vehicle-duty/understanding-motor-vehicle-duty",
+        "note": "SRO green car = passenger car with combined CO2 of 120 g/km or less; CarExpert MY27 AU variant page lists 37 g/km combined CO2"
+      },
+      "bootLitresSeatsUp": {
+        "value": 450,
+        "basis": "sourced",
+        "url": "https://www.carexpert.com.au/car-reviews/2023-range-rover-sport-review",
+        "note": "CarExpert launch review: 'There's 450L of boot space, or 835L if you measure to the roof' (to-the-cover figure per the boot convention). Land Rover UK spec quotes only VDA dry 647 L / wet 835 L behind row 2, which read as to-the-roof; Auto Express says the PHEV 'doesn't lose any boot capacity' against petrol and diesel, so the range-wide figure applies"
+      },
+      "bootLitresSeatsDown": {
+        "value": 1037,
+        "basis": "judged",
+        "note": "No to-the-belt-line folded figure published. Scaled: 450 x (1,491 / 647) = 1,037, using Land Rover UK VDA dry ratio behind row 1 / behind row 2 (1,491 / 647; ADAC calls 1,491 'dachhoch', roof-high)"
+      },
+      "seats": {
+        "value": 5,
+        "basis": "sourced",
+        "url": "https://www.carexpert.com.au/land-rover/range-rover-sport/2027-dynamic-hse-3l-suv-4x4-electric-jsfomfag20260501",
+        "note": "CarExpert AU 'Seating capacity 5 (2+3)'; Auto Express: Sport 'only available as a five-seater'"
+      },
+      "towKg": {
+        "value": 3000,
+        "basis": "sourced",
+        "url": "https://landrover.co.uk/l461-wltp",
+        "note": "Land Rover UK Technical Specification 2026 P460e 'Maximum towing 3,000'; CarExpert AU 3,000 kg braked; Auto Express: P460e/P550e 3,000 kg vs 3,500 kg for other engines"
+      },
+      "warrantyYears": {
+        "value": 5,
+        "basis": "sourced",
+        "url": "https://www.carexpert.com.au/land-rover/range-rover-sport/2027-dynamic-hse-3l-suv-4x4-electric-jsfomfag20260501",
+        "note": "CarExpert AU '60 month, unlimited km'; battery 72 months / 100,000 km"
+      },
+      "insuranceAnnual": {
+        "value": 3900,
+        "basis": "judged",
+        "note": "Anchored to porsche-cayenne-phev-s-e-hybrid ($187,800, $3,800) at almost the same price; +$100 for Range Rover Sport theft-target exposure and repair cost; Land Rover sibling land-rover-defender-phev HSE is $3,200 at $149,000"
+      },
+      "depreciationCurve": {
+        "value": [
+          1,
+          0.66,
+          0.55,
+          0.46,
+          0.39,
+          0.33
+        ],
+        "basis": "judged",
+        "note": "One curve for all Land Rover rows (owner convention), matching land-rover-defender-phev [1,0.66,0.55,0.46,0.39,0.33]; slightly steeper than porsche-cayenne-phev [1,0.71,0.6,0.52,0.45,0.39] at this price, consistent with Range Rover's weaker residuals and current up-to-$15,000 stock discounting on the Range Rover Sport (rangerover.com/en-au, ending 30 Nov 2026)"
+      }
+    },
+    "land-rover-range-rover-sport-phev-p460e-autobiography": {
+      "availability": {
+        "basis": "sourced",
+        "url": "https://www.rangerover.com/en-au/range-rover-sport/models-and-specifications.html",
+        "note": "Range Rover AU Models and Specifications page (MY27) lists 'P460e Petrol Plug-in Electric Hybrid' in the engine selector of Dynamic HSE and Autobiography only, each with a BUILD AND ORDER link; Dynamic SE is petrol/diesel only (P380, D250, D300); SV grades P635 only; no P550e anywhere in the selectors. CarExpert MY27 variant page (https://www.carexpert.com.au/land-rover/range-rover-sport/2027-autobiography-3l-suv-4x4-electric-jsgakaag20260501) 'released to the Australian market' 5 May 2026 with a price; CarsGuide 2027 price list (https://www.carsguide.com.au/land-rover/range-rover-sport/price/2027) has 17 variants with exactly two P460e grades and no P550e. Configurator itself is JS-rendered and could not be read"
+      },
+      "listPrice": {
+        "value": 211900,
+        "basis": "sourced",
+        "url": "https://www.carsguide.com.au/land-rover/range-rover-sport/price/2027",
+        "note": "CarsGuide 2027 MSRP list, which 'excludes costs such as stamp duty, other government charges'; same figure on the CarExpert MY27 variant page ('prices starting at $211,900' before on-road costs, https://www.carexpert.com.au/land-rover/range-rover-sport/2027-autobiography-3l-suv-4x4-electric-jsgakaag20260501), beside a separate $224,865 Sydney drive-away figure. CarsGuide P460e review notes the Q4 model-year update raised the Dynamic HSE from $181,018 to $188,500. Land Rover AU publishes only MRDP drive-away figures on a JS configurator that could not be read"
+      },
+      "batteryKwh": {
+        "value": 31.8,
+        "basis": "sourced",
+        "url": "https://landrover.co.uk/l461-wltp",
+        "note": "Land Rover UK Range Rover Sport Technical Specification 2026: P460e 'Battery capacity Total (Usable) kWh 38.2 (31.8)'; ADAC and CarExpert AU give the same 38.2 gross / 31.8 net"
+      },
+      "rangeKm": {
+        "value": 118,
+        "basis": "sourced",
+        "standard": "WLTP",
+        "url": "https://landrover.co.uk/l461-wltp",
+        "note": "Land Rover UK Technical Specification 2026: P460e 'EV Range Combined (WLTP*) miles (km) 73 (118)'; ADAC gives 118 km WLTP for a P460e on 285/45R22, the wheel the AU Dynamic HSE and Autobiography ship on. The AU figure of 126 km (rangerover.com/en-au, ADR 81/02; CarExpert AU spec) is above the manufacturer's WLTP figure and is rejected by the direction test, as the Defender sibling's AU figure was"
+      },
+      "consumptionKwhPer100km": {
+        "value": 26.9,
+        "basis": "derived",
+        "note": "batteryKwh / rangeKm x 100 = 31.8 / 118 x 100 = 26.95. ADAC's 21.5 kWh/100km WLTP electricity figure not used: likely the utility-factor-weighted quantity"
+      },
+      "combinedRangeKm": {
+        "value": 887,
+        "basis": "derived",
+        "note": "118 km WLTP electric + 71.5 L usable tank (Land Rover UK Technical Specification 'Fuel tank capacity - useable litres 71.5'; CarExpert AU 71 L) / 9.3 L/100km x 100 = 118 + 768.8 = 887"
+      },
+      "fuelConsumptionL100km": {
+        "value": 9.3,
+        "basis": "sourced",
+        "url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/land-rover/range-rover-sport/iii/350785/",
+        "note": "ADAC catalogue, P460e Battersea Edition (from 04/26), 'Verbrauch bei entladener Batterie' (WLTP charge-sustaining) 9.3 l/100km on 285/45R22; same P460e powertrain and wheel as both AU grades. CarsGuide's 6.1 L/100km over ~300 km in Hybrid mode included battery use, so is not charge-sustaining"
+      },
+      "isFuelEfficientForLct": {
+        "value": true,
+        "basis": "sourced",
+        "url": "https://www.carexpert.com.au/land-rover/range-rover-sport/2027-autobiography-3l-suv-4x4-electric-jsgakaag20260501",
+        "note": "CarExpert MY27 AU variant page: combined 1.7 L/100km (ADR 81/02), at or below 3.5"
+      },
+      "isGreenForVicDuty": {
+        "value": true,
+        "basis": "sourced",
+        "url": "https://www.sro.vic.gov.au/vehicles-and-car-parks/motor-vehicle-duty/understanding-motor-vehicle-duty",
+        "note": "SRO green car = passenger car with combined CO2 of 120 g/km or less; CarExpert MY27 AU variant page lists 37 g/km combined CO2"
+      },
+      "bootLitresSeatsUp": {
+        "value": 450,
+        "basis": "sourced",
+        "url": "https://www.carexpert.com.au/car-reviews/2023-range-rover-sport-review",
+        "note": "CarExpert launch review: 'There's 450L of boot space, or 835L if you measure to the roof' (to-the-cover figure per the boot convention). Land Rover UK spec quotes only VDA dry 647 L / wet 835 L behind row 2, which read as to-the-roof; Auto Express says the PHEV 'doesn't lose any boot capacity' against petrol and diesel, so the range-wide figure applies"
+      },
+      "bootLitresSeatsDown": {
+        "value": 1037,
+        "basis": "judged",
+        "note": "No to-the-belt-line folded figure published. Scaled: 450 x (1,491 / 647) = 1,037, using Land Rover UK VDA dry ratio behind row 1 / behind row 2 (1,491 / 647; ADAC calls 1,491 'dachhoch', roof-high)"
+      },
+      "seats": {
+        "value": 5,
+        "basis": "sourced",
+        "url": "https://www.carexpert.com.au/land-rover/range-rover-sport/2027-autobiography-3l-suv-4x4-electric-jsgakaag20260501",
+        "note": "CarExpert AU 'Seating capacity 5 (2+3)'; Auto Express: Sport 'only available as a five-seater'"
+      },
+      "towKg": {
+        "value": 3000,
+        "basis": "sourced",
+        "url": "https://landrover.co.uk/l461-wltp",
+        "note": "Land Rover UK Technical Specification 2026 P460e 'Maximum towing 3,000'; CarExpert AU 3,000 kg braked; Auto Express: P460e/P550e 3,000 kg vs 3,500 kg for other engines"
+      },
+      "warrantyYears": {
+        "value": 5,
+        "basis": "sourced",
+        "url": "https://www.carexpert.com.au/land-rover/range-rover-sport/2027-autobiography-3l-suv-4x4-electric-jsgakaag20260501",
+        "note": "CarExpert AU '60 month, unlimited km'; battery 72 months / 100,000 km"
+      },
+      "insuranceAnnual": {
+        "value": 4300,
+        "basis": "judged",
+        "note": "Dynamic HSE $3,900 scaled for a $23,400 higher insured value; sits between porsche-cayenne-phev-s-e-hybrid-coupe-black-edition ($197,600, $4,000) and bmw-i5-m60-xdrive ($215,900, $4,500)"
+      },
+      "depreciationCurve": {
+        "value": [
+          1,
+          0.66,
+          0.55,
+          0.46,
+          0.39,
+          0.33
+        ],
+        "basis": "judged",
+        "note": "One curve for all Land Rover rows (owner convention), matching land-rover-defender-phev [1,0.66,0.55,0.46,0.39,0.33]; slightly steeper than porsche-cayenne-phev [1,0.71,0.6,0.52,0.45,0.39] at this price, consistent with Range Rover's weaker residuals and current up-to-$15,000 stock discounting on the Range Rover Sport (rangerover.com/en-au, ending 30 Nov 2026)"
+      }
+    }
+  },
+  "lowConfidence": [
+    "land-rover-range-rover-sport-phev-p460e-dynamic-hse.bootLitresSeatsDown: judged by scaling the 450 L to-the-cover figure by Land Rover's VDA folded/unfolded ratio; same for land-rover-range-rover-sport-phev-p460e-autobiography",
+    "land-rover-range-rover-sport-phev-p460e-dynamic-hse.bootLitresSeatsUp: 450 L to the cover is from a 2022 CarExpert launch review covering the range, not a PHEV-specific measurement; same for land-rover-range-rover-sport-phev-p460e-autobiography",
+    "land-rover-range-rover-sport-phev-p460e-dynamic-hse.insuranceAnnual: judged from Porsche Cayenne PHEV and BMW i5 anchors, no quote; same for land-rover-range-rover-sport-phev-p460e-autobiography",
+    "land-rover-range-rover-sport-phev-p460e-dynamic-hse.depreciationCurve: Land Rover brand convention, no model-specific residual data; same for land-rover-range-rover-sport-phev-p460e-autobiography",
+    "land-rover-range-rover-sport-phev-p460e-dynamic-hse.rangeKm: 118 km WLTP from UK/EU data; the AU 126 km figure was rejected by the direction test, but if it is a genuine MY27 WLTP update the row understates range by 8 km; same for land-rover-range-rover-sport-phev-p460e-autobiography",
+    "land-rover-range-rover-sport-phev-p460e-dynamic-hse.fuelConsumptionL100km: 9.3 L/100km is ADAC's WLTP charge-sustaining figure for a European P460e; no Australian battery-depleted test found; same for land-rover-range-rover-sport-phev-p460e-autobiography"
+  ]
+}

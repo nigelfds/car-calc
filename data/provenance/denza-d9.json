@@ -1,0 +1,174 @@
+{
+  "familyId": "denza-d9",
+  "researchedAt": "2026-11-29",
+  "mode": "new",
+  "variants": {
+    "denza-d9-fwd": {
+      "availability": {
+        "basis": "sourced",
+        "url": "https://www.denza.com/material/__CN/denza-site/au/spec-sheet/MY26_DENZAD9_SpecSheetAU_260922.pdf",
+        "note": "MY26 AU spec sheet (version 260922, linked from denza.com/au/car/d9 'Download Spec Sheet', fetched 2026-11-29) lists exactly two grades, D9 FWD and D9 AWD; D9 FWD column. Denza's Build & Order is dealer-hosted with no price shown (as for denza-b8). CarExpert, CarsGuide, RACV and The Beep list the same two grades."
+      },
+      "listPrice": {
+        "value": 85990,
+        "basis": "sourced",
+        "url": "https://www.carexpert.com.au/denza/d9/2026-base-mpv-fwd-electric-jsk8wafk20260305",
+        "note": "CarExpert variant page (opened 2026-11-29): 'prices starting at $85,990' before on-road costs; its Sydney drive-away $92,659 (FWD-AWD drive-away gap $10,612 = $10,000 list gap x ~1.05 NSW duty plus rego/CTP scaling, consistent with the two list prices). Corroborated in words by CarExpert price-and-specs news ('before on-road costs', 8 Mar 2026), RACV ('plus on-road costs'), The Beep (excluding on-road costs, 18 Aug 2026) and CarsGuide 2026 price page (MSRP excluding stamp duty). Denza's own site publishes no price. Sweep lead confirmed."
+      },
+      "batteryKwh": {
+        "value": 103.36,
+        "basis": "sourced",
+        "url": "https://www.denza.com/material/__CN/denza-site/au/spec-sheet/MY26_DENZAD9_SpecSheetAU_260922.pdf",
+        "note": "Spec sheet 'Battery capacity (kWh)' 103.36, BYD Blade LFP, unlabelled gross vs usable. Treated as usable per the BYD Blade BEV convention (byd-seal, byd-sealion-7: BYD AU's unlabelled 82.56 matches EV Database's usable figure). Zecar lists 103.3 usable (likely a copy). No source states both figures."
+      },
+      "rangeKm": {
+        "value": 520,
+        "basis": "sourced",
+        "standard": "other",
+        "url": "https://www.denza.com/material/__CN/denza-site/au/spec-sheet/MY26_DENZAD9_SpecSheetAU_260922.pdf",
+        "note": "Spec sheet 'WLTC Combined Range (km)' 520 on the only AU wheel (235/60 R18): a WLTC cycle claim, which CarExpert, RACV, The Beep and AutoTrader NZ call WLTP. No European homologation found (no UK/EU market for the D9). Same sheet's 'NEDC Combined Range' 600 is higher, so rejected per the direction test. CLTC (China) 620 FWD also rejected."
+      },
+      "consumptionKwhPer100km": {
+        "value": 19.9,
+        "basis": "derived",
+        "note": "batteryKwh / rangeKm x 100 = 103.36/520 x 100 (tautological). No claimed consumption is published (spec sheet none; AutoTrader NZ 'n.a kWh/100km'). AutoTrader NZ measured 24.7 kWh/100km on the highway (AWD)."
+      },
+      "bootLitresSeatsUp": {
+        "value": 410,
+        "basis": "sourced",
+        "url": "https://www.denza.com/material/__CN/denza-site/au/spec-sheet/MY26_DENZAD9_SpecSheetAU_260922.pdf",
+        "note": "Spec sheet 'Minimum Boot Capacity (L)' 410, all seven seats in use (RACV, AutoTrader NZ). Measurement method not stated; people mover has no cargo cover. The Beep notes the third row does not fold into the floor."
+      },
+      "bootLitresSeatsDown": {
+        "value": 2310,
+        "basis": "sourced",
+        "url": "https://www.denza.com/material/__CN/denza-site/au/spec-sheet/MY26_DENZAD9_SpecSheetAU_260922.pdf",
+        "note": "Spec sheet 'Maximum Boot Capacity (L)' 2310, second and third rows folded (RACV, AutoTrader NZ). Method unstated; likely to the roof, so may read high against the cover convention (same as xpeng-x9 2554 and zeekr-009 2979)."
+      },
+      "seats": {
+        "value": 7,
+        "basis": "sourced",
+        "url": "https://www.denza.com/material/__CN/denza-site/au/spec-sheet/MY26_DENZAD9_SpecSheetAU_260922.pdf",
+        "note": "Spec sheet 'Seating Capacity' 7, '2+2+3 Seating Configuration', both grades."
+      },
+      "towKg": {
+        "value": 0,
+        "basis": "sourced",
+        "url": "https://autotrader.co.nz/car-reviews/2026-denza-d9-awd-review",
+        "note": "AutoTrader NZ spec table: 'Not rated to tow' (AWD). The AU spec sheet has no towing section at all (the B8 sheet has one) and lists no towbar; CarsGuide and CarExpert AU show no towing figure. Applied to both grades; no AU braked rating found."
+      },
+      "warrantyYears": {
+        "value": 6,
+        "basis": "sourced",
+        "url": "https://www.carexpert.com.au/car-news/2026-denza-d9-price-and-specs",
+        "note": "CarExpert price-and-specs: six years/150,000km vehicle, eight years/160,000km battery; CarsGuide price page and The Beep agree. Matches denza-b5/b8."
+      },
+      "insuranceAnnual": {
+        "value": 2350,
+        "basis": "judged",
+        "note": "judged: anchored to xpeng-x9-fwd-standard-range ($89,900, 2350; same-class seven-seat BEV people mover) and denza-b8-7s ($91,000, 2500); D9 FWD is priced slightly under the X9 FWD."
+      },
+      "depreciationCurve": {
+        "value": [
+          1,
+          0.65,
+          0.53,
+          0.44,
+          0.37,
+          0.31
+        ],
+        "basis": "judged",
+        "note": "The one Denza brand curve [1,0.65,0.53,0.44,0.37,0.31] held on every denza-b5 and denza-b8 row (one convention per brand). Evidence: young luxury nameplate with no residual history and a small dealer network; a large luxury BEV people mover facing the XPeng X9 at the same price adds downside."
+      }
+    },
+    "denza-d9-awd": {
+      "availability": {
+        "basis": "sourced",
+        "url": "https://www.denza.com/material/__CN/denza-site/au/spec-sheet/MY26_DENZAD9_SpecSheetAU_260922.pdf",
+        "note": "MY26 AU spec sheet (version 260922, linked from denza.com/au/car/d9 'Download Spec Sheet', fetched 2026-11-29) lists exactly two grades, D9 FWD and D9 AWD; D9 AWD column. Denza's Build & Order is dealer-hosted with no price shown (as for denza-b8). CarExpert, CarsGuide, RACV and The Beep list the same two grades."
+      },
+      "listPrice": {
+        "value": 95990,
+        "basis": "sourced",
+        "url": "https://www.carexpert.com.au/denza/d9/2026-mpv-4x4-electric-jsk8wafg20260701",
+        "note": "CarExpert variant page (opened 2026-11-29): 'prices starting at $95,990' before on-road costs; its Sydney drive-away $103,271 (FWD-AWD drive-away gap $10,612 = $10,000 list gap x ~1.05 NSW duty plus rego/CTP scaling, consistent with the two list prices). Corroborated in words by CarExpert price-and-specs news ('before on-road costs', 8 Mar 2026), RACV ('plus on-road costs'), The Beep (excluding on-road costs, 18 Aug 2026) and CarsGuide 2026 price page (MSRP excluding stamp duty). Denza's own site publishes no price. Sweep lead confirmed."
+      },
+      "batteryKwh": {
+        "value": 103.36,
+        "basis": "sourced",
+        "url": "https://www.denza.com/material/__CN/denza-site/au/spec-sheet/MY26_DENZAD9_SpecSheetAU_260922.pdf",
+        "note": "Spec sheet 'Battery capacity (kWh)' 103.36, BYD Blade LFP, unlabelled gross vs usable. Treated as usable per the BYD Blade BEV convention (byd-seal, byd-sealion-7: BYD AU's unlabelled 82.56 matches EV Database's usable figure). Zecar lists 103.3 usable (likely a copy). No source states both figures."
+      },
+      "rangeKm": {
+        "value": 480,
+        "basis": "sourced",
+        "standard": "other",
+        "url": "https://www.denza.com/material/__CN/denza-site/au/spec-sheet/MY26_DENZAD9_SpecSheetAU_260922.pdf",
+        "note": "Spec sheet 'WLTC Combined Range (km)' 480 on the only AU wheel (235/60 R18): a WLTC cycle claim, which CarExpert, RACV, The Beep and AutoTrader NZ call WLTP. No European homologation found (no UK/EU market for the D9). Same sheet's 'NEDC Combined Range' 580 is higher, so rejected per the direction test. CLTC (China) 620 FWD also rejected."
+      },
+      "consumptionKwhPer100km": {
+        "value": 21.5,
+        "basis": "derived",
+        "note": "batteryKwh / rangeKm x 100 = 103.36/480 x 100 (tautological). No claimed consumption is published (spec sheet none; AutoTrader NZ 'n.a kWh/100km'). AutoTrader NZ measured 24.7 kWh/100km on the highway (AWD)."
+      },
+      "bootLitresSeatsUp": {
+        "value": 410,
+        "basis": "sourced",
+        "url": "https://www.denza.com/material/__CN/denza-site/au/spec-sheet/MY26_DENZAD9_SpecSheetAU_260922.pdf",
+        "note": "Spec sheet 'Minimum Boot Capacity (L)' 410, all seven seats in use (RACV, AutoTrader NZ). Measurement method not stated; people mover has no cargo cover. The Beep notes the third row does not fold into the floor."
+      },
+      "bootLitresSeatsDown": {
+        "value": 2310,
+        "basis": "sourced",
+        "url": "https://www.denza.com/material/__CN/denza-site/au/spec-sheet/MY26_DENZAD9_SpecSheetAU_260922.pdf",
+        "note": "Spec sheet 'Maximum Boot Capacity (L)' 2310, second and third rows folded (RACV, AutoTrader NZ). Method unstated; likely to the roof, so may read high against the cover convention (same as xpeng-x9 2554 and zeekr-009 2979)."
+      },
+      "seats": {
+        "value": 7,
+        "basis": "sourced",
+        "url": "https://www.denza.com/material/__CN/denza-site/au/spec-sheet/MY26_DENZAD9_SpecSheetAU_260922.pdf",
+        "note": "Spec sheet 'Seating Capacity' 7, '2+2+3 Seating Configuration', both grades."
+      },
+      "towKg": {
+        "value": 0,
+        "basis": "sourced",
+        "url": "https://autotrader.co.nz/car-reviews/2026-denza-d9-awd-review",
+        "note": "AutoTrader NZ spec table: 'Not rated to tow' (AWD). The AU spec sheet has no towing section at all (the B8 sheet has one) and lists no towbar; CarsGuide and CarExpert AU show no towing figure. Applied to both grades; no AU braked rating found."
+      },
+      "warrantyYears": {
+        "value": 6,
+        "basis": "sourced",
+        "url": "https://www.carexpert.com.au/car-news/2026-denza-d9-price-and-specs",
+        "note": "CarExpert price-and-specs: six years/150,000km vehicle, eight years/160,000km battery; CarsGuide price page and The Beep agree. Matches denza-b5/b8."
+      },
+      "insuranceAnnual": {
+        "value": 2500,
+        "basis": "judged",
+        "note": "judged: anchored to denza-b8-7s ($91,000, 2500), denza-b8-6s ($97,990, 2600), xpeng-x9-fwd-standard-range ($89,900, 2350) and xpeng-x9-awd-performance ($109,900, 2650); sits between on price, +150 over the D9 FWD for the $10,000 higher value."
+      },
+      "depreciationCurve": {
+        "value": [
+          1,
+          0.65,
+          0.53,
+          0.44,
+          0.37,
+          0.31
+        ],
+        "basis": "judged",
+        "note": "The one Denza brand curve [1,0.65,0.53,0.44,0.37,0.31] held on every denza-b5 and denza-b8 row (one convention per brand). Evidence: young luxury nameplate with no residual history and a small dealer network; a large luxury BEV people mover facing the XPeng X9 at the same price adds downside."
+      }
+    }
+  },
+  "lowConfidence": [
+    "denza-d9-*.towKg: 0 rests on AutoTrader NZ 'Not rated to tow' and the absence of any towing data on the AU spec sheet; no AU statement either way.",
+    "denza-d9-*.rangeKm: 520/480 km is Denza's WLTC claim (reviewers call it WLTP); no European WLTP homologation found.",
+    "denza-d9-*.batteryKwh: 103.36 kWh unlabelled; treated as usable per BYD Blade convention, unverified.",
+    "denza-d9-*.consumptionKwhPer100km: derived (tautological); AutoTrader NZ measured 24.7 kWh/100km highway (AWD), 15% above the AWD figure.",
+    "denza-d9-*.bootLitresSeatsDown: 2310 L likely to the roof with both rear rows folded; reads high against the cover convention.",
+    "denza-d9-*.bootLitresSeatsUp: 410 L, measurement height not stated.",
+    "denza-d9-*.listPrice: no manufacturer price published (Build & Order shows none); sourced from CarExpert variant pages, CarsGuide MSRP and reviews saying 'before/plus on-road costs'.",
+    "denza-d9-*.depreciationCurve: judged Denza brand curve shared with denza-b5/b8.",
+    "denza-d9-*.insuranceAnnual: judged."
+  ]
+}

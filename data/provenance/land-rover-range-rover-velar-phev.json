@@ -1,0 +1,116 @@
+{
+  "familyId": "land-rover-range-rover-velar-phev",
+  "researchedAt": "2026-11-29",
+  "mode": "new",
+  "variants": {
+    "land-rover-range-rover-velar-phev-p400e-belgravia-edition": {
+      "availability": {
+        "basis": "sourced",
+        "url": "https://www.rangerover.com/en-au/range-rover-velar/models-and-specifications.html",
+        "note": "Land Rover AU models page lists exactly two Velar models, Belgravia Edition (engines P250, P400 Petrol Mild Hybrid, P400e Petrol Plug-in Electric Hybrid) and Belgravia Edition Satin (P400 only); no Dynamic SE or Autobiography in the page source. The Build & Order configurator (rangerover.com/lr/en_au/l560/) is JS-rendered and returned no content, so no priced configurator entry could be read. carsales research lists this grade as MY26.75 (launched April 2026) with a new price; CarsGuide 2027 price page lists it. CarExpert Jan 2026: orders opened for the Belgravia Edition"
+      },
+      "listPrice": {
+        "value": 128308,
+        "basis": "sourced",
+        "url": "https://www.carexpert.com.au/car-news/range-rover-evoque-velar-get-london-inspired-special-editions-in-australia",
+        "note": "CarExpert 16 Jan 2026 table headed 'Price before on-road costs': Velar Belgravia Edition P400e $128,308. Same figure on carsales MY26.75 research page ('base price incl GST & LCT', https://www.carsales.com.au/research/land-rover/range-rover-velar/2026/phev-p400e-belgravia-edition); CarsGuide 2027 price page $128,309 MSRP (https://www.carsguide.com.au/land-rover/range-rover-velar/price/2027). Land Rover AU publishes only MRDP drive-away on a JS configurator that could not be read. Sanity check: app drive-away for 128,308 = $134,656 (Vic, green-car duty); carsales indicative national drive-away band $138,021-144,685 is above it, consistent with a genuine list price plus dealer delivery. Price is from January; no later change found but not re-confirmed against a manufacturer figure on the research date"
+      },
+      "batteryKwh": {
+        "value": 15.4,
+        "basis": "sourced",
+        "url": "https://www.landrover.co.uk/content/dam/lrdx/pdfs/uk/wltp-pdfs/Land-Rover-Range-Rover-Velar-TD-Insert-1L5602675000GBEN01P.pdf",
+        "note": "UK Technical Specification 2026: 'Battery capacity Total (Usable) kWh 19.246 (15.39)'. AU sources (carsales, CarsGuide) quote the 19.2 gross figure"
+      },
+      "rangeKm": {
+        "value": 62,
+        "basis": "judged",
+        "note": "UK WLTP 'EV Range Combined (WLTP*) miles (km) 39.8-37.9 (64-60)' (https://www.landrover.co.uk/content/dam/lrdx/pdfs/uk/wltp-pdfs/Land-Rover-Range-Rover-Velar-TD-Insert-1L5602675000GBEN01P.pdf); AU Belgravia Edition rides on 20-inch wheels; value is the band midpoint, as the per-wheel split is not published (same convention as land-rover-defender-phev). Standard WLTP. AU ADR 69 km (carsales, rangerover.com.au 'up to 69') is above the WLTP best case of 64: rejected by the direction test"
+      },
+      "consumptionKwhPer100km": {
+        "value": 24.8,
+        "basis": "derived",
+        "note": "batteryKwh / rangeKm x 100 = 15.39 / 62 x 100 = 24.82"
+      },
+      "combinedRangeKm": {
+        "value": 925,
+        "basis": "derived",
+        "note": "62 km WLTP electric + 69 L usable tank (UK technical spec 'Fuel tank capacity - useable litres 69'; carsales AU 69 L) / 8.0 L/100km x 100 = 62 + 862.5 = 924.5, rounded 925"
+      },
+      "fuelConsumptionL100km": {
+        "value": 8,
+        "basis": "sourced",
+        "url": "https://autotrader.co.nz/showroom/land-rover/2026-range-rover-velar-dynamic-se-p400e-review",
+        "note": "AutoTrader NZ 2026 P400e Dynamic SE review, same 297kW drivetrain and 15.4 kWh pack: with the battery depleted consumption 'spiked to 9.0L/100km' then settled at 8.0L/100km. No published charge-sustaining figure. Driven NZ estimates 6-7 L/100km 'as a hybrid on the open road' (not measured). Sibling check: below land-rover-defender-phev 9.7 (same 2.0 engine, heavier, boxier) and land-rover-range-rover-sport-phev 9.3 (heavier 3.0 six), consistent with mass"
+      },
+      "isFuelEfficientForLct": {
+        "value": true,
+        "basis": "sourced",
+        "url": "https://www.carsales.com.au/research/land-rover/range-rover-velar/2026/phev-p400e-belgravia-edition",
+        "note": "AU combined label 2.3 L/100km (carsales MY26.75); CarsGuide P400e review quotes official 2.2 L/100km. At or below 3.5"
+      },
+      "isGreenForVicDuty": {
+        "value": true,
+        "basis": "sourced",
+        "url": "https://www.sro.vic.gov.au/vehicles-and-car-parks/motor-vehicle-duty/understanding-motor-vehicle-duty",
+        "note": "SRO green car = passenger car with combined CO2 of 120 g/km or less; carsales AU 51 g/km CO2 (https://www.carsales.com.au/research/land-rover/range-rover-velar/2026/phev-p400e-belgravia-edition)"
+      },
+      "bootLitresSeatsUp": {
+        "value": 503,
+        "basis": "sourced",
+        "url": "https://www.autoexpress.co.uk/land-rover/range-rover-velar/practicality",
+        "note": "Auto Express: P400e boot 503 litres, smaller because the battery is under the boot floor; petrol/diesel 552. Measurement basis not stated, but it sits below Land Rover UK's VDA dry figure for non-PHEV Velars (568 L, 'measured up to the headliner'), so taken as nearer the cargo-cover convention. AU carsales/CarsGuide 625 L is the older to-the-roof VDA figure and not for the PHEV floor; rejected"
+      },
+      "bootLitresSeatsDown": {
+        "value": 1335,
+        "basis": "sourced",
+        "url": "https://www.autoexpress.co.uk/land-rover/range-rover-velar/practicality",
+        "note": "Auto Express P400e 1,335 L seats folded (petrol/diesel 1,358). Same basis caveat as seats-up"
+      },
+      "seats": {
+        "value": 5,
+        "basis": "sourced",
+        "url": "https://www.carsales.com.au/research/land-rover/range-rover-velar/2026/phev-p400e-belgravia-edition",
+        "note": "carsales AU; rangerover.com.au describes a 40:20:40 rear bench (no third row offered)"
+      },
+      "towKg": {
+        "value": 2000,
+        "basis": "sourced",
+        "url": "https://www.landrover.co.uk/content/dam/lrdx/pdfs/uk/wltp-pdfs/Land-Rover-Range-Rover-Velar-TD-Insert-1L5602675000GBEN01P.pdf",
+        "note": "UK Technical Specification P400e 'Maximum towing 2,000', unbraked 750; carsales AU 2,000 kg braked. Driven NZ's 'no tow rating' contradicts both manufacturer and AU data; rejected"
+      },
+      "warrantyYears": {
+        "value": 5,
+        "basis": "sourced",
+        "url": "https://www.carsales.com.au/research/land-rover/range-rover-velar/2026/phev-p400e-belgravia-edition",
+        "note": "'5 years, unlimited km'; CarsGuide P400e review also 5 years/unlimited km"
+      },
+      "insuranceAnnual": {
+        "value": 3000,
+        "basis": "judged",
+        "note": "Anchored to land-rover-defender-phev 110 P300e X-Dynamic SE ($136,800, $3,000) and above volvo-xc90-phev Ultra T8 ($130,990, $2,850) and lexus-rx-phev Sports Luxury ($123,650, $2,750) for Range Rover theft and repair-cost exposure; below land-rover-range-rover-sport-phev ($188,500, $3,900)"
+      },
+      "depreciationCurve": {
+        "value": [
+          1,
+          0.66,
+          0.55,
+          0.46,
+          0.39,
+          0.33
+        ],
+        "basis": "judged",
+        "note": "One curve for all Land Rover rows (brand convention, matches land-rover-defender-phev and land-rover-range-rover-sport-phev). Not steepened despite the confirmed end of production by late 2027 with no successor (CarExpert 4 Nov 2026), to keep one brand convention; this is a downside risk"
+      }
+    }
+  },
+  "lowConfidence": [
+    "land-rover-range-rover-velar-phev-p400e-belgravia-edition.listPrice: January 2026 launch price from CarExpert/carsales/CarsGuide; Land Rover AU's MRDP configurator could not be read, so not re-confirmed against a manufacturer figure on 2026-11-29",
+    "land-rover-range-rover-velar-phev-p400e-belgravia-edition.bootLitresSeatsUp: Auto Express 503 L with unstated measuring method; Land Rover quotes only to-the-headliner VDA figures and AU sources carry a 625 L to-the-roof figure",
+    "land-rover-range-rover-velar-phev-p400e-belgravia-edition.bootLitresSeatsDown: Auto Express 1,335 L, same unstated basis as seats-up",
+    "land-rover-range-rover-velar-phev-p400e-belgravia-edition.rangeKm: midpoint of the UK WLTP 60-64 km band; per-wheel split not published",
+    "land-rover-range-rover-velar-phev-p400e-belgravia-edition.fuelConsumptionL100km: single real-world NZ review figure (8.0 L/100km battery depleted); no published charge-sustaining figure",
+    "land-rover-range-rover-velar-phev-p400e-belgravia-edition.depreciationCurve: brand convention kept despite confirmed end of production by end-2027 with no successor; true curve may be steeper",
+    "land-rover-range-rover-velar-phev-p400e-belgravia-edition.insuranceAnnual: judged, anchored to the Defender P300e at a similar price",
+    "land-rover-range-rover-velar-phev-p400e-belgravia-edition.availability: grade count from the manufacturer models page and aggregators, not a priced configurator entry; Belgravia Edition is a named edition and may be withdrawn before the Velar ends production"
+  ]
+}

@@ -1,0 +1,27 @@
+[
+  {
+    "id": "vw-touareg-phev-r-ehybrid",
+    "familyId": "vw-touareg-phev",
+    "make": "Volkswagen",
+    "model": "Touareg",
+    "variant": "R eHybrid",
+    "bodyType": "SUV",
+    "powertrain": "phev",
+    "listPrice": 139990,
+    "batteryKwh": 14.3,
+    "rangeKm": 46,
+    "consumptionKwhPer100km": 31.1,
+    "combinedRangeKm": 844,
+    "fuelConsumptionL100km": 9.4,
+    "isFuelEfficientForLct": false,
+    "isGreenForVicDuty": false,
+    "bootLitresSeatsUp": 665,
+    "bootLitresSeatsDown": 1675,
+    "seats": 5,
+    "towKg": 3500,
+    "warrantyYears": 5,
+    "insuranceAnnual": 3100,
+    "depreciationCurve": [1, 0.72, 0.61, 0.53, 0.46, 0.4],
+    "sourcedAt": "2026-11-29"
+  }
+]

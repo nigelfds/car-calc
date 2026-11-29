@@ -1,0 +1,178 @@
+{
+  "familyId": "land-rover-range-rover-sport-electric",
+  "researchedAt": "2026-11-29",
+  "mode": "new",
+  "variants": {
+    "land-rover-range-rover-sport-electric-ev550-dynamic-hse": {
+      "availability": {
+        "basis": "sourced",
+        "url": "https://www.rangerover.com/en-au/range-rover-sport/models-and-specifications.html",
+        "note": "Land Rover AU Models & Specifications lists 'EV550 118.5kWh Electric' as an engine for Range Rover Sport Dynamic HSE with BUILD AND ORDER; electric model page has 'BUILD AND ORDER' / 'Personalise and order'; AU configurator URL /lr/en_au/l461_k27/_/a-ev550_a-swb_e/ipr/personalise/model/ exists but is a JS app (prices are state MRDP drive-away) that could not be rendered this run. CarExpert 20 Nov 2026 (smaller-electric-land-rover-defender-sport-confirmed-for-2027): Range Rover Sport Electric 'now available to order in Australia', deliveries March 2027. EV Central and Cars24 also say available to order."
+      },
+      "listPrice": {
+        "value": 226518,
+        "basis": "sourced",
+        "url": "https://www.carexpert.com.au/car-news/first-range-rover-sport-electric-priced-for-australia",
+        "note": "CarExpert 30 Sep 2026: Dynamic HSE '$226,518' before on-road costs. Chasing Cars first drive: '$226,518 plus on-road costs'. Man of Many: '$226,518 MRLP' before on-road costs. Not readable from the AU configurator, which shows state MRDP drive-away only and is a JS app that could not be rendered. Above $91,661 and $75,000."
+      },
+      "batteryKwh": {
+        "value": 118.5,
+        "basis": "sourced",
+        "url": "https://ev-database.org/car/3816/Land-Rover-Range-Rover-Sport-EV550",
+        "note": "usable; EV Database 118.5 kWh useable / 125.0 kWh nominal on the same page. Chasing Cars: 118.5kWh usable of ~128kWh total. Same pack for both AU grades (AU models page: 'EV550 118.5kWh Electric')."
+      },
+      "rangeKm": {
+        "value": 590,
+        "basis": "sourced",
+        "standard": "WLTP",
+        "url": "https://ev-database.org/car/3816/Land-Rover-Range-Rover-Sport-EV550",
+        "note": "EV Database WLTP TEH 590 km (TEL 609 km). AU grades ship on 22-inch wheels (AU models page Dynamic HSE key features '22\" wheels'; Autobiography inherits), the largest wheel offered, so the high-consumption WLTP point is used rather than the 'up to' 609 km. Land Rover AU footnotes its 609 km as NEDC, but 609 equals the European WLTP TEL figure exactly (direction test: not above WLTP best case), so it is treated as WLTP boilerplate, not a separate NEDC submission."
+      },
+      "consumptionKwhPer100km": {
+        "value": 22.7,
+        "basis": "sourced",
+        "url": "https://ev-database.org/car/3816/Land-Rover-Range-Rover-Sport-EV550",
+        "note": "EV Database WLTP rated consumption TEH 227 Wh/km, paired with the 590 km TEH range; includes charging losses, matching sibling convention (bmw-ix). battery/range = 20.1, 11.5% below, inside tolerance."
+      },
+      "bootLitresSeatsUp": {
+        "value": 627,
+        "basis": "sourced",
+        "url": "https://ev-database.org/car/3816/Land-Rover-Range-Rover-Sport-EV550",
+        "note": "EV Database cargo volume 627 L; consistent with the ICE Range Rover Sport's 647 L to-the-cover figure less ~20 L. Other quotes are to the roof (Electrifying 733 L, carsales 835 L) or unexplained (Man of Many 789 L, EV Central 571 L). Chasing Cars: 'over 600 litres'. No frunk."
+      },
+      "bootLitresSeatsDown": {
+        "value": 1471,
+        "basis": "sourced",
+        "url": "https://ev-database.org/car/3816/Land-Rover-Range-Rover-Sport-EV550",
+        "note": "EV Database max cargo 1471 L; ICE car 1491 L on the same convention. Other quotes 1756-1860 L are to the roof."
+      },
+      "seats": {
+        "value": 5,
+        "basis": "sourced",
+        "url": "https://ev-database.org/car/3816/Land-Rover-Range-Rover-Sport-EV550",
+        "note": "5 seats; AU models page shows two rows (front and power-recline rear seats) only."
+      },
+      "towKg": {
+        "value": 2500,
+        "basis": "sourced",
+        "url": "https://www.rangerover.com/en-au/range-rover-sport/electric.html",
+        "note": "Land Rover AU electric page: 'Effortlessly tows up to 2.5 tonnes'. EV Database 2500 kg braked; EV Central 2,500kg braked. AU technical spec sheet not reachable as text this run."
+      },
+      "warrantyYears": {
+        "value": 5,
+        "basis": "sourced",
+        "url": "https://www.landrover.com.au/ownership/warranty.html",
+        "note": "Land Rover AU: 'Our 5-year unlimited kilometre warranty'. Battery 8 years/160,000km (rangerover.com/en-au electric page). The rangerover.com/en-au warranty index page shows a generic '160,000km or 3 years' template text, contradicted by landrover.com.au and by the Defender sibling's CarExpert listing (60 months, unlimited km)."
+      },
+      "insuranceAnnual": {
+        "value": 4600,
+        "basis": "judged",
+        "note": "Judged; set by the orchestrator in the sibling diff to sit on the Land Rover scale (RRS P460e $3,900 at $188,500, $4,300 at $211,900). Original anchors: Anchors: lotus-eletre-s ($229,990) $5,100, bmw-i5-m60-xdrive ($215,900) $4,500, land-rover-defender-phev $3,000-3,200 at $137-149k. Range Rover models attract a theft-risk loading in Australia; no quote obtained."
+      },
+      "depreciationCurve": {
+        "value": [
+          1,
+          0.66,
+          0.55,
+          0.46,
+          0.39,
+          0.33
+        ],
+        "basis": "judged",
+        "note": "Land Rover brand curve, identical to land-rover-defender-phev (one convention per brand). No used-market data exists yet for this model (deliveries from March 2027). Steeper than mainstream, consistent with $200k+ luxury EVs (Lotus Eletre rows use 0.55 at year 1)."
+      }
+    },
+    "land-rover-range-rover-sport-electric-ev550-autobiography": {
+      "availability": {
+        "basis": "sourced",
+        "url": "https://www.rangerover.com/en-au/range-rover-sport/models-and-specifications.html",
+        "note": "Land Rover AU Models & Specifications lists 'EV550 118.5kWh Electric' as an engine for Range Rover Sport Autobiography with BUILD AND ORDER; electric model page has 'BUILD AND ORDER' / 'Personalise and order'; AU configurator URL /lr/en_au/l461_k27/_/a-ev550_a-swb_e/ipr/personalise/model/ exists but is a JS app (prices are state MRDP drive-away) that could not be rendered this run. CarExpert 20 Nov 2026 (smaller-electric-land-rover-defender-sport-confirmed-for-2027): Range Rover Sport Electric 'now available to order in Australia', deliveries March 2027. EV Central and Cars24 also say available to order."
+      },
+      "listPrice": {
+        "value": 249518,
+        "basis": "sourced",
+        "url": "https://www.carexpert.com.au/car-news/first-range-rover-sport-electric-priced-for-australia",
+        "note": "CarExpert 30 Sep 2026: Autobiography '$249,518' before on-road costs; Man of Many '$249,518 before on-roads'; Chasing Cars 'about $249K, $23,000 more than the HSE'. Not readable from the AU configurator (JS app, MRDP drive-away). $482 under the schema's $250,000 cap. Above $91,661 and $75,000."
+      },
+      "batteryKwh": {
+        "value": 118.5,
+        "basis": "sourced",
+        "url": "https://ev-database.org/car/3816/Land-Rover-Range-Rover-Sport-EV550",
+        "note": "usable; EV Database 118.5 kWh useable / 125.0 kWh nominal on the same page. Chasing Cars: 118.5kWh usable of ~128kWh total. Same pack for both AU grades (AU models page: 'EV550 118.5kWh Electric')."
+      },
+      "rangeKm": {
+        "value": 590,
+        "basis": "sourced",
+        "standard": "WLTP",
+        "url": "https://ev-database.org/car/3816/Land-Rover-Range-Rover-Sport-EV550",
+        "note": "EV Database WLTP TEH 590 km (TEL 609 km). AU grades ship on 22-inch wheels (AU models page Dynamic HSE key features '22\" wheels'; Autobiography inherits), the largest wheel offered, so the high-consumption WLTP point is used rather than the 'up to' 609 km. Land Rover AU footnotes its 609 km as NEDC, but 609 equals the European WLTP TEL figure exactly (direction test: not above WLTP best case), so it is treated as WLTP boilerplate, not a separate NEDC submission."
+      },
+      "consumptionKwhPer100km": {
+        "value": 22.7,
+        "basis": "sourced",
+        "url": "https://ev-database.org/car/3816/Land-Rover-Range-Rover-Sport-EV550",
+        "note": "EV Database WLTP rated consumption TEH 227 Wh/km, paired with the 590 km TEH range; includes charging losses, matching sibling convention (bmw-ix). battery/range = 20.1, 11.5% below, inside tolerance."
+      },
+      "bootLitresSeatsUp": {
+        "value": 627,
+        "basis": "sourced",
+        "url": "https://ev-database.org/car/3816/Land-Rover-Range-Rover-Sport-EV550",
+        "note": "EV Database cargo volume 627 L; consistent with the ICE Range Rover Sport's 647 L to-the-cover figure less ~20 L. Other quotes are to the roof (Electrifying 733 L, carsales 835 L) or unexplained (Man of Many 789 L, EV Central 571 L). Chasing Cars: 'over 600 litres'. No frunk."
+      },
+      "bootLitresSeatsDown": {
+        "value": 1471,
+        "basis": "sourced",
+        "url": "https://ev-database.org/car/3816/Land-Rover-Range-Rover-Sport-EV550",
+        "note": "EV Database max cargo 1471 L; ICE car 1491 L on the same convention. Other quotes 1756-1860 L are to the roof."
+      },
+      "seats": {
+        "value": 5,
+        "basis": "sourced",
+        "url": "https://ev-database.org/car/3816/Land-Rover-Range-Rover-Sport-EV550",
+        "note": "5 seats; AU models page shows two rows (front and power-recline rear seats) only."
+      },
+      "towKg": {
+        "value": 2500,
+        "basis": "sourced",
+        "url": "https://www.rangerover.com/en-au/range-rover-sport/electric.html",
+        "note": "Land Rover AU electric page: 'Effortlessly tows up to 2.5 tonnes'. EV Database 2500 kg braked; EV Central 2,500kg braked. AU technical spec sheet not reachable as text this run."
+      },
+      "warrantyYears": {
+        "value": 5,
+        "basis": "sourced",
+        "url": "https://www.landrover.com.au/ownership/warranty.html",
+        "note": "Land Rover AU: 'Our 5-year unlimited kilometre warranty'. Battery 8 years/160,000km (rangerover.com/en-au electric page). The rangerover.com/en-au warranty index page shows a generic '160,000km or 3 years' template text, contradicted by landrover.com.au and by the Defender sibling's CarExpert listing (60 months, unlimited km)."
+      },
+      "insuranceAnnual": {
+        "value": 5000,
+        "basis": "judged",
+        "note": "Judged; set by the orchestrator in the sibling diff to sit on the Land Rover scale (RRS P460e Autobiography $4,300 at $211,900). Dynamic HSE $4,600 scaled for the $23,000 higher agreed value; anchors lotus-eletre-s ($229,990) $5,100 and bmw-i5-m60-xdrive $4,500. No quote obtained."
+      },
+      "depreciationCurve": {
+        "value": [
+          1,
+          0.66,
+          0.55,
+          0.46,
+          0.39,
+          0.33
+        ],
+        "basis": "judged",
+        "note": "Land Rover brand curve, identical to land-rover-defender-phev (one convention per brand). No used-market data exists yet for this model (deliveries from March 2027). Steeper than mainstream, consistent with $200k+ luxury EVs (Lotus Eletre rows use 0.55 at year 1)."
+      }
+    }
+  },
+  "lowConfidence": [
+    "land-rover-range-rover-sport-electric-ev550-autobiography.insuranceAnnual: judged, no quote; Range Rover theft loading could push it higher",
+    "land-rover-range-rover-sport-electric-ev550-dynamic-hse.insuranceAnnual: judged, no quote; anchored to Lotus Eletre S and BMW i5 M60",
+    "land-rover-range-rover-sport-electric-ev550-dynamic-hse.depreciationCurve: Land Rover brand curve carried from Defender PHEV; no used data for this model",
+    "land-rover-range-rover-sport-electric-ev550-autobiography.depreciationCurve: as above",
+    "land-rover-range-rover-sport-electric-ev550-dynamic-hse.listPrice: from Australian press (CarExpert, Chasing Cars, Man of Many), not read off the AU configurator, which is JS-only and shows drive-away MRDP",
+    "land-rover-range-rover-sport-electric-ev550-autobiography.listPrice: as above; Chasing Cars gives it only as 'about $249K'",
+    "land-rover-range-rover-sport-electric-ev550-dynamic-hse.bootLitresSeatsUp: 627/1471 L from EV Database, convention inferred (to cover) from the ICE car's 647/1491 L; sources range 571-835 L",
+    "land-rover-range-rover-sport-electric-ev550-autobiography.bootLitresSeatsUp: as above",
+    "land-rover-range-rover-sport-electric-ev550-dynamic-hse.rangeKm: WLTP TEH 590 km chosen for 22-inch wheels; no wheel-specific WLTP figure published; AU site labels 609 km NEDC",
+    "land-rover-range-rover-sport-electric-ev550-autobiography.rangeKm: as above",
+    "land-rover-range-rover-sport-electric-ev550-dynamic-hse.warrantyYears: landrover.com.au says 5 years unlimited km, but rangerover.com/en-au warranty page shows '3 years/160,000km' template text; Chasing Cars says warranty TBA at launch"
+  ]
+}

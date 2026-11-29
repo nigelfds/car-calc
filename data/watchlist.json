@@ -2,72 +2,6 @@
   "_about": "Models and brands already checked and not held, so a sweep re-checks them only once recheckAfter has passed. Seeded 2026-11-26 from the BEV and PHEV wave logs (in git history). Validated by data/watchlist.test.js.",
   "entries": [
     {
-      "name": "Porsche Taycan",
-      "make": "Porsche",
-      "powertrain": "bev",
-      "scope": "model",
-      "status": "backlog",
-      "familyId": "porsche-taycan",
-      "checkedAt": "2026-11-26",
-      "recheckAfter": "2027-01-15",
-      "note": "On sale per the 2026-11-26 sweep (see docs/refresh-log/2026-11-26/sweep.md); not yet researched. Research as a new family. Previous note: Sedan, ~8 variants. Base ~$175,100; flagships over $250,000 are unrepresentable, so split at the ceiling."
-    },
-    {
-      "name": "Porsche Macan Electric",
-      "make": "Porsche",
-      "powertrain": "bev",
-      "scope": "model",
-      "status": "backlog",
-      "familyId": "porsche-macan-electric",
-      "checkedAt": "2026-11-26",
-      "recheckAfter": "2027-01-15",
-      "note": "On sale per the 2026-11-26 sweep (see docs/refresh-log/2026-11-26/sweep.md); not yet researched. Research as a new family. Previous note: SUV."
-    },
-    {
-      "name": "Porsche Cayenne Electric",
-      "make": "Porsche",
-      "powertrain": "bev",
-      "scope": "model",
-      "status": "backlog",
-      "familyId": "porsche-cayenne-electric",
-      "checkedAt": "2026-11-26",
-      "recheckAfter": "2027-01-15",
-      "note": "On sale per the 2026-11-26 sweep (see docs/refresh-log/2026-11-26/sweep.md); not yet researched. Research as a new family. Previous note: Verify orderable: first deliveries were due Q3 2026."
-    },
-    {
-      "name": "Audi e-tron GT",
-      "make": "Audi",
-      "powertrain": "bev",
-      "scope": "model",
-      "status": "backlog",
-      "familyId": "audi-e-tron-gt",
-      "checkedAt": "2026-11-26",
-      "recheckAfter": "2027-01-15",
-      "note": "On sale per the 2026-11-26 sweep (see docs/refresh-log/2026-11-26/sweep.md); not yet researched. Research as a new family. Previous note: Sedan. S / RS / RS Performance at survey."
-    },
-    {
-      "name": "Genesis G80 Electrified",
-      "make": "Genesis",
-      "powertrain": "bev",
-      "scope": "model",
-      "status": "backlog",
-      "familyId": "genesis-g80-electrified",
-      "checkedAt": "2026-11-26",
-      "recheckAfter": "2027-01-15",
-      "note": "On sale per the 2026-11-26 sweep (see docs/refresh-log/2026-11-26/sweep.md); not yet researched. Research as a new family. Previous note: Sedan. Weakest source in the survey (a Genesis AU model listing only); verify before researching."
-    },
-    {
-      "name": "Polestar 5",
-      "make": "Polestar",
-      "powertrain": "bev",
-      "scope": "model",
-      "status": "backlog",
-      "familyId": "polestar-5",
-      "checkedAt": "2026-11-26",
-      "recheckAfter": "2027-01-15",
-      "note": "On sale per the 2026-11-26 sweep (see docs/refresh-log/2026-11-26/sweep.md); not yet researched. Research as a new family. Previous note: Sedan GT."
-    },
-    {
       "name": "LDV MIFA 9",
       "make": "LDV",
       "powertrain": "bev",
@@ -82,11 +16,11 @@
       "make": "Mercedes-Benz",
       "powertrain": "bev",
       "scope": "model",
-      "status": "backlog",
+      "status": "not-on-sale",
       "familyId": "mercedes-eqv",
-      "checkedAt": "2026-07-30",
-      "recheckAfter": "2026-11-26",
-      "note": "People mover, filed as SUV. Thin sourcing: verify still on sale."
+      "checkedAt": "2026-11-29",
+      "recheckAfter": "2027-02-28",
+      "note": "Mercedes AU site returns 403 to automated reads. CarsGuide still lists 2026 EQV 300 MWB (447 MY26) Available to order at $162,797 RRP, but 0 national sales Jan-Oct 2026 (CarExpert Atlas), carsales currently unavailable, EU/UK orders closed July 2026 (EV Database). Successor VLE revealed Mar 2026, AU timing TBD. Recheck the configurator by hand; if it prices the EQV, research as new (data gathered 2026-11-29: 90 kWh usable, 346 km WLTP TEH, 7 seats, no tow)."
     },
     {
       "name": "Deepal S05",
@@ -109,28 +43,6 @@
       "checkedAt": "2026-11-26",
       "recheckAfter": "2027-03-01",
       "note": "Expected Q4 2026 deliveries, $76,800-$84,800."
-    },
-    {
-      "name": "Mercedes-Benz GLC with EQ Technology",
-      "make": "Mercedes-Benz",
-      "powertrain": "bev",
-      "scope": "model",
-      "status": "backlog",
-      "familyId": "mercedes-glc-ev",
-      "checkedAt": "2026-11-26",
-      "recheckAfter": "2027-01-15",
-      "note": "On sale per the 2026-11-26 sweep (see docs/refresh-log/2026-11-26/sweep.md); not yet researched. Research as a new family. Previous note: Expected late 2026."
-    },
-    {
-      "name": "Mercedes-Benz EQS (refreshed)",
-      "make": "Mercedes-Benz",
-      "powertrain": "bev",
-      "scope": "model",
-      "status": "backlog",
-      "familyId": "mercedes-eqs",
-      "checkedAt": "2026-11-26",
-      "recheckAfter": "2027-01-15",
-      "note": "On sale per the 2026-11-26 sweep (see docs/refresh-log/2026-11-26/sweep.md); not yet researched. Research as a new family. Previous note: EQE/EQS Sedan and SUV were off the configurator 2026-08-06; refreshed EQS due Q4 2026."
     },
     {
       "name": "Volvo EX60",
@@ -1542,26 +1454,15 @@
       "note": "Europe moved to EV67/EV89 packs; AU still lists 60/87 kWh."
     },
     {
-      "name": "Denza D9",
-      "make": "Denza",
-      "powertrain": "bev",
-      "scope": "model",
-      "status": "backlog",
-      "familyId": "denza-d9",
-      "checkedAt": "2026-11-26",
-      "recheckAfter": "2027-01-15",
-      "note": "On sale per the 2026-11-26 sweep (see docs/refresh-log/2026-11-26/sweep.md); not yet researched. Research as a new family."
-    },
-    {
       "name": "BMW iX4",
       "make": "BMW",
       "powertrain": "bev",
       "scope": "model",
-      "status": "backlog",
+      "status": "pre-launch",
       "familyId": "bmw-ix4",
-      "checkedAt": "2026-11-26",
+      "checkedAt": "2026-11-29",
       "recheckAfter": "2027-01-15",
-      "note": "On sale per the 2026-11-26 sweep (see docs/refresh-log/2026-11-26/sweep.md); not yet researched. Research as a new family."
+      "note": "Priced, not yet orderable (2026-11-29): iX4 40 xDrive $103,900 and 50 xDrive $119,900 before on-road costs, announced 8 Oct 2026; deliveries Q1 2027, M60 later 2027 (unpriced). bmw.com.au and the configurator were unreadable; no source says AU orders are open. Research as a new family once Build & Price lists it."
     },
     {
       "name": "BMW i3 (new sedan)",
@@ -1573,72 +1474,6 @@
       "checkedAt": "2026-11-27",
       "recheckAfter": "2027-01-15",
       "note": "Priced, not yet orderable (2026-11-27): i3 40 xDrive $96,900 and i3 50 xDrive $112,900 before on-road costs, announced ~30 Sep 2026; showrooms about Feb 2027, M60 mid-2027. bmw.com.au and the configurator were unreadable; no source says AU orders are open. Research as a new family once Build & Price lists it."
-    },
-    {
-      "name": "Polestar 4 SUV (or fold into polestar-4)",
-      "make": "Polestar",
-      "powertrain": "bev",
-      "scope": "model",
-      "status": "backlog",
-      "familyId": "polestar-4-suv",
-      "checkedAt": "2026-11-26",
-      "recheckAfter": "2027-01-15",
-      "note": "On sale per the 2026-11-26 sweep (see docs/refresh-log/2026-11-26/sweep.md); not yet researched. Research as a new family."
-    },
-    {
-      "name": "Range Rover Sport Electric",
-      "make": "Land Rover",
-      "powertrain": "bev",
-      "scope": "model",
-      "status": "backlog",
-      "familyId": "land-rover-range-rover-sport-electric",
-      "checkedAt": "2026-11-26",
-      "recheckAfter": "2027-01-15",
-      "note": "On sale per the 2026-11-26 sweep (see docs/refresh-log/2026-11-26/sweep.md); not yet researched. Research as a new family."
-    },
-    {
-      "name": "Mercedes-Benz GLE 450e",
-      "make": "Mercedes-Benz",
-      "powertrain": "phev",
-      "scope": "model",
-      "status": "backlog",
-      "familyId": "mercedes-gle-phev",
-      "checkedAt": "2026-11-26",
-      "recheckAfter": "2027-01-15",
-      "note": "On sale per the 2026-11-26 sweep (see docs/refresh-log/2026-11-26/sweep.md); not yet researched. Research as a new family."
-    },
-    {
-      "name": "Range Rover Velar P400e",
-      "make": "Land Rover",
-      "powertrain": "phev",
-      "scope": "model",
-      "status": "backlog",
-      "familyId": "land-rover-range-rover-velar-phev",
-      "checkedAt": "2026-11-26",
-      "recheckAfter": "2027-01-15",
-      "note": "On sale per the 2026-11-26 sweep (see docs/refresh-log/2026-11-26/sweep.md); not yet researched. Research as a new family."
-    },
-    {
-      "name": "Range Rover Sport PHEV",
-      "make": "Land Rover",
-      "powertrain": "phev",
-      "scope": "model",
-      "status": "backlog",
-      "familyId": "land-rover-range-rover-sport-phev",
-      "checkedAt": "2026-11-26",
-      "recheckAfter": "2027-01-15",
-      "note": "On sale per the 2026-11-26 sweep (see docs/refresh-log/2026-11-26/sweep.md); not yet researched. Research as a new family."
-    },
-    {
-      "name": "VW Touareg PHEV",
-      "make": "Volkswagen",
-      "powertrain": "phev",
-      "scope": "model",
-      "status": "backlog",
-      "familyId": "vw-touareg-phev",
-      "checkedAt": "2026-11-26",
-      "recheckAfter": "2027-01-15",
-      "note": "On sale per the 2026-11-26 sweep (see docs/refresh-log/2026-11-26/sweep.md); not yet researched. Research as a new family."
     },
     {
       "name": "Kia PV5",
@@ -1832,6 +1667,115 @@
       "checkedAt": "2026-11-27",
       "recheckAfter": "2027-01-15",
       "note": "Dynamic (8 seats) is priced and orderable in the configurator but BYD's model page says \"coming soon\" and no review or ANCAP covers it. Drop the row if BYD withdraws it."
+    },
+    {
+      "name": "Mercedes-Benz VLE",
+      "make": "Mercedes-Benz",
+      "powertrain": "bev",
+      "scope": "model",
+      "status": "pre-launch",
+      "checkedAt": "2026-11-29",
+      "recheckAfter": "2027-03-01",
+      "note": "Electric people mover revealed Mar 2026, series production from June 2026; Mercedes AU says local timing is still to be defined (CarExpert). Successor to the EQV."
+    },
+    {
+      "checkedAt": "2026-11-29",
+      "name": "Porsche Taycan GTS, Turbo, Turbo S, Turbo GT",
+      "make": "Porsche",
+      "powertrain": "bev",
+      "scope": "variant",
+      "status": "unrepresentable",
+      "familyId": "porsche-taycan",
+      "recheckAfter": "2027-07-01",
+      "note": "GTS $264,500, Turbo $307,500, Turbo S $374,200, Turbo GT $419,000 (CarsGuide 2027 MSRP): over the $250,000 ceiling. Cross Turismo (4 CT $204,100, 4S CT $229,800) excluded as wagons; Sport Turismo not sold in Australia."
+    },
+    {
+      "checkedAt": "2026-11-29",
+      "name": "Porsche Cayenne Turbo Electric",
+      "make": "Porsche",
+      "powertrain": "bev",
+      "scope": "variant",
+      "status": "unrepresentable",
+      "familyId": "porsche-cayenne-electric",
+      "recheckAfter": "2027-07-01",
+      "note": "Turbo Electric $259,900 and Turbo Coupe Electric $272,100: over the $250,000 ceiling."
+    },
+    {
+      "checkedAt": "2026-11-29",
+      "name": "Audi RS e-tron GT",
+      "make": "Audi",
+      "powertrain": "bev",
+      "scope": "variant",
+      "status": "unrepresentable",
+      "familyId": "audi-e-tron-gt",
+      "recheckAfter": "2027-07-01",
+      "note": "RS $264,083 and RS performance $309,083 (MY27, CarsGuide): over the $250,000 ceiling. Only the S is held."
+    },
+    {
+      "checkedAt": "2026-11-29",
+      "name": "Mercedes-Benz GLC electric single-motor grades",
+      "make": "Mercedes-Benz",
+      "powertrain": "bev",
+      "scope": "variant",
+      "status": "backlog",
+      "familyId": "mercedes-glc-ev",
+      "recheckAfter": "2027-03-01",
+      "note": "Only the 400 4MATIC is confirmed for AU. GLC 250/300 sold overseas, possible 2027. A $110,000 Limited/Launch Edition was reported; confirm whether it is still a separate price line."
+    },
+    {
+      "checkedAt": "2026-11-29",
+      "name": "Mercedes-Benz EQS further grades",
+      "make": "Mercedes-Benz",
+      "powertrain": "bev",
+      "scope": "variant",
+      "status": "backlog",
+      "familyId": "mercedes-eqs",
+      "recheckAfter": "2027-03-01",
+      "note": "Only the EQS 400 sedan is sold here; EQS SUV is stock-only overseas and appears to be ending. Recheck for a 450+ or AWD grade."
+    },
+    {
+      "checkedAt": "2026-11-29",
+      "name": "Mercedes-Benz GLE 450e facelift",
+      "make": "Mercedes-Benz",
+      "powertrain": "phev",
+      "scope": "variant",
+      "status": "backlog",
+      "familyId": "mercedes-gle-phev",
+      "recheckAfter": "2027-03-01",
+      "note": "Facelifted GLE due 2027; may change the plug-in range and grades."
+    },
+    {
+      "checkedAt": "2026-11-29",
+      "name": "Range Rover Velar P400e withdrawal",
+      "make": "Land Rover",
+      "powertrain": "phev",
+      "scope": "variant",
+      "status": "backlog",
+      "familyId": "land-rover-range-rover-velar-phev",
+      "recheckAfter": "2027-03-01",
+      "note": "Only the P400e Belgravia Edition is on sale; Dynamic SE and Autobiography P400e withdrawn (MY26.5). Production ends by end-2027 with no successor; remove the family when it leaves the line-up."
+    },
+    {
+      "checkedAt": "2026-11-29",
+      "name": "VW Touareg R eHybrid run-out",
+      "make": "Volkswagen",
+      "powertrain": "phev",
+      "scope": "variant",
+      "status": "backlog",
+      "familyId": "vw-touareg-phev",
+      "recheckAfter": "2027-01-15",
+      "note": "Production ended March 2026; stock-only run-out, VW AU expects stock to clear around end-2026. Remove the family when stock is gone."
+    },
+    {
+      "checkedAt": "2026-11-29",
+      "name": "Range Rover Sport Electric deliveries",
+      "make": "Land Rover",
+      "powertrain": "bev",
+      "scope": "variant",
+      "status": "backlog",
+      "familyId": "land-rover-range-rover-sport-electric",
+      "recheckAfter": "2027-04-01",
+      "note": "Orders open, deliveries from March 2027. Confirm configurator price, AU-certified range and warranty once delivered."
     }
   ]
 }

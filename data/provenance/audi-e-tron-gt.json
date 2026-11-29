@@ -1,0 +1,94 @@
+{
+  "familyId": "audi-e-tron-gt",
+  "researchedAt": "2026-11-29",
+  "mode": "new",
+  "variants": {
+    "audi-e-tron-gt-s": {
+      "availability": {
+        "basis": "sourced",
+        "url": "https://www.carexpert.com.au/audi/e-tron-gt/2026-s-sedan-4x4-electric-jsgw5k5m20260701",
+        "note": "CarExpert: the S was 'released to the Australian market on 3rd July 2026' with prices starting at $209,083 before on-road costs; carsales lists an MY27 S e-tron GT in dealer stock and CarsGuide prices a 2027 S GT. audi.com.au returned 403 to automated reads on 2026-11-29, so the configurator was not read (as for the audi-q6-e-tron and audi-q4-e-tron siblings)."
+      },
+      "listPrice": {
+        "value": 209083,
+        "basis": "sourced",
+        "url": "https://www.carexpert.com.au/audi/e-tron-gt/2026-s-sedan-4x4-electric-jsgw5k5m20260701",
+        "note": "CarExpert MY27 entry (released 3 Jul 2026): 'prices starting at $209,083 before on-road costs'. CarsGuide 2027 price page also gives $209,083 as MSRP that 'excludes costs such as stamp duty, other government charges'. This is the same database figure in both, so it is a copy, not corroboration. Audi AU magazine (4 Jul 2025, MY26 launch) gave $209,900 MLP; the $817 drop matches the same drop on RS ($264,083) and RS performance ($309,083) in CarsGuide. App drive-away $218,823 is below the carsales indicative drive-away range of $221,224-231,800 (NSW basis, incl. dealer delivery), so $209,083 is not a drive-away figure."
+      },
+      "batteryKwh": {
+        "value": 97,
+        "basis": "sourced",
+        "url": "https://www.carexpert.com.au/audi/e-tron-gt/2026-s-sedan-4x4-electric-jsgw5k5m20260701",
+        "note": "usable (net) 97 kWh; gross 105 kWh on the same page; EV Database 97.0 usable / 105.0 gross; CarExpert review '97kWh net'"
+      },
+      "rangeKm": {
+        "value": 558,
+        "basis": "sourced",
+        "standard": "WLTP",
+        "url": "https://www.carexpert.com.au/car-reviews/2025-audi-e-tron-gt-review",
+        "note": "CarExpert review: 'WLTP range: S 558km'; CarExpert MY27 spec gives 558 km (band 522-558 across grades); Audi AU magazine 'up to 559km'. Lower than EV Database's WLTP TEH of 563 km, so it is a WLTP-derived local figure. The S ships on 20-inch wheels (CarExpert spec)"
+      },
+      "consumptionKwhPer100km": {
+        "value": 19.9,
+        "basis": "sourced",
+        "url": "https://www.carexpert.com.au/audi/e-tron-gt/2026-s-sedan-4x4-electric-jsgw5k5m20260701",
+        "note": "CarExpert MY27 spec 'Combined: 19.9 kWh/100km' (standard unlabelled; matches EV Database WLTP TEH 19.7 incl. charging losses). batteryKwh / rangeKm gives 17.4, 14% below, within tolerance; the gap is charging loss"
+      },
+      "bootLitresSeatsUp": {
+        "value": 405,
+        "basis": "sourced",
+        "url": "https://www.carexpert.com.au/audi/e-tron-gt/2026-s-sedan-4x4-electric-jsgw5k5m20260701",
+        "note": "'Rear seat up; to lower window: 405 L' (to-the-cover convention); CarsGuide: 405 L in the S, 350 L in RS grades; 77 L frunk not added"
+      },
+      "bootLitresSeatsDown": {
+        "value": 710,
+        "basis": "judged",
+        "note": "Unpublished by Audi; EV Database repeats 405 as max. 710 L follows a kofferraum.org search snippet giving 'rear seats folded down (recommended up to the window sill): up to 710 l', but the page returned 403, so it could not be opened or cited. Ratio 1.75 sits between hyundai-ioniq-6-n (1.89) and mercedes-cla-ev (1.64), both sedans with a trunk lid"
+      },
+      "seats": {
+        "value": 5,
+        "basis": "sourced",
+        "url": "https://www.carexpert.com.au/audi/e-tron-gt/2026-s-sedan-4x4-electric-jsgw5k5m20260701",
+        "note": "Rear seats 'Seating capacity: 3', with a centre rear seat belt; Auto Express also notes 'three belts in the back'. EV Database lists 4 (European standard spec)"
+      },
+      "towKg": {
+        "value": 0,
+        "basis": "sourced",
+        "url": "https://ev-database.org/car/2219/Audi-S-e-tron-GT",
+        "note": "'Tow Hitch Possible: No', braked 0 kg; Auto Express: 'There is no option for a factory towing kit on an e-Tron GT'. No Audi AU tow figure read"
+      },
+      "warrantyYears": {
+        "value": 5,
+        "basis": "sourced",
+        "url": "https://www.carsguide.com.au/ev/audi-e-tron-gt",
+        "note": "5 years / unlimited km; battery 8 yr/160,000 km (CarsGuide 24 Jul 2025; carsales and CarExpert MY27 spec agree)"
+      },
+      "insuranceAnnual": {
+        "value": 4500,
+        "basis": "judged",
+        "note": "anchored to bmw-i5-m60-xdrive (4500 at $215,900, a 442kW sedan) and lotus-emeya-600-se (4900 at $209,990); above audi-a5-phev-rs5-sedan (4100 at $179,827) and audi-q6-e-tron-sq6 (3500 at $129,900). porsche-taycan was not yet written to compare"
+      },
+      "depreciationCurve": {
+        "value": [
+          1,
+          0.67,
+          0.55,
+          0.46,
+          0.39,
+          0.33
+        ],
+        "basis": "judged",
+        "note": "Audi brand convention (one curve per brand), matching audi-q6-e-tron and audi-q4-e-tron. Thin volume (33 AU sales in 2025, 9 in 2026 YTD per CarExpert) and the price-tier argue for a steeper curve, but no Australian used-price evidence was gathered"
+      }
+    }
+  },
+  "lowConfidence": [
+    "audi-e-tron-gt-s.bootLitresSeatsDown: judged 710 L; no published figure, kofferraum.org page unreadable (403)",
+    "audi-e-tron-gt-s.listPrice: $209,083 comes from one database figure (CarExpert, CarsGuide copy it); Audi AU's own published MLP is the 2025 launch $209,900; audi.com.au configurator unreadable (403)",
+    "audi-e-tron-gt-s.availability: configurator unreadable (403); orderability rests on CarExpert's 3 Jul 2026 release entry, CarsGuide 2027 pricing and an MY27 dealer-stock listing on carsales",
+    "audi-e-tron-gt-s.depreciationCurve: Audi brand curve applied to a low-volume $209k performance sedan; likely optimistic",
+    "audi-e-tron-gt-s.insuranceAnnual: judged; no held Audi or Porsche performance sedan to anchor against",
+    "audi-e-tron-gt-s.towKg: 0 from EV Database and Auto Express (UK/EU); no Australian tow statement read",
+    "audi-e-tron-gt-s.consumptionKwhPer100km: CarExpert 19.9 figure's standard is unlabelled"
+  ]
+}

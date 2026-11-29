@@ -1,0 +1,88 @@
+{
+  "familyId": "mercedes-glc-ev",
+  "researchedAt": "2026-11-29",
+  "mode": "new",
+  "variants": {
+    "mercedes-glc-ev-400-4matic": {
+      "availability": {
+        "basis": "sourced",
+        "url": "https://evcentral.com.au/cars/mercedes-benz/glc/",
+        "note": "EV Central model page (pricing updated 29 Nov 2026) lists the GLC400 as the current grade; The Beep and CarExpert (22 Jul 2026) report orders open with deliveries from October 2026; The Driven says sales began 22 July at dealerships nationally; CarExpert's GLC model page describes the EV as 'a single dual-motor all-wheel drive variant'. mercedes-benz.com.au (home, overview, configurator) returned 403 this run, so no configurator entry was seen directly. Mercedes-Benz Australia sells on national agency pricing, so orderable in Victoria at the same list price."
+      },
+      "listPrice": {
+        "value": 112200,
+        "basis": "sourced",
+        "url": "https://evcentral.com.au/mercedes-benz-glc-ev-priced-from-112200-360kw-electric-suv-takes-on-bmw-ix3-volvo-ex60-porsche-macan-and-audi-q6-e-tron/",
+        "note": "'priced from $112,200 before on-road costs' in words; same figure 'before on-road costs' in CarExpert (22 Jul 2026), The Beep, Chasing Cars, Zecar ('RRP before on-road costs') and The Driven ('MRLP'). EV Central's model page shows '$112,000 ... price estimated', treated as a rounded estimate; its $120,500 drive-away is above the app's computed $117,871 for $112,200, consistent with a genuine drive-away including dealer delivery. Excludes the $110,000 limited edition (see lowConfidence) and options ($8,200 Luxury Package, $5,200 Agility and Comfort Package). Manufacturer price list unreachable (403)."
+      },
+      "batteryKwh": {
+        "value": 94,
+        "basis": "sourced",
+        "url": "https://ev-database.org/car/3296/Mercedes-Benz-GLC-400-4MATIC",
+        "note": "usable; EV Database gives 100.0 kWh nominal / 94.0 kWh usable for the same variant. Australian outlets quote 94.4 kWh (EV Central calls it usable); the 0.4 kWh difference is immaterial to the cross-check."
+      },
+      "rangeKm": {
+        "value": 630,
+        "basis": "sourced",
+        "standard": "WLTP",
+        "url": "https://thebeep.com.au/car-news/2026-mercedes-benz-glc-400-electric-price-australia",
+        "note": "WLTP for the Australian car on standard 21-inch AMG alloys (The Beep; The Driven also names 21-inch wheels); CarExpert, EV Central, Chasing Cars, Zecar all give 630 km. European 'up to' 713-715 km is the best-case wheel; 630 sits inside EV Database's WLTP band (TEL 715 / TEH 568), so passes the direction test."
+      },
+      "consumptionKwhPer100km": {
+        "value": 17.1,
+        "basis": "sourced",
+        "url": "https://evcentral.com.au/mercedes-benz-glc-ev-priced-from-112200-360kw-electric-suv-takes-on-bmw-ix3-volvo-ex60-porsche-macan-and-audi-q6-e-tron/",
+        "note": "'17.1kWh/100km official energy consumption' (also CarExpert). WLTP rated incl. charging losses; inside EV Database TEL-TEH band (14.9-18.9). 94/630x100 = 14.9, 14.6% off, inside the 25% cross-check."
+      },
+      "bootLitresSeatsUp": {
+        "value": 570,
+        "basis": "sourced",
+        "url": "https://www.carexpert.com.au/car-news/2027-mercedes-benz-glc400-electric-new-ev-priced-to-take-on-bmw-ix3",
+        "note": "570 L rear (CarExpert, EV Central, The Beep, The Driven, Zecar, EV Database for the 400 4MATIC). 128 L frunk not added. Measurement method not stated. The UK RAC review gives 520 L for the dual-motor car (570 L single-motor), which conflicts; every Australian source and EV Database give 570 L for this variant."
+      },
+      "bootLitresSeatsDown": {
+        "value": 1740,
+        "basis": "sourced",
+        "url": "https://www.carexpert.com.au/car-news/2027-mercedes-benz-glc400-electric-new-ev-priced-to-take-on-bmw-ix3",
+        "note": "1,740 L rear seats folded (CarExpert, The Beep, The Driven, Zecar, EV Database). Method unstated; a Mercedes maximum figure is probably to the roof rather than the belt line. No to-the-belt figure found."
+      },
+      "seats": {
+        "value": 5,
+        "basis": "sourced",
+        "url": "https://zecar.com/electric-vehicles/mercedes-benz/glc",
+        "note": "Five seats (Zecar, EV Central model page, EV Database)."
+      },
+      "towKg": {
+        "value": 2400,
+        "basis": "sourced",
+        "url": "https://ev-database.org/car/3296/Mercedes-Benz-GLC-400-4MATIC",
+        "note": "2,400 kg braked / 750 kg unbraked (EV Database, European data). Australian pages Zecar and EV Central model page also give 2,400 kg braked. Not from a Mercedes AU spec sheet (403)."
+      },
+      "warrantyYears": {
+        "value": 5,
+        "basis": "sourced",
+        "url": "https://evcentral.com.au/cars/mercedes-benz/glc/",
+        "note": "Five years, unlimited km; high-voltage battery eight years/160,000 km (EV Central model page; Zecar agrees). Matches Mercedes-Benz Australia's standard term on mercedes-glb-ev."
+      },
+      "insuranceAnnual": {
+        "value": 2900,
+        "basis": "judged",
+        "note": "anchored to bmw-ix3-50-xdrive ($112,500, 2900), its direct rival at a near-identical price and power; between mercedes-glc-phev-350e-4matic ($99,900, 2500) and audi-q6-e-tron-sq6 ($129,900, 3500)."
+      },
+      "depreciationCurve": {
+        "value": [1, 0.7, 0.58, 0.49, 0.42, 0.36],
+        "basis": "judged",
+        "note": "one curve per brand by owner convention: Mercedes-Benz curve as on mercedes-glb-ev, mercedes-glc-phev, mercedes-cla-ev and mercedes-eqa. Steeper than mainstream on weak Mercedes EV resale (the GLB EV launched more than $15,000 below the EQB it replaced, per CarExpert, cited in mercedes-glb-ev provenance)."
+      }
+    }
+  },
+  "lowConfidence": [
+    "mercedes-glc-ev-400-4matic.availability: mercedes-benz.com.au returned 403, so orderability rests on Australian launch coverage and EV Central's 29 Nov 2026 model page, not a configurator entry",
+    "mercedes-glc-ev-400-4matic.listPrice: manufacturer price list unreachable; six Australian outlets agree on $112,200 before on-roads but all date from July-August 2026, and EV Central's current page shows an estimated $112,000; a Drive figure of $124,300 surfaced only in a search summary and could not be opened (403)",
+    "mercedes-glc-ev-400-4matic.bootLitresSeatsUp: UK RAC gives 520 L for the dual-motor car against 570 L everywhere else; method unstated",
+    "mercedes-glc-ev-400-4matic.bootLitresSeatsDown: 1,740 L method unstated, probably to the roof",
+    "mercedes-glc-ev-400-4matic.towKg: European EV Database figure plus Australian aggregator pages; no Mercedes AU spec sheet",
+    "mercedes-glc-ev-400-4matic.insuranceAnnual: judged, anchored to bmw-ix3-50-xdrive",
+    "mercedes-glc-ev-400-4matic.depreciationCurve: judged, Mercedes brand curve"
+  ]
+}

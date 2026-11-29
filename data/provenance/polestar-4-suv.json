@@ -1,0 +1,175 @@
+{
+  "familyId": "polestar-4-suv",
+  "researchedAt": "2026-11-29",
+  "mode": "new",
+  "variants": {
+    "polestar-4-suv-rear-motor": {
+      "availability": {
+        "basis": "sourced",
+        "url": "https://www.polestar.com/au/configure/polestar-4-suv/",
+        "note": "AU configurator lists Rear motor and Dual motor (Performance is a pack on Dual motor, needs Plus pack); drive-away field did not render to the fetcher; estimated delivery April-May 2027"
+      },
+      "listPrice": {
+        "value": 73900,
+        "basis": "sourced",
+        "url": "https://www.carexpert.com.au/car-reviews/2027-polestar-4-suv-review",
+        "note": "Rear motor $73,900 'before on-road costs' (MY27); corroborated by https://www.carexpert.com.au/car-news/2027-polestar-4-coupe-suv-prices-cut-to-match-new-more-practical-sibling and https://zecar.com/reviews/polestar-4-suv-price-specs-australia ('exclude ... on-road costs')"
+      },
+      "batteryKwh": {
+        "value": 94,
+        "basis": "sourced",
+        "url": "https://ev-database.org/car/3714/Polestar-4-SUV-Rear-Motor",
+        "note": "usable 94.0, nominal 100.0 on the same page (MY27 SUV entry); Polestar AU spec says '100 kWh'"
+      },
+      "rangeKm": {
+        "value": 630,
+        "basis": "sourced",
+        "standard": "WLTP",
+        "url": "https://www.polestar.com/au/polestar-4-models/polestar-4-suv/specifications/",
+        "note": "Polestar AU spec page WLTP figure (labelled target) on standard 20-inch Aero wheels; matches EV Database MY27 SUV entry and CarsGuide (10 km over the coupe)"
+      },
+      "consumptionKwhPer100km": {
+        "value": 17.8,
+        "basis": "sourced",
+        "url": "https://www.polestar.com/au/polestar-4-models/polestar-4-suv/specifications/",
+        "note": "Polestar AU WLTP 17.8 kWh/100km for Rear motor (EV Database WLTP rated 17.5)"
+      },
+      "bootLitresSeatsUp": {
+        "value": 530,
+        "basis": "sourced",
+        "url": "https://www.polestar.com/au/polestar-4-models/polestar-4-suv/specifications/",
+        "note": "530 L to rear seat backs incl. under-floor (to-the-cover convention); 655 L to inner roof not used; 15 L frunk not counted"
+      },
+      "bootLitresSeatsDown": {
+        "value": 1665,
+        "basis": "sourced",
+        "url": "https://www.polestar.com/au/polestar-4-models/polestar-4-suv/specifications/",
+        "note": "1,665 L folded incl. under-floor; Polestar does not say whether to roof or belt line, same basis as the polestar-4 coupe's 1,536 L; CarExpert prints 1,655 L"
+      },
+      "seats": {
+        "value": 5,
+        "basis": "sourced",
+        "url": "https://ev-database.org/car/3714/Polestar-4-SUV-Rear-Motor"
+      },
+      "towKg": {
+        "value": 1500,
+        "basis": "sourced",
+        "url": "https://www.polestar.com/au/polestar-4-models/polestar-4-suv/specifications/",
+        "note": "Polestar AU spec 'Towing, braked up to'; CarExpert review and EV Database agree"
+      },
+      "warrantyYears": {
+        "value": 5,
+        "basis": "sourced",
+        "url": "https://www.polestar.com/au/polestar-4-models/polestar-4-suv/specifications/",
+        "note": "5-year vehicle warranty; 8 years/160,000 km battery (CarExpert: 5 years unlimited km)"
+      },
+      "insuranceAnnual": {
+        "value": 2300,
+        "basis": "judged",
+        "note": "judged; matched to polestar-4-long-range-single-motor (same price $73,900, same powertrain, 2300), itself anchored to volvo-ex40 and polestar-2 rows"
+      },
+      "depreciationCurve": {
+        "value": [
+          1,
+          0.66,
+          0.55,
+          0.46,
+          0.39,
+          0.33
+        ],
+        "basis": "judged",
+        "note": "Polestar brand convention used on polestar-2, polestar-3 and polestar-4; evidence of soft residuals: two 2026 list-price cuts on the Polestar 4 coupe, thin local volume, no residual data for this body yet"
+      }
+    },
+    "polestar-4-suv-dual-motor": {
+      "availability": {
+        "basis": "sourced",
+        "url": "https://www.polestar.com/au/configure/polestar-4-suv/",
+        "note": "AU configurator lists Rear motor and Dual motor (Performance is a pack on Dual motor, needs Plus pack); drive-away field did not render to the fetcher; estimated delivery April-May 2027"
+      },
+      "listPrice": {
+        "value": 81750,
+        "basis": "sourced",
+        "url": "https://www.carexpert.com.au/car-reviews/2027-polestar-4-suv-review",
+        "note": "Dual motor $81,750 'before on-road costs' (MY27); Performance pack ($7,200, needs $6,500 Plus pack) at $95,450 is an option, not a grade; corroborated by https://www.carexpert.com.au/car-news/2027-polestar-4-coupe-suv-prices-cut-to-match-new-more-practical-sibling and https://zecar.com/reviews/polestar-4-suv-price-specs-australia"
+      },
+      "batteryKwh": {
+        "value": 94,
+        "basis": "sourced",
+        "url": "https://ev-database.org/car/3715/Polestar-4-SUV-Dual-Motor",
+        "note": "usable 94.0, nominal 100.0 on the same page (MY27 SUV entry); Polestar AU spec says '100 kWh'"
+      },
+      "rangeKm": {
+        "value": 600,
+        "basis": "sourced",
+        "standard": "WLTP",
+        "url": "https://www.polestar.com/au/polestar-4-models/polestar-4-suv/specifications/",
+        "note": "Polestar AU spec page WLTP figure (labelled target) on standard 20-inch Aero wheels; matches EV Database MY27 SUV entry and CarsGuide (10 km over the coupe)"
+      },
+      "consumptionKwhPer100km": {
+        "value": 19.0,
+        "basis": "sourced",
+        "url": "https://www.polestar.com/au/polestar-4-models/polestar-4-suv/specifications/",
+        "note": "Polestar AU WLTP 19.0-21.6 kWh/100km, low end paired with 600 km standard car (high end is Performance pack, 520 km); EV Database WLTP rated 190 Wh/km"
+      },
+      "bootLitresSeatsUp": {
+        "value": 530,
+        "basis": "sourced",
+        "url": "https://www.polestar.com/au/polestar-4-models/polestar-4-suv/specifications/",
+        "note": "530 L to rear seat backs incl. under-floor (to-the-cover convention); 655 L to inner roof not used; 15 L frunk not counted"
+      },
+      "bootLitresSeatsDown": {
+        "value": 1665,
+        "basis": "sourced",
+        "url": "https://www.polestar.com/au/polestar-4-models/polestar-4-suv/specifications/",
+        "note": "1,665 L folded incl. under-floor; Polestar does not say whether to roof or belt line, same basis as the polestar-4 coupe's 1,536 L; CarExpert prints 1,655 L"
+      },
+      "seats": {
+        "value": 5,
+        "basis": "sourced",
+        "url": "https://ev-database.org/car/3715/Polestar-4-SUV-Dual-Motor"
+      },
+      "towKg": {
+        "value": 2000,
+        "basis": "sourced",
+        "url": "https://www.polestar.com/au/polestar-4-models/polestar-4-suv/specifications/",
+        "note": "Polestar AU spec 'Towing, braked up to'; CarExpert review and EV Database agree"
+      },
+      "warrantyYears": {
+        "value": 5,
+        "basis": "sourced",
+        "url": "https://www.polestar.com/au/polestar-4-models/polestar-4-suv/specifications/",
+        "note": "5-year vehicle warranty; 8 years/160,000 km battery (CarExpert: 5 years unlimited km)"
+      },
+      "insuranceAnnual": {
+        "value": 2550,
+        "basis": "judged",
+        "note": "judged; matched to polestar-4-long-range-dual-motor (same price $81,750, same 400 kW powertrain, 2550)"
+      },
+      "depreciationCurve": {
+        "value": [
+          1,
+          0.66,
+          0.55,
+          0.46,
+          0.39,
+          0.33
+        ],
+        "basis": "judged",
+        "note": "Polestar brand convention used on polestar-2, polestar-3 and polestar-4; evidence of soft residuals: two 2026 list-price cuts on the Polestar 4 coupe, thin local volume, no residual data for this body yet"
+      }
+    }
+  },
+  "lowConfidence": [
+    "polestar-4-suv-rear-motor.insuranceAnnual: judged premium, copied from the same-price coupe row",
+    "polestar-4-suv-dual-motor.insuranceAnnual: judged premium for a 400 kW car, copied from the same-price coupe row",
+    "polestar-4-suv-rear-motor.depreciationCurve: brand-convention curve, no residual data for a body not yet delivered",
+    "polestar-4-suv-dual-motor.depreciationCurve: brand-convention curve, no residual data for a body not yet delivered",
+    "polestar-4-suv-rear-motor.listPrice: configurator would not render a price to the fetcher; from CarExpert, CarExpert news and Zecar, all before on-road costs",
+    "polestar-4-suv-dual-motor.listPrice: configurator would not render a price to the fetcher; from CarExpert, CarExpert news and Zecar, all before on-road costs",
+    "polestar-4-suv-rear-motor.rangeKm: Polestar AU labels 630 km a WLTP 'target'; may move at homologation",
+    "polestar-4-suv-dual-motor.rangeKm: Polestar AU labels 600 km a WLTP 'target'; may move at homologation",
+    "polestar-4-suv-rear-motor.bootLitresSeatsDown: Polestar 1,665 L vs CarExpert 1,655 L; measurement basis (roof vs belt line) unstated",
+    "polestar-4-suv-dual-motor.bootLitresSeatsDown: Polestar 1,665 L vs CarExpert 1,655 L; measurement basis (roof vs belt line) unstated"
+  ]
+}

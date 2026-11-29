@@ -1,0 +1,27 @@
+[
+  {
+    "id": "land-rover-range-rover-velar-phev-p400e-belgravia-edition",
+    "familyId": "land-rover-range-rover-velar-phev",
+    "make": "Land Rover",
+    "model": "Range Rover Velar",
+    "variant": "P400e Belgravia Edition",
+    "bodyType": "SUV",
+    "powertrain": "phev",
+    "listPrice": 128308,
+    "batteryKwh": 15.4,
+    "rangeKm": 62,
+    "consumptionKwhPer100km": 24.8,
+    "combinedRangeKm": 925,
+    "fuelConsumptionL100km": 8,
+    "isFuelEfficientForLct": true,
+    "isGreenForVicDuty": true,
+    "bootLitresSeatsUp": 503,
+    "bootLitresSeatsDown": 1335,
+    "seats": 5,
+    "towKg": 2000,
+    "warrantyYears": 5,
+    "insuranceAnnual": 3000,
+    "depreciationCurve": [1, 0.66, 0.55, 0.46, 0.39, 0.33],
+    "sourcedAt": "2026-11-29"
+  }
+]

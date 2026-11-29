@@ -1,0 +1,30 @@
+{
+  "id": "polestar-5",
+  "summary": "The Polestar 5 is a five-metre electric grand tourer that Australian reviewers rate as searingly fast yet easy to live with, with a polished chassis and a rear seat that feels special, priced from $171,100 for the Dual Motor and $193,100 for the Performance before on-road costs. CarExpert scores it 'Very Good' while CarsGuide gives 7.5/10, marking it down for practicality: the boot is small for its size, there is no rear window, and almost every control runs through the touchscreen. Both grades are sold as Launch Editions, sit well above the $91,661 LCT and FBT-exemption threshold, and Polestar says it expects only modest sales.",
+  "pros": [
+    "Huge performance from a shared 112 kWh (106 kWh usable) 800 V pack: 550 kW and 0-100 km/h in 3.9 s for the Dual Motor, 650 kW and 3.2 s for the Performance",
+    "Long range for its pace: 678 km WLTP for the Dual Motor on 20-inch wheels, 558 km for the Performance, with DC charging up to 350 kW (10-80% in a claimed 22 minutes)",
+    "Reviewers praise the ride and handling balance and a special-feeling rear seat with electrically adjustable outer backrests",
+    "Priced below the Porsche Taycan that CarsGuide and CarExpert benchmark it against, with Brembo brakes, head-up display, four-zone climate and a 1.25 m-wide glass roof standard",
+    "5-year unlimited-km vehicle warranty with 5 years' roadside assistance, plus an 8-year/160,000 km battery warranty"
+  ],
+  "cons": [
+    "Small boot for a car over five metres long: 365 litres including 52 litres underfloor (313 litres above the floor), plus a 62-litre frunk; no spare wheel",
+    "No rear window: a large body-coloured panel replaces it, which reviewers say also makes the tail look heavy",
+    "Screen-heavy cabin with scarce physical switchgear, touch-sensitive rear armrest controls and no glovebox; reviewers also flag unrefined software and odd brake response at speed",
+    "The rear seat is a 4+1 layout with a narrow, uncomfortable middle position, and AC charging is capped at 11 kW (about 11 hours from empty)",
+    "Large turning circle with no rear-axle steering, and Polestar's thin Australian network and volume point to soft resale"
+  ],
+  "sources": [
+    "https://www.polestar.com/au/configure/polestar-5/",
+    "https://www.polestar.com/au/polestar-5/specifications/",
+    "https://www.carexpert.com.au/car-news/polestar-5-australian-pricing-revealed-for-porsche-taycan-rivalling-ev",
+    "https://www.carexpert.com.au/car-news/no-pre-orders-placed-for-cheapest-polestar-5-as-buyers-favour-range-topper",
+    "https://www.carexpert.com.au/car-reviews/2027-polestar-5-performance-review",
+    "https://carexpert.com.au/car-reviews/2026-polestar-5-review-quick-drive",
+    "https://www.carsguide.com.au/ev/polestar-5-102933",
+    "https://ev-database.org/car/3298/Polestar-5-Dual-Motor",
+    "https://ev-database.org/car/3299/Polestar-5-Performance"
+  ],
+  "sourcedAt": "2026-11-29"
+}

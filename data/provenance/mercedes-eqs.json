@@ -1,0 +1,95 @@
+{
+  "familyId": "mercedes-eqs",
+  "researchedAt": "2026-11-29",
+  "mode": "new",
+  "variants": {
+    "mercedes-eqs-400": {
+      "availability": {
+        "basis": "sourced",
+        "url": "https://thebeep.com.au/car-news/2027-mercedes-benz-eqs-price-australia",
+        "note": "The Beep (13 Sep 2026): EQS 400 Sedan went on sale in Australia 10 September 2026, the only confirmed variant; EV Central and CarExpert agree (showrooms September 2026). mercedes-benz.com.au (EQS overview and new-car search) returned 403 this run, so no configurator entry was seen directly. Mercedes-Benz Australia sells on a national agency price, so the grade is orderable in Victoria at the same list price."
+      },
+      "listPrice": {
+        "value": 184900,
+        "basis": "sourced",
+        "url": "https://www.carexpert.com.au/car-news/mercedes-benz-eqs-prices-updated-electric-limo-now-australias-longest-range-ev",
+        "note": "CarExpert (10 Sep 2026): 'from $184,900 before on-road costs'. Same figure in The Beep ('before on-road costs'), Zecar (MRLP, excludes on-road costs), Cars24 ('before on-road costs'), EV Central ('plus on-road costs'). Manufacturer price list unreachable (403). Options not included: AMG Line $6,000, Comfort Plus $6,900, steer-by-wire $7,500."
+      },
+      "batteryKwh": {
+        "value": 112,
+        "basis": "sourced",
+        "url": "https://ev-database.org/car/3577/Mercedes-Benz-EQS-400",
+        "note": "usable 112.0 kWh; nominal 118.5 kWh on the same page (Zecar AU spec page gives the same 118.5 total / 112 usable)."
+      },
+      "rangeKm": {
+        "value": 810,
+        "basis": "sourced",
+        "standard": "WLTP",
+        "url": "https://www.carexpert.com.au/car-news/mercedes-benz-eqs-prices-updated-electric-limo-now-australias-longest-range-ev",
+        "note": "810 km WLTP as quoted for the Australian car by CarExpert, EV Central and Zecar, with 21-inch wheels standard here. The Beep says the 810 km rating applies to European 19-inch wheels and puts the 21-inch Australian car at 'roughly 788km' (unclear basis). EV Database WLTP TEL 816 / TEH 677 km. No WLTP figure tied to the 21-inch wheel was found."
+      },
+      "consumptionKwhPer100km": {
+        "value": 15.7,
+        "basis": "sourced",
+        "url": "https://ev-database.org/car/3577/Mercedes-Benz-EQS-400",
+        "note": "EV Database WLTP rated consumption TEL 157 Wh/km, including charging losses (matches the ~816 km TEL range; TEH 193 Wh/km). Zecar gives 159 Wh/km WLTP combined. battery/range = 13.8 kWh/100km (battery-to-wheel); 13.5% gap, inside the 25% cross-check."
+      },
+      "bootLitresSeatsUp": {
+        "value": 610,
+        "basis": "sourced",
+        "url": "https://zecar.com/electric-vehicles/mercedes-benz/eqs/2026/400",
+        "note": "610 L seats up, 1,690 L folded (Zecar AU spec; EV Database the same). Measurement method not stated; Mercedes usually quotes VDA, to the parcel shelf for seats up. Liftback; no frunk."
+      },
+      "bootLitresSeatsDown": {
+        "value": 1690,
+        "basis": "sourced",
+        "url": "https://zecar.com/electric-vehicles/mercedes-benz/eqs/2026/400",
+        "note": "1,690 L rear seats folded (Zecar; EV Database the same). Method not stated; may be measured higher than belt line."
+      },
+      "seats": {
+        "value": 5,
+        "basis": "sourced",
+        "url": "https://zecar.com/electric-vehicles/mercedes-benz/eqs/2026/400",
+        "note": "5 seats."
+      },
+      "towKg": {
+        "value": 1600,
+        "basis": "sourced",
+        "url": "https://zecar.com/electric-vehicles/mercedes-benz/eqs/2026/400",
+        "note": "1,600 kg braked / 750 kg unbraked (Zecar AU spec). CarExpert (Apr 2026): towing 'increased to 1600kg for rear-wheel drive variants'; EV Database 1,600 kg. Mercedes AU technical sheet unreachable (403)."
+      },
+      "warrantyYears": {
+        "value": 5,
+        "basis": "sourced",
+        "url": "https://zecar.com/electric-vehicles/mercedes-benz/eqs/2026/400",
+        "note": "Vehicle 5 years / unlimited km; battery 10 years / 250,000 km (Zecar AU spec; EV Database also 10 yr/250,000 km battery). Matches mercedes-glb-ev and other Mercedes rows."
+      },
+      "insuranceAnnual": {
+        "value": 3900,
+        "basis": "judged",
+        "note": "anchored to bmw-i5-edrive40-m-sport ($155,900, 3300), bmw-ix-xdrive45-m-sport ($142,900, 3200) and bmw-i5-m60-xdrive ($215,900, 4500); interpolated by price for a $184,900 large luxury EV sedan."
+      },
+      "depreciationCurve": {
+        "value": [
+          1,
+          0.7,
+          0.58,
+          0.49,
+          0.42,
+          0.36
+        ],
+        "basis": "judged",
+        "note": "one curve per brand by owner convention: Mercedes-Benz curve as on mercedes-glb-ev, mercedes-glc-phev, mercedes-cla-ev and mercedes-eqa. Evidence for at least this steep: the refreshed car launched $35,000 below the outgoing EQS450 ($219,900) per CarExpert; CarExpert reported Australian EQS/EQS SUV discounting (Sep 2025); EQS SUV now stock-only overseas (electrive, Nov 2026). Flagship-EV resale may be steeper still; kept the brand curve rather than invent a second Mercedes convention."
+      }
+    }
+  },
+  "lowConfidence": [
+    "mercedes-eqs-400.availability: no configurator entry seen (mercedes-benz.com.au returns 403); on-sale status from Sep 2026 Australian launch reports and the 2026-11-26 sweep",
+    "mercedes-eqs-400.rangeKm: 810 km WLTP may be the European 19-inch figure; The Beep puts the standard 21-inch Australian car at roughly 788 km and no 21-inch WLTP figure was found",
+    "mercedes-eqs-400.depreciationCurve: brand curve; a $185k flagship EV with heavy recent discounting may depreciate faster",
+    "mercedes-eqs-400.insuranceAnnual: judged, interpolated from BMW i5/iX rows",
+    "mercedes-eqs-400.bootLitresSeatsDown: 1,690 L method unstated (VDA belt line vs roof unclear)",
+    "mercedes-eqs-400.towKg: from Zecar and CarExpert/EV Database, not the Mercedes AU spec sheet (403)",
+    "mercedes-eqs-400.consumptionKwhPer100km: EV Database WLTP TEL figure, not a Mercedes AU-published value"
+  ]
+}

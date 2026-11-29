@@ -20,6 +20,13 @@
     "licence": "CC BY-SA 4.0",
     "note": "Cropped and resized."
   },
+  "audi-e-tron-gt": {
+    "file": "audi-e-tron-gt.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Audi_e-tron_GT_1X7A0297.jpg",
+    "author": "Alexander Migl",
+    "licence": "CC BY-SA 4.0",
+    "note": "Cropped and resized."
+  },
   "audi-q5-phev": {
     "file": "audi-q5-phev.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Audi_Q5_Sportback_GU_DSC_9270.jpg",
@@ -244,6 +251,13 @@
     "licence": "CC BY 4.0",
     "note": "Cropped and resized."
   },
+  "denza-d9": {
+    "file": "denza-d9.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Denza_D9_IAA_2023_1X7A0031.jpg",
+    "author": "Alexander-93",
+    "licence": "CC BY-SA 4.0",
+    "note": "Cropped and resized."
+  },
   "ford-mustang-mach-e": {
     "file": "ford-mustang-mach-e.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Ford_Mustang_Mach-E_GT_IAA_2021_1X7A0176.jpg",
@@ -297,6 +311,13 @@
     "file": "geely-starray-em-i.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Geely_Starray_EM-i_Auto_Zuerich_2026_IMG_8743.jpg",
     "author": "Alexander Migl",
+    "licence": "CC BY-SA 4.0",
+    "note": "Cropped and resized."
+  },
+  "genesis-g80-electrified": {
+    "file": "genesis-g80-electrified.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Genesis_Electrified_G80_Auto_Zuerich_2023_1X7A1133.jpg",
+    "author": "Alexander-93",
     "licence": "CC BY-SA 4.0",
     "note": "Cropped and resized."
   },
@@ -489,6 +510,27 @@
     "licence": "CC BY-SA 4.0",
     "note": "Cropped and resized. Chosen by hand 2026-11-27. Old photo was the pre-2020 Defender 110."
   },
+  "land-rover-range-rover-sport-electric": {
+    "file": "land-rover-range-rover-sport-electric.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Range_Rover_Sport_Series_III_IMG_9449.jpg",
+    "author": "Alexander-93",
+    "licence": "CC BY-SA 4.0",
+    "note": "Cropped and resized. Searched as Range Rover Sport."
+  },
+  "land-rover-range-rover-sport-phev": {
+    "file": "land-rover-range-rover-sport-phev.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Range_Rover_Sport_Series_III_IMG_9449.jpg",
+    "author": "Alexander-93",
+    "licence": "CC BY-SA 4.0",
+    "note": "Cropped and resized."
+  },
+  "land-rover-range-rover-velar-phev": {
+    "file": "land-rover-range-rover-velar-phev.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Range_Rover_Velar_P250_SE_IMG_8831.jpg",
+    "author": "Alexander-93",
+    "licence": "CC BY-SA 4.0",
+    "note": "Cropped and resized."
+  },
   "leapmotor-b03x": {
     "file": "leapmotor-b03x.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Leapmotor_B03X_Leonberg_2026_IMG_8584.jpg",
@@ -601,6 +643,13 @@
     "licence": "CC BY 4.0",
     "note": "Cropped and resized. Chosen by hand 2026-11-27. Old photo was the 2017 Concept EQA."
   },
+  "mercedes-eqs": {
+    "file": "mercedes-eqs.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_EQS_450%2B_(V297)_(4).jpg",
+    "author": "Tokumeigakarinoaoshima",
+    "licence": "CC BY-SA 4.0",
+    "note": "Cropped and resized. Chosen by hand 2026-11-27. Curated pick was the Vision EQS concept."
+  },
   "mercedes-gla-phev": {
     "file": "mercedes-gla-phev.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Mercedes-AMG_GLA_45_S_4MATIC%2B_(H247)_1X7A5829.jpg",
@@ -615,12 +664,26 @@
     "licence": "CC BY-SA 4.0",
     "note": "Cropped and resized. Chosen by hand 2026-11-27. Curated pick was the previous-generation GLB 35."
   },
+  "mercedes-glc-ev": {
+    "file": "mercedes-glc-ev.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_GLC_with_EQ_Technology_IAA_2025_DSC_1970.jpg",
+    "author": "Alexander-93",
+    "licence": "CC BY-SA 4.0",
+    "note": "Cropped and resized. Chosen by hand 2026-11-27. Curated pick was the 2015 GLC Coupe concept."
+  },
   "mercedes-glc-phev": {
     "file": "mercedes-glc-phev.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_X254_1X7A6345.jpg",
     "author": "Alexander Migl",
     "licence": "CC BY-SA 4.0",
     "note": "Cropped and resized. Chosen by hand 2026-11-27. Old photo was the 2015 GLC Coupe concept."
+  },
+  "mercedes-gle-phev": {
+    "file": "mercedes-gle-phev.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Mercedes-AMG_GLE_63_S_4MATIC_IMG_1288.jpg",
+    "author": "Alexander-93",
+    "licence": "CC BY-SA 4.0",
+    "note": "Cropped and resized."
   },
   "mg-4": {
     "file": "mg-4.webp",
@@ -727,12 +790,40 @@
     "licence": "CC BY-SA 4.0",
     "note": "Cropped and resized."
   },
+  "polestar-5": {
+    "file": "polestar-5.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:2023_Polestar_5.jpg",
+    "author": "Calreyn88",
+    "licence": "CC BY-SA 4.0",
+    "note": "Cropped and resized."
+  },
+  "porsche-cayenne-electric": {
+    "file": "porsche-cayenne-electric.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Porsche_Cayenne_Electric_Turbo_IMG_8941.jpg",
+    "author": "Alexander Migl",
+    "licence": "CC BY-SA 4.0",
+    "note": "Cropped and resized."
+  },
   "porsche-cayenne-phev": {
     "file": "porsche-cayenne-phev.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Porsche_Cayenne_Coup%C3%A9_GTS_1X7A7224.jpg",
     "author": "Alexander-93",
     "licence": "CC BY-SA 4.0",
     "note": "Cropped and resized."
+  },
+  "porsche-macan-electric": {
+    "file": "porsche-macan-electric.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Porsche_Macan_4_IMG_2153.jpg",
+    "author": "Alexander-93",
+    "licence": "CC BY-SA 4.0",
+    "note": "Cropped and resized. Searched as Porsche Macan."
+  },
+  "porsche-taycan": {
+    "file": "porsche-taycan.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Porsche_PJ1_Taycan_4S_White_(2).jpg",
+    "author": "Damian B Oh",
+    "licence": "CC BY-SA 4.0",
+    "note": "Cropped and resized. Chosen by hand 2026-11-27. Curated pick was a Sport Turismo wagon; the held rows are sedans."
   },
   "renault-scenic-e-tech": {
     "file": "renault-scenic-e-tech.webp",
@@ -901,6 +992,13 @@
     "author": "Alexander-93",
     "licence": "CC BY-SA 4.0",
     "note": "Cropped and resized. Chosen by hand 2026-11-27. Old photo was the previous-generation Tiguan R."
+  },
+  "vw-touareg-phev": {
+    "file": "vw-touareg-phev.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:2024_Volkswagen_Touareg_R_Auto_Zuerich_2023_1X7A1339.jpg",
+    "author": "Alexander-93",
+    "licence": "CC BY-SA 4.0",
+    "note": "Cropped and resized."
   },
   "xpeng-g6": {
     "file": "xpeng-g6.webp",
