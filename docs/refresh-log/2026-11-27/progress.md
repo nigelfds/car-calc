@@ -23,3 +23,8 @@ land-rover-range-rover-velar-phev, land-rover-range-rover-sport-phev, vw-touareg
 - byd-m9-phev has no freely licensed photo on Commons yet.
 - Agent usage for batch 1: about 2.14M tokens across 18 agents (mean about 119k each).
 - Next: the 17 remaining families above, on the owner's go.
+
+## Batch 2 (17, started 2026-11-29 on the owner's go)
+
+Branch claude/project-thread-lzi0vf-wave2 from main after PR #8. All 17 remaining families above
+dispatched at once, one research agent each.
