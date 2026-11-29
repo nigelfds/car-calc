@@ -2,21 +2,19 @@
 <html lang="en-AU">
 <head>
   <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>What's the best EV I could get? — Melbourne EV affordability calculator</title>
-  <meta name="description" content="Work out what EV you can actually afford in Melbourne, and whether a novated lease, a car loan or paying cash gets you there for less." />
-  <!-- The route rule from the header, as a mark: three bars in the lease,
-       loan and cash colours. Inline SVG in a data URI rather than a file, so
-       there is no second request and no binary to keep in step with the
-       palette — the three fills are the same hex values as --line-lease,
-       --line-loan and --line-cash in styles.css. Geometric rather than
-       lettered on purpose: a glyph would depend on a font the favicon has no
-       way to load, and this still reads at 16px. Declaring any icon at all is
-       also what stops the browser requesting /favicon.ico and 404ing. -->
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23161b1f'/%3E%3Crect x='6' y='8' width='20' height='4' rx='2' fill='%23b96a1e'/%3E%3Crect x='6' y='14' width='20' height='4' rx='2' fill='%2310558f'/%3E%3Crect x='6' y='20' width='20' height='4' rx='2' fill='%238f59d1'/%3E%3C/svg%3E" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Car Calc · What's the best EV I could get? Victorian EV affordability calculator</title>
+  <meta name="description" content="Work out what EV you can actually afford in Victoria, and whether a novated lease, a car loan or paying cash gets you there for less." />
+  <meta name="theme-color" content="#ffffff" />
+  <!-- Three bars in the lease, loan and cash colours. Inline SVG in a data URI
+       rather than a file, so there is no second request and no binary to keep in
+       step with the palette: the three fills are the same hex values as
+       --line-lease, --line-loan and --line-cash in styles.css. Declaring any icon
+       at all is also what stops the browser requesting /favicon.ico and 404ing. -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230f172a'/%3E%3Crect x='6' y='8' width='20' height='4' rx='2' fill='%23008a7a'/%3E%3Crect x='6' y='14' width='20' height='4' rx='2' fill='%234338ca'/%3E%3Crect x='6' y='20' width='20' height='4' rx='2' fill='%23b45309'/%3E%3C/svg%3E" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Inter+Tight:wght@500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
   <!-- Start the dataset download with the page rather than after ui/app.js
        and its imports have loaded. crossorigin makes this request match the
@@ -25,215 +23,223 @@
 </head>
 <body>
 
-  <a class="skip-link" href="#about">Skip to the form</a>
+  <a class="skip-link" href="#main">Skip to the results</a>
 
   <header class="site-header">
     <div class="site-header__inner">
-      <div class="site-header__titles">
-        <p class="wordmark">
-          <!-- Wrapped rather than cropped in the file: the source is a
-               portrait cut-out with the face right of centre, and object-fit
-               only gives you the overflowing axis to position along. The span
-               clips, the img inside is scaled and offset onto the face.
-               Decorative — the wordmark beside it already names the site, so
-               an alt would only repeat it aloud. -->
-          <span class="wordmark__logo" aria-hidden="true"><img src="logo.svg" alt="" /></span>
-          <!-- One flex item, so the accent "?" stays welded to "get" instead
-               of becoming a sibling the flex row can strand on its own line. -->
-          <span class="wordmark__text">What's the best EV I could get<span class="wordmark__mark">?</span></span></p>
-        <p class="site-header__subhead">Melbourne EVs matched to what you earn and what they really cost to
-          own — purchase, tax, running costs and resale, over the whole term.</p>
-      </div>
-      <!-- Left empty here: server/app.js writes the counts in from the live
-           dataset before sending the page (so the header is complete on first
-           paint), and ui/app.js writes the same line again at boot. -->
-      <p class="site-header__stats" id="dataset-stats"></p>
-    </div>
-    <div class="route-rule" aria-hidden="true">
-      <span class="route-rule__seg route-rule__seg--lease"></span>
-      <span class="route-rule__seg route-rule__seg--loan"></span>
-      <span class="route-rule__seg route-rule__seg--cash"></span>
-    </div>
+      <a class="brand" href="/" aria-label="Car Calc, home">
+        <img class="brand__logo" src="logo.svg" alt="" width="34" height="34" />
+        <span class="brand__name">Car Calc</span>
+      </a>
+      <!-- Everything on the site is costed for a Victorian buyer: stamp duty,
+           registration and the on-road maths all come from Victorian tables. -->
+      <span class="region-pill" title="Prices and on-road costs are for Victoria">Victoria</span>
 
-    <!-- Header furniture, not a floating strip: the tablist is the header's
-         own terminating edge now (see .tablist's border-bottom in
-         styles.css), sitting right where site-header's border-bottom used
-         to be. The route-rule above stays the identity signature; this row
-         is wayfinding. -->
-    <div class="tablist" role="tablist" aria-label="How to explore the data">
-      <button class="tab-button" type="button" role="tab" data-tab="find"
-              id="tab-find" aria-controls="panel-find" aria-selected="true" tabindex="0">
-        Find a car
-      </button>
-      <button class="tab-button" type="button" role="tab" data-tab="compare"
-              id="tab-compare" aria-controls="panel-compare" aria-selected="false" tabindex="-1">
-        Compare
+      <!-- The tablist. Sits in the header on a wide screen and docks to the
+           bottom of the screen on a phone, where a thumb can reach it (see
+           .tablist in styles.css). One element either way, so the ARIA tab
+           pattern in ui/tabs.js does not care which. -->
+      <nav class="tablist" role="tablist" aria-label="Sections">
+        <button class="tab-button" type="button" role="tab" data-tab="find"
+                id="tab-find" aria-controls="panel-find" aria-selected="true" tabindex="0">
+          <svg class="tab-button__icon" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.2 6.8L21 12l-6.8 2.2L12 21l-2.2-6.8L3 12l6.8-2.2z"/></svg>
+          <span>Find a car</span>
+        </button>
+        <button class="tab-button" type="button" role="tab" data-tab="browse"
+                id="tab-browse" aria-controls="panel-browse" aria-selected="false" tabindex="-1">
+          <svg class="tab-button__icon" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"><path d="M9 6h11M9 12h11M9 18h11M4 6h.01M4 12h.01M4 18h.01"/></svg>
+          <span>All cars</span>
+        </button>
+        <button class="tab-button" type="button" role="tab" data-tab="compare"
+                id="tab-compare" aria-controls="panel-compare" aria-selected="false" tabindex="-1">
+          <svg class="tab-button__icon" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round"><rect x="4" y="4" width="6" height="16" rx="1.5"/><rect x="14" y="4" width="6" height="16" rx="1.5"/></svg>
+          <span>Compare</span>
+        </button>
+      </nav>
+
+      <button type="button" class="help-button" data-open-help aria-haspopup="dialog">
+        <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.4-1 .9-1 1.7"/><path d="M12 17h.01"/></svg>
+        <span class="help-button__label">How it works</span>
       </button>
     </div>
   </header>
 
-  <main>
+  <main id="main">
+  <h1 class="visually-hidden">What's the best EV I could get?</h1>
 
-  <div class="tab-panel sections" role="tabpanel" data-tab="find" id="panel-find" aria-labelledby="tab-find">
+  <div class="tab-panel find-layout" role="tabpanel" data-tab="find" id="panel-find" aria-labelledby="tab-find">
 
-    <section id="about" aria-labelledby="about-heading">
-      <h2 id="about-heading" class="section-heading">
-        <span class="section-heading__eyebrow">1</span> What you want
-      </h2>
+    <!-- Phones only. The form used to sit above everything else, so a reader
+         scrolled past ~1,500px of fields before seeing a single number. On a
+         phone the answer now comes first and the inputs fold into this one
+         line; tapping it opens them as a full-screen sheet. ui/numbers-sheet.js
+         writes the summary and handles opening and closing. -->
+    <button type="button" class="numbers-summary" id="numbers-open" aria-controls="about" aria-expanded="false">
+      <span class="numbers-summary__text" id="numbers-summary-text">Your numbers</span>
+      <span class="numbers-summary__edit">Edit</span>
+    </button>
 
-      <!-- The free-text box and its "fill in the form for me" parse are
-           removed for now: the fields below cover the same ground directly,
-           and the parse only ever worked when a model was reachable. The
-           on-device parsing code (ui/sections.js, ui/prompt-api.js) is
-           still present and tested, so it can be wired back in. The server
-           fallback (/api/parse) has been removed. -->
+    <section id="about" class="numbers-sheet" aria-labelledby="about-heading">
+      <div class="numbers-sheet__head">
+        <h2 id="about-heading" class="numbers-sheet__title">Your numbers</h2>
+        <button type="button" class="icon-button numbers-sheet__close" data-close-numbers aria-label="Close and show my cars">
+          <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+        </button>
+      </div>
 
-      <div class="field-group field-group--numeric">
-        <div class="field">
-          <label for="grossSalary">Annual salary, before tax</label>
+      <div class="numbers-sheet__body">
+
+      <div class="field-group field-group--essentials">
+        <h3 class="field-group__title">The essentials</h3>
+
+        <div class="field field--row">
+          <div class="field__label-row">
+            <label for="grossSalary">Salary before tax</label>
+            <button type="button" class="help-tip" aria-expanded="false" aria-controls="tip-salary"><span class="visually-hidden">About salary</span></button>
+          </div>
           <div class="field__input">
             <span class="field__prefix" aria-hidden="true">$</span>
             <input type="number" id="grossSalary" name="grossSalary" data-field="grossSalary"
               min="0" step="1000" value="100000" inputmode="numeric" data-echo="grossSalary" />
           </div>
           <!-- `type="number"` cannot show thousands separators, and "100000" is
-               both hard to read and easy to fat-finger by a factor of ten. The
-               echo below restates what was typed, formatted, so an extra zero is
-               obvious at a glance. Kept as an echo rather than switching to a
-               text input: that would mean stripping separators back out on every
-               keystroke, and would cost the numeric keypad on a phone. -->
+               easy to fat-finger by a factor of ten. The echo restates what was
+               typed, formatted, so an extra zero is obvious at a glance. -->
           <output class="field__echo" for="grossSalary" data-echo-for="grossSalary"></output>
+          <p class="help-note" id="tip-salary" hidden>Your annual salary before tax. It sets how much a novated
+            lease saves you, which is the biggest swing on this page.</p>
         </div>
 
-        <!-- The monthly budget lives in step 2, on the slider, and nowhere
-             else: step 1 is about you, step 2 is about what you can spend. -->
-
-        <!-- One control doing two jobs. "Term" named only the first of them, and
-             named it in the vocabulary of a finance contract rather than the
-             reader's: it sets how long you are paying, AND it is the window every
-             total on this page is computed over — including the cash column,
-             which has no finance term at all. The plain phrasing leads and the
-             domain word follows in brackets, so a reader holding a lease quote
-             still recognises which field this is. -->
+        <!-- The term is one control doing two jobs: how long you pay, and the
+             window every total on this page covers, cash included. The segmented
+             buttons drive the select underneath through bindPresets (ui/sections.js),
+             the same route the boot and range presets use, so there is still only
+             one path into state. -->
         <div class="field">
-          <label for="termMonths">How long you'd keep it (term)</label>
-          <select id="termMonths" name="termMonths" data-field="termMonths">
+          <div class="field__label-row">
+            <span class="field__label" id="term-label">Keep the car for</span>
+            <button type="button" class="help-tip" aria-expanded="false" aria-controls="tip-term"><span class="visually-hidden">About the term</span></button>
+          </div>
+          <div class="segmented" role="group" aria-labelledby="term-label">
+            <button type="button" class="preset" data-preset-for="termMonths" data-preset-value="12">1 yr</button>
+            <button type="button" class="preset" data-preset-for="termMonths" data-preset-value="24">2</button>
+            <button type="button" class="preset" data-preset-for="termMonths" data-preset-value="36">3</button>
+            <button type="button" class="preset" data-preset-for="termMonths" data-preset-value="48">4</button>
+            <button type="button" class="preset" data-preset-for="termMonths" data-preset-value="60">5 yrs</button>
+          </div>
+          <select id="termMonths" name="termMonths" data-field="termMonths" hidden>
             <option value="12">1 year</option>
             <option value="24">2 years</option>
             <option value="36">3 years</option>
             <option value="48">4 years</option>
             <option value="60" selected>5 years</option>
           </select>
-          <p class="field__hint">Sets the finance term, and the period every total on this page
-            covers.</p>
+          <p class="help-note" id="tip-term" hidden>Sets the finance term, and the period every total on
+            this page covers.</p>
         </div>
 
-        <div class="field">
-          <!-- Not a deposit: this is the cash you could put in outright, and
-               it is the only thing that makes "Cash" reachable, since
-               that option needs the whole drive-away price. The separate
-               "Deposit on a car loan" field in the rates panel is what
-               reduces loan principal. -->
-          <label for="savings">Savings you could spend outright</label>
+        <!-- A novated lease runs through an employer's payroll, and sole traders,
+             most casuals and plenty of small employers have no scheme. Ticked by
+             default because it is the common case among the people this is for. -->
+        <div class="field field--row">
+          <div class="field__label-row">
+            <label for="employerOffersNovated">Employer offers novated leasing</label>
+            <button type="button" class="help-tip" aria-expanded="false" aria-controls="tip-novated"><span class="visually-hidden">About novated leasing</span></button>
+          </div>
+          <input type="checkbox" class="switch" id="employerOffersNovated" data-field="employerOffersNovated" checked />
+          <p class="help-note" id="tip-novated" hidden>Untick this and a lease is still costed and plotted, but it
+            won't be recommended. Ask your payroll or HR team if you're not sure: many employers have a
+            scheme without advertising it.</p>
+        </div>
+      </div>
+
+      <!-- Savings, deposit, distance and start date all have sensible defaults,
+           so they sit one level down. ui/app.js opens this on a phone, where the
+           sheet has the room, and whenever one of them is set. -->
+      <details class="field-group field-group--fold" id="tuning">
+        <summary class="field-group__title">Fine tuning <span class="field-group__optional">optional</span></summary>
+
+        <!-- Not a deposit: this is the cash you could put in outright, and it is
+             the only thing that makes "Cash" reachable. -->
+        <div class="field field--row">
+          <div class="field__label-row">
+            <label for="savings">Savings to spend outright</label>
+            <button type="button" class="help-tip" aria-expanded="false" aria-controls="tip-savings"><span class="visually-hidden">About savings</span></button>
+          </div>
           <div class="field__input">
             <span class="field__prefix" aria-hidden="true">$</span>
             <input type="number" id="savings" name="savings" data-field="savings"
               min="0" step="500" value="0" inputmode="numeric" data-echo="savings" />
           </div>
           <output class="field__echo" for="savings" data-echo-for="savings"></output>
-          <p class="field__hint">Buying outright needs this to cover the full drive-away price. Leave it at $0 if you would finance the car.</p>
+          <p class="help-note" id="tip-savings" hidden>Buying outright needs this to cover the full drive-away
+            price. Leave it at $0 if you would finance the car.</p>
         </div>
 
-        <!-- Moved out of the collapsed "Rates and settings" panel and up here,
-             beside the savings field it kept being confused with. Savings is what
-             makes buying outright possible; this is what reduces the amount you
-             borrow. Someone with $20,000 meaning to put it down on a loan typed
-             it into savings and got an answer that ignored it, because the field
-             that would have used it was two disclosures away. -->
-        <div class="field">
-          <label for="deposit">Deposit on a car loan</label>
+        <div class="field field--row">
+          <div class="field__label-row">
+            <label for="deposit">Deposit on a car loan</label>
+            <button type="button" class="help-tip" aria-expanded="false" aria-controls="tip-deposit"><span class="visually-hidden">About the deposit</span></button>
+          </div>
           <div class="field__input">
             <span class="field__prefix" aria-hidden="true">$</span>
             <input type="number" id="deposit" name="deposit" data-field="deposit"
               min="0" step="500" value="0" inputmode="numeric" data-echo="deposit" />
           </div>
           <output class="field__echo" for="deposit" data-echo-for="deposit"></output>
-          <p class="field__hint">Reduces how much you borrow, so it lowers the monthly repayment.
-            Not used by a novated lease or by paying cash.</p>
+          <p class="help-note" id="tip-deposit" hidden>Reduces how much you borrow, so it lowers the monthly
+            repayment. Not used by a novated lease or by paying cash.</p>
         </div>
 
-        <div class="field">
-          <label for="annualKm">Distance you drive each year</label>
+        <div class="field field--row">
+          <div class="field__label-row">
+            <label for="annualKm">Distance each year</label>
+            <button type="button" class="help-tip" aria-expanded="false" aria-controls="tip-km"><span class="visually-hidden">About distance</span></button>
+          </div>
           <div class="field__input">
             <input type="number" id="annualKm" name="annualKm" data-field="annualKm"
               min="0" step="500" value="15000" inputmode="numeric" />
             <span class="field__suffix" aria-hidden="true">km</span>
           </div>
+          <p class="help-note" id="tip-km" hidden>Sets charging and running costs, and how much a lease
+            bundles in for them.</p>
         </div>
 
-        <div class="field">
-          <label for="leaseStartDate">Lease start date</label>
+        <div class="field field--row">
+          <div class="field__label-row">
+            <label for="leaseStartDate">Lease starts</label>
+            <button type="button" class="help-tip" aria-expanded="false" aria-controls="tip-start"><span class="visually-hidden">About the lease start date</span></button>
+          </div>
           <!-- min is a guard, not the fix: a date before 1 April 2025 makes a
-               plug-in hybrid FBT-exempt (calc/fbt.js), which is only true where
-               a binding commitment was already in place. fromQueryString will
-               still accept an earlier date from a shared link, so the card
-               discloses that assumption whenever it applies. -->
-          <!-- No `value` here on purpose: the default is computed at boot
-               (defaultLeaseStart, ui/state.js) and written in by renderInputs,
-               because a date hardcoded in the markup is stale the next day. -->
+               plug-in hybrid FBT-exempt (calc/fbt.js). No `value` on purpose: the
+               default is computed at boot (ui/state.js) and written in by
+               renderInputs, because a date in the markup is stale the next day. -->
           <input type="date" id="leaseStartDate" name="leaseStartDate" data-field="leaseStartDate"
             min="2025-04-01" />
+          <p class="help-note" id="tip-start" hidden>Plug-in hybrids lost the fringe benefits tax exemption
+            on 1 April 2025, so the start date changes what a hybrid lease costs.</p>
         </div>
+      </details>
 
-        <!-- A novated lease is not something you can simply choose: it is run
-             through your employer's payroll, and sole traders, most casuals and
-             plenty of small employers have no scheme to run it through. The tool
-             recommended one to all of them without ever asking. Ticked by
-             default because it is the common case among the people this is for,
-             and because starting it unticked would hide the option that most
-             often wins from someone who does have it. -->
-        <div class="field">
-          <label class="checkbox">
-            <input type="checkbox" id="employerOffersNovated" data-field="employerOffersNovated" checked />
-            My employer offers novated leasing
-          </label>
-          <p class="field__hint">Untick this and a lease is still costed and plotted, but it
-            won't be recommended. Ask your payroll or HR team if you're not sure — many employers
-            have a scheme without advertising it.</p>
-        </div>
-      </div>
-
-      <!-- These four already drove the shortlist filter, but had no controls:
-           the only way to set them was the free-text parse, so "an SUV with a
-           big boot" did nothing at all whenever that parse did not fire.
-
-           Collapsed since item 25. Every filter in here is optional and defaults
-           to "any", while the fields above it are what the answer actually depends
-           on — and on a phone this block was most of the ~1,150px a reader
-           scrolled through before reaching a single number. ui/app.js opens it on
-           load whenever any of these filters is set, so a shared link never hides
-           the filters that are shaping its own shortlist. -->
-      <details class="field-group field-group--prefs" id="prefs">
-        <summary class="field-group__heading">What you want in a car
-          <span class="field-group__optional">optional</span>
-        </summary>
+      <!-- Optional filters. Collapsed by default; ui/app.js opens this on load
+           whenever any of them is set, so a shared link never hides the filters
+           shaping its own shortlist. -->
+      <details class="field-group field-group--fold" id="prefs">
+        <summary class="field-group__title">What you want in a car <span class="field-group__optional">optional</span></summary>
 
         <fieldset class="field field--choices">
           <legend>Body type</legend>
-          <div class="checkbox-row">
-            <label class="checkbox"><input type="checkbox" data-field="bodyTypes" data-value="SUV" /> SUV</label>
-            <label class="checkbox"><input type="checkbox" data-field="bodyTypes" data-value="Sedan" /> Sedan</label>
-            <label class="checkbox"><input type="checkbox" data-field="bodyTypes" data-value="Hatch" /> Hatch</label>
-            <label class="checkbox"><input type="checkbox" data-field="bodyTypes" data-value="Ute" /> Ute</label>
+          <div class="chip-row">
+            <label class="chip"><input type="checkbox" data-field="bodyTypes" data-value="SUV" /> SUV</label>
+            <label class="chip"><input type="checkbox" data-field="bodyTypes" data-value="Sedan" /> Sedan</label>
+            <label class="chip"><input type="checkbox" data-field="bodyTypes" data-value="Hatch" /> Hatch</label>
+            <label class="chip"><input type="checkbox" data-field="bodyTypes" data-value="Ute" /> Ute</label>
           </div>
           <p class="field__hint">Leave all unticked to consider every body type.</p>
         </fieldset>
 
-        <!-- Litres of boot space is not a unit anyone carries around. The dog
-             crate hint below was already an admission of that; these presets
-             answer the question in the terms people actually think in and write
-             the number for them. The box stays for anyone who does know their
-             figure, and shows whatever a preset put there. -->
+        <!-- Litres of boot space is not a unit anyone carries around, so these
+             presets answer in the terms people think in and write the number. -->
         <div class="field">
           <label for="minBootLitres">Minimum boot space</label>
           <div class="preset-row">
@@ -262,8 +268,6 @@
 
         <div class="field">
           <label for="minRangeKm">Minimum range</label>
-          <!-- Same reasoning as the boot presets: people know what they drive,
-               not how many kilometres of rated range that needs. -->
           <div class="preset-row">
             <button type="button" class="preset" data-preset-for="minRangeKm" data-preset-value="">Any</button>
             <button type="button" class="preset" data-preset-for="minRangeKm" data-preset-value="300">City only <span class="preset__value">300km</span></button>
@@ -279,23 +283,19 @@
             battery and a full tank.</p>
         </div>
 
-        <!-- Opt-in, and hidden behind it: the extra range figure and the
-             battery-share control are meaningless for a battery-electric car,
-             so they only appear once plug-in hybrids are actually in play.
-             ui/app.js toggles the hidden attribute on #phev-options. -->
-        <div class="field">
-          <label class="checkbox">
-            <input type="checkbox" id="includePhev" data-field="includePhev" /> Include plug-in hybrids
-          </label>
-          <p class="field__hint">PHEVs lost the FBT exemption on 1 April 2025, so a novated lease
-            costs considerably more than for an EV.</p>
+        <div class="field field--row">
+          <div class="field__label-row">
+            <label for="includePhev">Include plug-in hybrids</label>
+            <button type="button" class="help-tip" aria-expanded="false" aria-controls="tip-phev"><span class="visually-hidden">About plug-in hybrids</span></button>
+          </div>
+          <input type="checkbox" class="switch" id="includePhev" data-field="includePhev" />
+          <p class="help-note" id="tip-phev" hidden>PHEVs lost the FBT exemption on 1 April 2025, so a novated
+            lease costs considerably more than for an EV.</p>
         </div>
 
+        <!-- Only meaningful once plug-in hybrids are in play. ui/app.js toggles
+             the hidden attribute on #phev-options. -->
         <div id="phev-options" class="phev-options" hidden>
-          <!-- Electric range only makes sense as a filter once plug-in
-               hybrids are in the pool: for a BEV it is the same number as
-               "Minimum range" above, so showing both would be two controls
-               for one fact. -->
           <div class="field">
             <label for="minElectricRangeKm">Minimum electric range</label>
             <div class="field__input">
@@ -314,128 +314,85 @@
                 data-field="phevBatterySharePct" min="0" max="100" step="5" inputmode="numeric" />
               <span class="field__suffix" aria-hidden="true">%</span>
             </div>
-            <!-- The honest scale, measured rather than asserted: dropping from
-                 100% to 0% roughly doubles a plug-in hybrid's yearly fuel and
-                 energy bill, but moves the monthly figure by only about $35,
-                 because running costs are a small share of a packaged lease.
-                 The earlier copy here claimed this was the biggest lever on the
-                 page, which is true of the fuel bill alone and false of the
-                 number you actually read. -->
             <p class="field__hint">Short daily trips you can charge for. Running on petrol instead
               roughly doubles the fuel bill, though it moves the monthly figure much less.</p>
           </div>
         </div>
       </details>
-    </section>
-
-    <!-- Steps 2 and 3 share one column wrapper so that on desktop the shortlist
-         hangs off the bottom of step 2 rather than off the bottom of the whole
-         first row. Step 1 is a form whose height swings by hundreds of pixels as
-         its <details> open, and while it sat in the same grid row, every one of
-         those pixels pushed step 3 further down the page. See styles.css. -->
-    <div class="sections__flow">
-
-    <section id="afford" aria-labelledby="afford-heading">
-      <h2 id="afford-heading" class="section-heading">
-        <span class="section-heading__eyebrow">2</span> How much to spend?
-      </h2>
-
-      <div class="budget-slider">
-        <div class="budget-slider__head">
-          <label for="budgetSlider">Monthly budget:</label>
-
-          <!-- "Novated lease" is the term this whole tool turns on, it is the
-               option that wins at most salaries, and the page cannot assume the
-               reader knows what it means. It also cannot spend a paragraph saying
-               so above every number, so the definition sits behind this.
-
-               A <details> and not a hover tooltip: the same reasoning as the chart
-               notes (review item 16). A tooltip needs a pointer, and this has to
-               work on the phone where the paragraph was costing the most screen.
-               Click and keyboard both toggle it for free. -->
-          <details class="help">
-            <summary class="help__toggle">
-              <span aria-hidden="true">?</span>
-              <span class="visually-hidden">What are the three ways to pay?</span>
-            </summary>
-            <div class="help__body">
-              <p>Three ways to pay for the same car. A <strong>novated lease</strong>
-                runs through your employer: the payments come out of your salary before tax, and an
-                electric car under the luxury-car threshold is exempt from fringe benefits tax — that
-                exemption is where most of the saving comes from, and it needs an employer who offers
-                salary packaging. A <strong>car loan</strong> you arrange yourself and repay out of your
-                take-home pay. <strong>Cash</strong> means paying the whole drive-away price up front.</p>
-            </div>
-          </details>
-
-          <output id="budgetSliderValue" for="budgetSlider">$900</output>
-        </div>
-        <!-- min/max here are just a sane pre-JS default; ui/app.js overwrites them at
-             boot from BUDGET_RANGE so this can never drift from what the chart samples
-             (see the I7 fix note in ui/app.js's boot()). -->
-        <input type="range" id="budgetSlider" name="budgetSlider" data-field="monthlyBudget"
-          min="300" max="2700" step="25" value="900" />
-        <!-- What "monthly" means on this page, said where the unit is set rather
-             than beside each figure that uses it. Without this, a reader checking
-             a $780/mo loan against a dealer's repayment quote concludes the site
-             is $200 high — the difference being that a packaged lease bundles
-             running costs, so the other two are shown the same way to stay
-             comparable (calc/compare.js folds them into all three). -->
-        <p class="field__hint">Everything the car costs you each month: finance or lease payments
-          plus charging, registration, servicing and tyres. A lease quote bundles these, so the
-          loan and cash figures include them too.</p>
-      </div>
-
-      <div id="verdict" class="verdict-panel">
-        <p class="skeleton-note">Fill in the form and we'll work out which way of paying — novated lease, car loan
-          or cash — gets you the most car for your budget.</p>
-      </div>
-
-      <!-- The whole legend used to carry aria-hidden, which removed the only key
-           to the chart from every screen reader — and it is text, which is the
-           one form the chart's meaning survives in. The attribute now sits on the
-           colour swatches alone, where it belongs: a bare coloured dot has
-           nothing to announce, and "Novated lease" beside it says everything the
-           dot was standing in for. -->
-      <ul class="line-legend" aria-label="What each line on the chart means">
-        <li class="line-legend__item line-legend__item--lease"><span class="line-legend__dot line-legend__dot--lease" aria-hidden="true"></span>Novated lease</li>
-        <li class="line-legend__item line-legend__item--loan"><span class="line-legend__dot line-legend__dot--loan" aria-hidden="true"></span>Car loan</li>
-        <li class="line-legend__item line-legend__item--cash"><span class="line-legend__dot line-legend__dot--cash" aria-hidden="true"></span>Cash</li>
-      </ul>
-
-      <div id="crossover" class="crossover-panel">
-        <p class="skeleton-note">A chart will appear here showing how the cost of each option changes over time,
-          and where they cross over.</p>
-      </div>
-
-      <!-- One box, below the chart: these are caveats on everything above
-           them, so they read better once the reader has seen the numbers than
-           as an interruption between the verdict and the chart. Still
-           non-dismissible, and still ahead of the shortlist. -->
-      <aside class="disclaimer" aria-label="Important limitations">
-        <p class="disclaimer__lead"><strong>General information only.</strong></p>
-        <ul class="disclaimer__list">
-          <li>This tool does not take account of your objectives, financial situation or needs. It is not
-            personal financial, tax or credit advice.</li>
-          <li>Figures are estimates based on published rates and your inputs, and will differ from a real
-            quote. Consider seeking advice from a licensed adviser before deciding.</li>
-          <li>An FBT-exempt lease still creates a Reportable Fringe Benefits Amount, which can affect HELP
-            repayments and the Medicare Levy Surcharge. This tool does not model that.</li>
-          <li>Vehicle specifications come from the makers, but a plug-in hybrid's combined range is
-            calculated from its battery and tank rather than quoted, and some electric ranges are
-            NEDC figures, which read higher than WLTP. Treat them as close, not exact.</li>
-        </ul>
-      </aside>
 
       <div id="rates-panel" class="rates-panel">
         <p class="skeleton-note">The published rates behind this estimate will be listed here.</p>
       </div>
+
+      </div>
+
+      <div class="numbers-sheet__foot">
+        <button type="button" class="button button--primary button--block" data-close-numbers>Show my cars</button>
+      </div>
+    </section>
+
+    <div class="find-results">
+
+    <section id="afford" aria-labelledby="afford-heading">
+      <h2 id="afford-heading" class="visually-hidden">What your budget reaches</h2>
+
+      <!-- On a phone this docks to the bottom of the screen above the tab bar,
+           so the list reacts while you drag (see .budget-slider in styles.css). -->
+      <div class="budget-slider">
+        <div class="budget-slider__head">
+          <label for="budgetSlider">Monthly budget</label>
+          <button type="button" class="help-tip" aria-expanded="false" aria-controls="tip-budget"><span class="visually-hidden">What counts towards the monthly budget</span></button>
+          <output id="budgetSliderValue" for="budgetSlider">$900</output>
+        </div>
+        <!-- min/max here are a pre-JS default; ui/app.js overwrites them at boot
+             from BUDGET_RANGE so this can never drift from what the chart samples. -->
+        <input type="range" id="budgetSlider" name="budgetSlider" data-field="monthlyBudget"
+          min="300" max="2700" step="25" value="900" />
+        <!-- What "monthly" means on this page, said where the unit is set. A
+             packaged lease bundles running costs, so the other two are shown the
+             same way to stay comparable (calc/compare.js folds them into all three). -->
+        <p class="help-note" id="tip-budget" hidden>Everything the car costs you each month: finance or lease
+          payments plus charging, registration, servicing and tyres. A lease quote bundles these, so the
+          loan and cash figures include them too.</p>
+      </div>
+
+      <div id="verdict" class="verdict-panel">
+        <p class="skeleton-note">Fill in your numbers and we'll work out which way of paying (novated lease, car
+          loan or cash) gets you the most car for your budget.</p>
+      </div>
+
+      <div class="ways-help">
+        <button type="button" class="help-tip help-tip--text" aria-expanded="false" aria-controls="tip-ways">What are the three ways to pay?</button>
+        <p class="help-note" id="tip-ways" hidden>A <strong>novated lease</strong> runs through your employer:
+          the payments come out of your salary before tax, and an electric car under the luxury-car threshold
+          is exempt from fringe benefits tax. That exemption is where most of the saving comes from, and it
+          needs an employer who offers salary packaging. A <strong>car loan</strong> you arrange yourself and
+          repay out of your take-home pay. <strong>Cash</strong> means paying the whole drive-away price up front.</p>
+      </div>
+
+      <!-- Folded on a phone, where the list of cars is what the reader came for;
+           open on a wide screen. The chart only paints while it has a width, so
+           ui/app.js repaints it when this opens. -->
+      <details class="chart-disclosure" id="chart-disclosure">
+        <summary class="chart-disclosure__summary">See how this shifts as your budget changes</summary>
+        <ul class="line-legend" aria-label="What each line on the chart means">
+          <li class="line-legend__item line-legend__item--lease"><span class="line-legend__dot line-legend__dot--lease" aria-hidden="true"></span>Novated lease</li>
+          <li class="line-legend__item line-legend__item--loan"><span class="line-legend__dot line-legend__dot--loan" aria-hidden="true"></span>Car loan</li>
+          <li class="line-legend__item line-legend__item--cash"><span class="line-legend__dot line-legend__dot--cash" aria-hidden="true"></span>Cash</li>
+        </ul>
+        <div id="crossover" class="crossover-panel">
+          <p class="skeleton-note">A chart will appear here showing what each way of paying reaches as
+            the budget changes, and where they cross over.</p>
+        </div>
+      </details>
     </section>
 
     <section id="cars" aria-labelledby="cars-heading">
-      <h2 id="cars-heading" class="section-heading">
-        <span class="section-heading__eyebrow">3</span> Cars for you
-      </h2>
+      <div class="section-head">
+        <h2 id="cars-heading" class="section-title">Cars for you</h2>
+        <p class="section-sub" id="cars-count"></p>
+        <button type="button" class="link-button section-head__action" data-open-numbers data-focus="prefs" aria-label="Filter by body, boot and range">Filter</button>
+      </div>
       <div id="car-list" class="car-list" aria-live="polite">
         <p class="skeleton-note">Matching cars will appear here once we know your budget and what you're after.</p>
       </div>
@@ -445,46 +402,127 @@
 
   </div>
 
+  <div class="tab-panel" role="tabpanel" data-tab="browse" id="panel-browse"
+       aria-labelledby="tab-browse" hidden>
+    <section id="browse" class="page-section" aria-labelledby="browse-heading">
+      <div class="page-head">
+        <h2 id="browse-heading" class="page-title">All cars</h2>
+        <p class="page-sub" id="browse-stats"></p>
+      </div>
+      <div class="search-box">
+        <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4 4"/></svg>
+        <input type="search" id="browse-search" placeholder="Make, model or variant" aria-label="Search make, model or variant" autocomplete="off" />
+      </div>
+      <div class="filter-tabs" role="group" aria-label="Body type" id="browse-filters">
+        <button type="button" class="filter-tab" data-body="" aria-pressed="true">All</button>
+        <button type="button" class="filter-tab" data-body="SUV" aria-pressed="false">SUV</button>
+        <button type="button" class="filter-tab" data-body="Sedan" aria-pressed="false">Sedan</button>
+        <button type="button" class="filter-tab" data-body="Hatch" aria-pressed="false">Hatch</button>
+        <button type="button" class="filter-tab" data-body="Ute" aria-pressed="false">Ute</button>
+        <button type="button" class="filter-tab" data-body="phev" aria-pressed="false">Plug-in hybrid</button>
+      </div>
+      <div id="browse-list" class="browse-list" aria-live="polite"></div>
+      <div class="compare-tray" id="compare-tray" hidden>
+        <span class="compare-tray__text" id="compare-tray-text"></span>
+        <button type="button" class="compare-tray__go" data-go-tab="compare">Compare
+          <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </button>
+      </div>
+    </section>
+  </div>
+
   <div class="tab-panel" role="tabpanel" data-tab="compare" id="panel-compare"
        aria-labelledby="tab-compare" hidden>
-    <div class="sections" id="compare-panel">
-      <section id="compare" aria-labelledby="compare-heading">
-        <h2 id="compare-heading" class="section-heading">Compare cars</h2>
-        <p class="section-intro">
-          Pick up to three cars from the dataset. Specifications only — this tab does not
-          cost a car under a lease, a loan or cash, so nothing here depends on what you earn.
-        </p>
-        <div class="compare-slots" id="compare-slots"></div>
-        <div class="compare-bench" id="compare-bench"></div>
-        <div class="compare-table" id="compare-table"></div>
-        <div class="compare-prose" id="compare-prose"></div>
-      </section>
-    </div>
+    <section id="compare" class="page-section" aria-labelledby="compare-heading">
+      <div class="page-head">
+        <h2 id="compare-heading" class="page-title">Compare</h2>
+        <button type="button" class="link-button" data-go-tab="browse">Browse all cars</button>
+      </div>
+      <p class="section-intro">Pick up to three cars. The monthly costs use your numbers from Find a car;
+        a shared link carries the cars, never your income.</p>
+      <div class="compare-slots" id="compare-slots"></div>
+      <div class="compare-costs" id="compare-costs"></div>
+      <div class="compare-bench" id="compare-bench"></div>
+      <div class="compare-table" id="compare-table"></div>
+      <div class="compare-prose" id="compare-prose"></div>
+    </section>
   </div>
 
   </main>
 
-  <!-- A <button>, not a clickable <div>. It scrolls to step 2, and as a div with
-       tabIndex -1 there was no keyboard path to that at all.
-       role="status" moves to the inner span: the live region has to be the thing
-       whose text changes, and a button announcing itself on every recompute would
-       interrupt rather than inform. The button keeps its own accessible name via
-       aria-label, which does not change as the figure does. -->
-  <button type="button" id="summary-bar" class="summary-bar"
-    aria-label="Jump to what you can afford">
-    <span class="summary-bar__text" role="status" aria-live="polite">Fill in your details to see what you can afford</span>
-    <span class="summary-bar__arrow" aria-hidden="true">→</span>
-  </button>
-
   <footer class="site-footer">
-    <p>General information only — not personal financial advice.</p>
-    <p class="site-footer__colophon">© 2026 Nigel Fernandes · Built in Melbourne.</p>
-    <!-- Image credits link intentionally held back: data/car-images.json ships
-         empty at merge, so credits.html would read "No image credits yet."
-         for however long the remaining research batches take. The link
-         returns in the commit that lands the first real images. The page
-         itself (public/credits.html) still ships now, just unlinked. -->
+    <div class="site-footer__inner">
+      <p class="site-footer__disclaimer"><strong>General information only.</strong> Estimates for Victorian
+        buyers, based on published rates and your inputs. Not personal financial, tax or credit advice, and
+        a real quote will differ. <button type="button" class="link-button" data-open-help>Read the full disclaimer</button></p>
+      <div class="site-footer__meta">
+        <!-- Left empty here: server/app.js writes the counts in from the live
+             dataset before sending the page, and ui/app.js writes the same line
+             again at boot. -->
+        <p class="site-footer__stats" id="dataset-stats"></p>
+        <p class="site-footer__colophon">© 2026 Nigel Fernandes · Built in Melbourne ·
+          <a href="credits.html">Photo credits</a></p>
+      </div>
+    </div>
   </footer>
+
+  <!-- The help icon in the header opens this. It holds what the old header
+       intro and the in-page disclaimer box used to say, so neither has to sit
+       between the reader and the numbers. ui/help.js opens and closes it. -->
+  <dialog class="help-dialog" id="help-dialog" aria-labelledby="help-title">
+    <div class="help-dialog__head">
+      <h2 class="help-dialog__heading">How Car Calc works</h2>
+      <button type="button" class="icon-button" data-close-help aria-label="Close">
+        <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+    <div class="help-dialog__body">
+      <h3 class="help-dialog__title" id="help-title">What's the best EV I could get?</h3>
+      <p class="help-dialog__lead">Electric cars matched to what you earn and what they really cost to own:
+        purchase, tax, running costs and resale, over the whole term.</p>
+
+      <ol class="help-steps">
+        <li><span class="help-steps__n">01</span><span><strong>Set your numbers.</strong> Salary and a monthly
+          budget are enough. Everything else is optional.</span></li>
+        <li><span class="help-steps__n">02</span><span><strong>See which way of paying reaches furthest.</strong>
+          Each keeps one colour across the site.</span></li>
+        <li><span class="help-steps__n">03</span><span><strong>Pick cars and compare.</strong> Tap + on any car to
+          line up to three side by side.</span></li>
+      </ol>
+
+      <ul class="colour-key" aria-label="Colour key">
+        <li><span class="colour-key__swatch colour-key__swatch--lease" aria-hidden="true"></span>Novated lease</li>
+        <li><span class="colour-key__swatch colour-key__swatch--loan" aria-hidden="true"></span>Car loan</li>
+        <li><span class="colour-key__swatch colour-key__swatch--cash" aria-hidden="true"></span>Cash</li>
+      </ul>
+
+      <h4 class="help-dialog__label">What we cover</h4>
+      <div class="cover-box">
+        <dl class="cover-box__counts" id="help-counts"></dl>
+        <p class="cover-box__note"><strong>Victoria only.</strong> Prices, registration and on-road costs are
+          worked out for Victorian buyers. Other states will differ. <span id="help-updated"></span></p>
+      </div>
+
+      <h4 class="help-dialog__label">General information only</h4>
+      <ul class="disclaimer__list">
+        <li>This tool does not take account of your objectives, financial situation or needs. It is not
+          personal financial, tax or credit advice.</li>
+        <li>Figures are estimates based on published rates and your inputs, and will differ from a real
+          quote. Consider seeking advice from a licensed adviser before deciding.</li>
+        <li>An FBT-exempt lease still creates a Reportable Fringe Benefits Amount, which can affect HELP
+          repayments and the Medicare Levy Surcharge. This tool does not model that.</li>
+        <li>Vehicle specifications come from the makers, but a plug-in hybrid's combined range is
+          calculated from its battery and tank rather than quoted, and some electric ranges are
+          NEDC figures, which read higher than WLTP. Treat them as close, not exact.</li>
+      </ul>
+
+      <p class="help-dialog__links">
+        <button type="button" class="link-button" data-open-rates>Rates we assume</button>
+        <a href="credits.html">Photo credits</a>
+      </p>
+      <p class="help-dialog__colophon">© 2026 Nigel Fernandes · Built in Melbourne</p>
+    </div>
+  </dialog>
 
   <script type="module" src="ui/app.js"></script>
 </body>

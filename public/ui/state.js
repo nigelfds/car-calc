@@ -50,7 +50,7 @@ export function defaultLeaseStart(today = new Date()) {
   return `${start.getFullYear()}-${pad(start.getMonth() + 1)}-${pad(start.getDate())}`;
 }
 
-export const TABS = ['find', 'compare'];
+export const TABS = ['find', 'browse', 'compare'];
 export const MAX_COMPARE_SLOTS = 3;
 
 // A slot's *position* is meaningful — clearing slot 2 must not promote slot 3
@@ -139,9 +139,12 @@ const same = (a, b) =>
 // deletes the Find-tab fields from the in-memory state object, switching back
 // to the Find tab (which calls this function again with tab: 'find') writes
 // them straight back into the URL from what's already held in memory.
+// The All cars tab is held to the same rule: it lists the dataset and says
+// nothing about the reader, so a link to it carries only the tab and whatever
+// comparison is being built up.
 export function toQueryString(state, defaults) {
   const params = new URLSearchParams();
-  const compareOnly = state.tab === 'compare';
+  const compareOnly = state.tab === 'compare' || state.tab === 'browse';
   for (const [key, raw] of Object.entries(state)) {
     if (compareOnly && key !== 'tab' && key !== 'compare') continue;
     const value = key === 'compare' ? normaliseCompare(raw) : raw;

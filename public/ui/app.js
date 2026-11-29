@@ -19,10 +19,13 @@ import {
   optionEntryPoint, representativeProfile, purchasingPowerSeries, cheapestPrice
 } from '../../calc/capacity.js';
 import { money } from './format.js';
-import { OPTION_PHRASE } from './labels.js';
 import { applyTab, bindTabs } from './tabs.js';
 import { bindAutocomplete } from './autocomplete.js';
-import { renderSlots, renderComparison, renderBench } from './compare-tab.js';
+import { renderSlots, renderComparison, renderBench, renderCompareCosts } from './compare-tab.js';
+import { renderNumbersSummary, bindNumbersSheet } from './numbers-sheet.js';
+import { bindHelpTips } from './help-tips.js';
+import { bindHelp } from './help.js';
+import { browseRows, renderBrowse, toggleCompare, BROWSE_PAGE_SIZE } from './browse-tab.js';
 import { comparisonRows } from '../../calc/spec-compare.js';
 
 // purchasingPowerSeries measures ~2.4ms for these 25 points — it bisects 40
@@ -55,6 +58,8 @@ const COMPARE_TWO_UP_MAX_PX = 700;
 // so that adding a filter to the block without adding it here is a visible
 // omission rather than a silent one — the cost of missing it is a shared link
 // whose shortlist is being narrowed by a control the reader cannot see.
+const TUNING_FIELDS = ['savings', 'deposit', 'annualKm', 'leaseStartDate'];
+
 const PREFERENCE_FIELDS = [
   'bodyTypes', 'minBootLitres', 'minRangeKm', 'seats',
   'includePhev', 'minElectricRangeKm', 'phevBatterySharePct'
@@ -157,31 +162,6 @@ function boot(root, dataset) {
 
   const budgetOutput = root.querySelector('#budgetSliderValue');
 
-  // The bar carries the winning option's own colour as well as its name, so
-  // the modifier is rewritten on every render — including back off again when
-  // the winner changes or disappears, which is why this clears the other two
-  // rather than only adding the current one.
-  const SUMMARY_BAR_MODIFIERS = Object.keys(OPTION_PHRASE).map(o => `summary-bar--${o}`);
-
-  function renderSummaryBar(verdict) {
-    const bar = root.querySelector('#summary-bar');
-    const text = root.querySelector('#summary-bar .summary-bar__text');
-    if (!text) return;
-    bar?.classList.remove(...SUMMARY_BAR_MODIFIERS);
-    if (verdict.insufficientInput) {
-      text.textContent = 'Enter your gross salary to see what you can afford';
-      return;
-    }
-    if (!verdict.winner) {
-      text.textContent = 'Fill in your details to see what you can afford';
-      return;
-    }
-    const winner = verdict.options[verdict.winner];
-    bar?.classList.add(`summary-bar--${verdict.winner}`);
-    text.textContent =
-      `${OPTION_PHRASE[verdict.winner]} reaches up to ${money(winner.maxSpend)} of car`;
-  }
-
   const BAND_LABEL = {
     at: 'At your budget',
     below: 'Just under your budget',
@@ -257,6 +237,13 @@ function boot(root, dataset) {
       ? noMatchMessage()
       : `Nothing in the dataset is reachable on ${money(state.monthlyBudget)}/mo. Raise the budget, or add savings to make buying outright an option.`;
     renderCards(root, cards, emptyMessage);
+
+    const count = root.querySelector('#cars-count');
+    if (count) {
+      count.textContent = cards.length
+        ? `${cards.length} ${cards.length === 1 ? 'pick' : 'picks'} from ${vehicles.length} variants`
+        : '';
+    }
   }
 
   // Which car is off-screen on a phone. View state only — never in the URL,
@@ -288,6 +275,16 @@ function boot(root, dataset) {
     const bench = twoUp && picked.length === 3 ? benchIndex : null;
 
     renderComparison(root, { vehicles: picked, families, tables, benchIndex: bench });
+    // Monthly costs on the reader's own Find a car numbers. Never in a shared
+    // link: the URL for this tab carries the cars, not the income.
+    const costContext = hasValidSalary(state)
+      ? { inputs: buildInputs(state), tables, monthlyBudget: state.monthlyBudget }
+      : null;
+    renderCompareCosts(root, {
+      cards: costContext ? picked.map(v => cardModel(v, families, costContext)) : [],
+      monthlyBudget: state.monthlyBudget,
+      isExample: !(state.touched ?? []).includes('grossSalary')
+    });
     renderBench(root, {
       vehicles: picked,
       benchIndex: bench,
@@ -398,7 +395,7 @@ function boot(root, dataset) {
       }
       : { winner: null, maxSpend: 0, options: {}, insufficientInput: true };
     renderVerdict(root, verdict);
-    renderSummaryBar(verdict);
+    renderNumbersSummary(root, state);
 
     // purchasingPowerSeries/renderChart both assume a non-empty `points` array
     // — an empty series
@@ -451,6 +448,40 @@ function boot(root, dataset) {
     // recompute paths are built to avoid (see the purchasingPowerSeries note
     // above).
     if (state.tab === 'compare') renderCompareTab();
+    if (state.tab === 'browse') renderBrowseTab();
+  }
+
+  // All cars: search text, body filter and page length are view state, kept
+  // out of the URL like the compare bench.
+  let browseQuery = '';
+  let browseBody = '';
+  let browseLimit = BROWSE_PAGE_SIZE;
+  const familyCount = new Set(vehicles.map(v => v.familyId)).size;
+
+  function currentBrowseRows() {
+    return browseRows(vehicles, families, { query: browseQuery, body: browseBody });
+  }
+
+  function renderBrowseTab() {
+    renderBrowse(root, {
+      rows: currentBrowseRows(),
+      compare: normaliseCompare(state.compare),
+      limit: browseLimit,
+      total: familyCount
+    });
+  }
+
+  function setTab(tab) {
+    state = { ...state, tab };
+    render();
+    // The chart skips painting while its panel is hidden, so coming back to
+    // Find a car needs one repaint with a real width to measure against.
+    if (tab === 'find') repaintChart();
+    if (typeof window !== 'undefined') window.scrollTo?.({ top: 0 });
+  }
+
+  function repaintChart() {
+    if (lastSeries) renderChart(root, lastSeries, state.monthlyBudget, lastCliff, lastEntry);
   }
 
   const debouncedRender = debounce(render, RECOMPUTE_DEBOUNCE_MS);
@@ -482,15 +513,62 @@ function boot(root, dataset) {
   // closure.
   bindPresets(root);
 
-  bindTabs(root, tab => {
-    state = { ...state, tab };
-    render();
-    // The chart skips painting while its panel is hidden, so coming back to
-    // tab 1 needs one repaint with a real width to measure against.
-    if (tab === 'find' && lastSeries) {
-      renderChart(root, lastSeries, state.monthlyBudget, lastCliff, lastEntry);
-    }
+  bindTabs(root, setTab);
+
+  // Buttons elsewhere on the page that switch tab: "Browse all cars" on
+  // Compare, and the compare tray on All cars.
+  root.addEventListener('click', event => {
+    const go = event.target.closest?.('[data-go-tab]');
+    if (go) setTab(go.dataset.goTab);
   });
+
+  root.querySelector('#browse-search')?.addEventListener('input', event => {
+    browseQuery = event.target.value;
+    browseLimit = BROWSE_PAGE_SIZE;
+    renderBrowseTab();
+  });
+
+  root.querySelector('#browse-filters')?.addEventListener('click', event => {
+    const chip = event.target.closest?.('[data-body]');
+    if (!chip) return;
+    browseBody = chip.dataset.body;
+    browseLimit = BROWSE_PAGE_SIZE;
+    for (const other of root.querySelectorAll('#browse-filters [data-body]')) {
+      other.setAttribute('aria-pressed', other === chip ? 'true' : 'false');
+    }
+    renderBrowseTab();
+  });
+
+  root.querySelector('#browse-list')?.addEventListener('click', event => {
+    if (event.target.closest?.('[data-browse-more]')) {
+      browseLimit += BROWSE_PAGE_SIZE;
+      renderBrowseTab();
+      return;
+    }
+    const add = event.target.closest?.('[data-add-family]');
+    if (!add) return;
+    const row = currentBrowseRows().find(r => r.familyId === add.dataset.addFamily);
+    if (!row) return;
+    state = { ...state, compare: normaliseCompare(toggleCompare(normaliseCompare(state.compare), row)) };
+    render();
+    // The list was rebuilt; keep focus on the same row's button.
+    root.querySelector(`[data-add-family="${CSS.escape(row.familyId)}"]`)?.focus();
+  });
+
+  bindHelpTips(root);
+  const sheet = bindNumbersSheet(root);
+
+  // Folded on a phone, open on a wide screen. The chart cannot measure itself
+  // while folded, so it repaints whenever it opens.
+  const chartDisclosure = root.querySelector('#chart-disclosure');
+  if (chartDisclosure) {
+    if (typeof window !== 'undefined' && window.matchMedia?.('(min-width: 900px)').matches) {
+      chartDisclosure.open = true;
+    }
+    chartDisclosure.addEventListener('toggle', () => {
+      if (chartDisclosure.open) repaintChart();
+    });
+  }
 
   bindAutocomplete(root, {
     getVehicles: () => vehicles,
@@ -537,13 +615,33 @@ function boot(root, dataset) {
   if (prefs && PREFERENCE_FIELDS.some(field => !same(state[field], defaults[field]))) {
     prefs.open = true;
   }
+  // Same rule for the fine-tuning block: a shared link that sets a deposit
+  // or a distance shows it.
+  const tuning = root.querySelector('#tuning');
+  if (tuning && TUNING_FIELDS.some(field => !same(state[field], defaults[field]))) {
+    tuning.open = true;
+  }
 
   // Written once at boot: the dataset is fetched once and never changes
   // during a session, so this does not belong in render().
   const statsEl = root.querySelector('#dataset-stats');
-  if (statsEl) {
-    statsEl.textContent = datasetStatsLine(datasetStats({ vehicles, families }));
-  }
+  const stats = datasetStats({ vehicles, families });
+  if (statsEl) statsEl.textContent = datasetStatsLine(stats);
+
+  bindHelp(root, {
+    stats,
+    // "Rates we assume" in the help screen: the rates live at the foot of
+    // Your numbers, so open that (the sheet on a phone) and unfold them.
+    onOpenRates: () => {
+      sheet.open();
+      const rates = root.querySelector('#rates-panel details');
+      if (rates) {
+        rates.open = true;
+        rates.scrollIntoView?.({ block: 'start' });
+        rates.querySelector('summary')?.focus();
+      }
+    }
+  });
 
   const slider = root.querySelector('#budgetSlider');
   if (slider) {
@@ -571,7 +669,7 @@ function boot(root, dataset) {
   // doesn't need a full recompute, just another call to renderChart with
   // the series already on hand.
   const rerenderChartForViewport = debounce(() => {
-    if (lastSeries) renderChart(root, lastSeries, state.monthlyBudget, lastCliff, lastEntry);
+    repaintChart();
     // The comparison picks two-up or three-up from the viewport too, and like
     // the chart it only re-runs on a state change without this. Deliberately
     // renderCompareBody(), never renderCompareTab(): a resize never changes
@@ -591,9 +689,6 @@ function boot(root, dataset) {
   }
 
 
-  root.querySelector('#summary-bar')?.addEventListener('click', () => {
-    root.querySelector('#afford')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
-  });
 
   render();
 }

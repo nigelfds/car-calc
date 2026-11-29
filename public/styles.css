@@ -1,77 +1,69 @@
 /* =========================================================================
-   Can I afford an EV? — design tokens
+   Car Calc — design tokens (theme B, "elegant and professional")
 
-   The subject: three ways to pay for the same car (novated lease, car loan,
-   cash), which this tool tracks like three lines on a Melbourne transit
-   map — each gets one identity colour, used consistently everywhere that
-   option appears (now: the legend; later: the crossover chart and car
-   cards). Numeric readouts use a monospaced face, a nod to a station
-   departure board — the numbers you actually came here for.
+   Three ways to pay for the same car (novated lease, car loan, cash), each
+   with one identity colour used everywhere that option appears: the verdict,
+   the chart, the car rows, the compare table. Light slate surfaces, hairline
+   borders, and one typeface family: Inter for text, Inter Tight for headings
+   and the figures a reader acts on, tabular numerals throughout so columns
+   of money line up.
+
+   The line colours were checked with the dataviz validator against #ffffff
+   and #f8fafc (lightness band, chroma floor, CVD and normal-vision separation,
+   contrast): all pass. Lease is #008a7a rather than the mock's #0f766e, which
+   fell under the chroma floor as a line; #0f766e stays as the accent for text
+   and buttons, where it reads 5.5:1 on white.
    ========================================================================= */
 
 :root {
   /* Surfaces */
-  --paper: #eef1ee;
+  --paper: #f8fafc;
   --paper-raised: #ffffff;
-  --hairline: #d3d9d2;
+  --paper-sunk: #f1f5f9;
+  --hairline: #e2e8f0;
+  --border-input: #cbd5e1;
 
-  /* Text */
-  --ink: #161b1f;
-  --ink-soft: #4b5560;
-  --ink-faint: #7a8480;
+  /* Text. --ink-faint is the lightest grey allowed for text (4.8:1 on white). */
+  --ink: #0f172a;
+  --ink-soft: #475569;
+  --ink-faint: #64748b;
 
-  /* The three "lines": novated lease, car loan, cash.
-     loan and cash were re-picked together (Task 19 review, issue 4): the
-     old navy (#2b5c86) and teal (#1f7a5c) sit only ~13 ΔE apart in OKLab
-     under normal vision — below the 15 floor a full-colour reader needs to
-     tell two hues apart — and both fall below the OKLCH chroma floor that
-     keeps a colour reading as a colour rather than a gray. loan moved to a
-     deeper, more saturated blue at nearly the same hue (chroma 0.087→0.115,
-     L 0.461→0.441); cash moved off teal entirely to a violet
-     (H 166°→302°), pushed away in hue AND lightness rather than nudged, so
-     it clears both the CVD-simulated (protan/deutan, ΔE >= 11.9) and
-     normal-vision (ΔE 19.8) separation floors against loan. Validated with
-     dataviz's validate_palette.js — all checks pass, --pairs adjacent and
-     --pairs all, since any two lines can end up adjacent on the chart). */
-  --line-lease: #b96a1e;
-  --line-lease-bg: #f7e9d8;
-  --line-loan: #10558f;
-  --line-loan-bg: #d8e6f5;
-  --line-cash: #8f59d1;
-  --line-cash-bg: #e8e0f9;
+  /* The accent: links, the selected tab, primary buttons, focus. */
+  --accent: #0f766e;
+  --accent-strong: #115e59;
+  --accent-tint: #f0fdfa;
+  --accent-ink: #134e4a;
+
+  /* The three lines: novated lease, car loan, cash. */
+  --line-lease: #008a7a;
+  --line-lease-bg: #e6f6f3;
+  --line-loan: #4338ca;
+  --line-loan-bg: #eef0fd;
+  --line-cash: #b45309;
+  --line-cash-bg: #fdf3e7;
 
   /* System */
-  --warn: #9c2f22;
-  --warn-bg: #f6e2de;
-  --focus-ring: #2b5c86;
+  --warn: #b91c1c;
+  --warn-bg: #fef2f2;
+  --focus-ring: #0f766e;
 
   /* Type */
-  --font-text: 'IBM Plex Sans', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
-  --font-mono: 'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace;
+  --font-text: 'Inter', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-display: 'Inter Tight', 'Inter', ui-sans-serif, system-ui, sans-serif;
+  /* Was IBM Plex Mono. Theme B keeps figures in the text face with tabular
+     numerals instead, so --font-mono now names "the face figures use". */
+  --font-mono: 'Inter', ui-sans-serif, system-ui, sans-serif;
 
   /* The type scale. Six steps, and nothing outside them.
-
-     This page had accumulated 24 distinct font sizes across 60 declarations —
-     0.66, 0.68, 0.7, 0.72, 0.75, 0.78, 0.8, 0.82, 0.85rem all in play at once,
-     which is nine ways of saying "smaller than body" and no way of telling them
-     apart. A single car card used eight of them. Sizes that close together do
-     not read as hierarchy, they read as drift.
-     Six steps at roughly a 1.15 ratio, on the 16px root (rem tracks the root
-     element, so setting body below does not move them):
-       display  24px  the wordmark, and nothing else
-       xl       20px  the one headline that carries the answer
-       lg       17px  section headings, card titles, the verdict's three figures
+       display  28px  page titles on a wide screen
+       xl       22px  the one headline that carries the answer
+       lg       17px  section headings, the verdict's three figures
        md       15px  body: prose, inputs, the figure a reader acts on
-       sm       13px  labels, secondary lines, notes, most of the interface
-       xs       11px  eyebrows, captions, units, provenance
-     Where two things share a step, weight and colour separate them — a label at
-     500/ink-soft against its hint at 400/ink-faint. That is a firmer hierarchy
-     than a 1px size difference nobody can see.
-     The four sizes inside .crossover-chart are deliberately NOT on this scale:
-     they are SVG viewBox units scaled by the chart's own transform, and two are
-     paired with hand-measured character widths in ui/crossover-chart.js. */
-  --text-display: 1.5rem;
-  --text-xl: 1.25rem;
+       sm       13px  labels, secondary lines, notes
+       xs       11px  eyebrows, captions, units
+     The sizes inside .crossover-chart are SVG viewBox units, not this scale. */
+  --text-display: 1.75rem;
+  --text-xl: 1.375rem;
   --text-lg: 1.0625rem;
   --text-md: 0.9375rem;
   --text-sm: 0.8125rem;
@@ -84,7 +76,12 @@
   --space-4: 1rem;
   --space-5: 1.5rem;
   --space-6: 2rem;
-  --radius: 10px;
+  --radius: 8px;
+  --radius-sm: 6px;
+
+  /* Phone chrome heights, so the page can leave room for them. */
+  --tabbar-h: 60px;
+  --budgetbar-h: 76px;
 
   color-scheme: light;
 }
@@ -106,6 +103,7 @@ body {
   font-family: var(--font-text);
   font-size: var(--text-md);
   line-height: 1.5;
+  font-variant-numeric: tabular-nums;
   -webkit-font-smoothing: antialiased;
 }
 
@@ -117,7 +115,8 @@ img, svg { display: block; max-width: 100%; }
 
 button { font: inherit; }
 
-a { color: var(--line-loan); }
+a { color: var(--accent); }
+a:hover { color: var(--accent-strong); }
 
 /* Numeric / data readouts get the mono face throughout */
 input[type='number'],
@@ -154,202 +153,6 @@ input[type='date'],
     transition-duration: 0.001ms !important;
     scroll-behavior: auto !important;
   }
-}
-
-/* =========================================================================
-   Header
-   ========================================================================= */
-
-/* No border-bottom here: the tablist (the header's last child — see
-   index.html) supplies the header's terminating edge instead, via its own
-   border-bottom below, so the selected tab's underline can be the last
-   line before <main> rather than fighting a second hairline immediately
-   under it. */
-.site-header {
-  background: var(--paper-raised);
-}
-
-.site-header__inner {
-  max-width: 1200px;
-  margin: 0 auto;
-  padding: var(--space-5) var(--space-4) var(--space-4);
-  /* Titles left, provenance right. Stacks on narrow screens rather than
-     squeezing the stats into a column too thin to read. */
-  display: flex;
-  flex-wrap: wrap;
-  align-items: baseline;
-  justify-content: space-between;
-  gap: var(--space-2) var(--space-5);
-}
-
-.site-header__titles { min-width: min(100%, 28ch); }
-
-/* How much data stands behind the answers, and how fresh it is. Quiet: it is
-   provenance, not a headline. */
-.site-header__stats {
-  margin: 0;
-  font-family: var(--font-mono);
-  font-size: var(--text-xs);
-  color: var(--ink-faint);
-  text-align: right;
-}
-
-@media (max-width: 599px) {
-  .site-header__stats { text-align: left; }
-}
-
-.wordmark {
-  display: flex;
-  align-items: center;
-  gap: var(--space-3);
-  margin: 0;
-  font-size: var(--text-display);
-  font-weight: 700;
-  letter-spacing: -0.01em;
-}
-
-/* The mark: an EV outline with a charging bolt, inside three rings in the
-   lease, loan and cash line colours.
-   logo.svg's viewBox is cropped to the drawn circle, so the image fills the
-   round frame with no offsets. Fixed size, so the header never reflows once
-   the image loads. */
-.wordmark__logo {
-  flex: 0 0 auto;
-  display: block;
-  width: 3.25rem;
-  height: 3.25rem;
-  border-radius: 50%;
-  overflow: hidden;
-  background: var(--paper-raised);
-}
-
-.wordmark__logo img {
-  display: block;
-  width: 100%;
-  height: 100%;
-}
-
-.wordmark__mark {
-  color: var(--line-lease);
-}
-
-.site-header__subhead {
-  margin: var(--space-1) 0 0;
-  color: var(--ink-soft);
-  font-size: var(--text-md);
-  max-width: 46ch;
-}
-
-/* The route-map fragment: three lines meeting, the visual signature that
-   recurs wherever the three payment options are compared. */
-.route-rule {
-  display: flex;
-  height: 4px;
-  max-width: 1200px;
-  margin: 0 auto;
-}
-
-.route-rule__seg { flex: 1; }
-.route-rule__seg--lease { background: var(--line-lease); }
-.route-rule__seg--loan { background: var(--line-loan); }
-.route-rule__seg--cash { background: var(--line-cash); }
-
-/* =========================================================================
-   Layout — mobile-first stack, three columns from 900px
-   ========================================================================= */
-
-.sections {
-  max-width: 1200px;
-  margin: 0 auto;
-  padding: var(--space-4);
-  display: flex;
-  flex-direction: column;
-  gap: var(--space-5);
-}
-
-.sections > section,
-.sections__flow > section {
-  background: var(--paper-raised);
-  border: 1px solid var(--hairline);
-  border-radius: var(--radius);
-  padding: var(--space-5);
-}
-
-/* Steps 2 and 3, stacked. On mobile this is a transparent pass-through: the
-   wrapper repeats .sections' own column + gap, so the three cards read as one
-   evenly spaced stack exactly as before. It earns its keep at 900px, below. */
-.sections__flow {
-  display: flex;
-  flex-direction: column;
-  gap: var(--space-5);
-  /* Grid items floor at min-content width; without this the chart's wide
-     geometry inside step 2 could push the column past its 1fr share. */
-  min-width: 0;
-}
-
-@media (min-width: 900px) {
-  .sections {
-    display: grid;
-    /* Two columns, not three. Step 1 stays a fixed rail — it is a form, and a
-       form does not get better with more width — and step 2 takes the rest.
-       Measured before changing: three columns gave steps 2 and 3 just 293px each
-       at a 900px container, narrower than a phone, and 483px at 1280px. The
-       chart needs 620px of container for its wide geometry, so under three
-       columns it was compact at every realistic desktop width; under two it goes
-       wide from a ~970px page up (the column loses 250px to the rail, 32px of
-       page padding, the 16px gap and 48px of its own padding, so 620 + 346).
-       Step 3 spans both columns below, where the shortlist can use the whole
-       width instead of a 293px slot — which also disposes of the ~400-500px of
-       dead column that sat beside it, since the two tall panels are no longer
-       trying to be the same height as a short form. */
-    grid-template-columns: 250px 1fr;
-    gap: 1rem;
-    align-items: start;
-  }
-
-  /* Step 3 used to span both columns on its own grid row, which meant it began
-     below the taller of steps 1 and 2 — and step 1 is the one that grows, by
-     several hundred pixels, every time the reader opens one of its <details>.
-     Expanding the options pushed the shortlist off the fold even though step 2,
-     the thing it belongs under, had not moved at all. Wrapping 2 and 3 in
-     .sections__flow takes step 3 out of the grid's row sizing entirely: the
-     wrapper is the single column-2 item, and inside it the shortlist simply
-     follows step 2's bottom edge at the same width, whatever step 1 does. */
-  .sections__flow {
-    gap: 1rem;
-  }
-}
-
-.section-heading {
-  display: flex;
-  /* Centred, not baseline: the step number is now a filled disc rather than
-     a text-sized outline, so baseline alignment would hang it below the
-     heading's cap height. */
-  align-items: center;
-  gap: var(--space-3);
-  margin: 0 0 var(--space-4);
-  font-size: var(--text-lg);
-  font-weight: 600;
-}
-
-/* The three steps are the app's spine — you answer 1, read 2, choose from 3 —
-   so the numerals are a filled disc rather than a faint outline. Deliberately
-   monochrome: the orange/blue/purple in the header rule already means
-   lease/loan/cash, and reusing those hues here would imply a mapping between
-   step and payment option that does not exist. */
-.section-heading__eyebrow {
-  flex: 0 0 auto;
-  display: inline-grid;
-  place-items: center;
-  width: 1.7em;
-  height: 1.7em;
-  font-family: var(--font-mono);
-  font-size: var(--text-md);
-  font-weight: 600;
-  line-height: 1;
-  color: var(--paper-raised);
-  background: var(--ink);
-  border-radius: 50%;
 }
 
 /* =========================================================================
@@ -1616,187 +1419,11 @@ input[type='date'],
   list-style: none;
 }
 
-/* =========================================================================
-   Sticky mobile summary bar — visible only below 900px
-   ========================================================================= */
-
-/* A <button> since item 28, so the scroll it performs has a keyboard path. The
-   first three declarations undo what being a button brings with it — a shrink-to
-   -fit box, a platform border, and centred text — none of which this full-width
-   bar wants. `font: inherit` is already handled by the base reset. */
-.summary-bar {
-  width: 100%;
-  border: none;
-  text-align: left;
-  position: sticky;
-  bottom: 0;
-  left: 0;
-  right: 0;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: var(--space-3);
-  padding: var(--space-3) var(--space-4);
-  background: var(--ink);
-  color: var(--paper-raised);
-  font-size: var(--text-sm);
-  font-weight: 500;
-  cursor: pointer;
-  box-shadow: 0 -2px 12px rgba(0, 0, 0, 0.12);
-}
-
-/* Same rule as the verdict tiles: the bar names a winning option in words, so
-   its one piece of colour has to be that option's own. The modifier is written
-   by ui/app.js's renderSummaryBar.
-
-   The pale tints rather than the line colours, though: this bar's ground is
-   --ink, and --line-loan (#10558f) on #161b1f is two dark colours on top of
-   each other. The tints were mixed to sit against paper, but as a foreground
-   on near-black they are exactly what a small glyph needs, and they keep
-   enough hue to still read as orange/blue/purple. */
-.summary-bar--novated { --option-tint: var(--line-lease-bg); }
-.summary-bar--loan { --option-tint: var(--line-loan-bg); }
-.summary-bar--upfront { --option-tint: var(--line-cash-bg); }
-
-/* Fallback for the states that name no winner at all — no salary entered yet,
-   or nothing reachable — where the arrow belongs to no option. */
-.summary-bar__arrow { color: var(--option-tint, var(--paper)); font-weight: 700; }
-
-@media (min-width: 900px) {
-  .summary-bar { display: none; }
-}
-
-/* =========================================================================
-   Footer
-   ========================================================================= */
-
-.site-footer {
-  max-width: 1200px;
-  margin: 0 auto;
-  padding: var(--space-5) var(--space-4) var(--space-6);
-  color: var(--ink-soft);
-  font-size: var(--text-sm);
-  text-align: center;
-}
-
-.site-footer p { margin: 0; }
-
-/* Selector carries the element too, so it out-specifies `.site-footer p`
-   above without reaching for !important. */
-.site-footer p.site-footer__colophon {
-  margin-top: var(--space-2);
-  color: var(--ink-faint);
-}
-
-/* Same reasoning as .site-footer__colophon above: without its own
-   margin-top this paragraph sits flush against the colophon line rather
-   than reading as a third, separate line. */
-.site-footer p.site-footer__credits {
-  margin-top: var(--space-2);
-}
-
-/* =========================================================================
-   Tabs — "Find a car" / "Compare". Task 6 built the roving-tabindex
-   behaviour (ui/tabs.js) and the markup. Originally styled as a bare strip
-   between </header> and <main>; moved into <header class="site-header">
-   (index.html) as header furniture instead — it now sits right after
-   .route-rule and supplies the header's own terminating edge, rather than
-   reading as scaffolding bolted on below a header that already looked
-   finished on its own.
-   ========================================================================= */
-
-.tablist {
-  display: flex;
-  gap: var(--space-2);
-  max-width: 1200px;
-  margin: 0 auto;
-  /* No horizontal padding: .tab-button's own padding-left already supplies
-     a var(--space-4) inset. .site-header__inner and .sections share this
-     same max-width + `margin: 0 auto`, so their content also starts one
-     var(--space-4) in from the shared box edge — giving the tablist a
-     second var(--space-4) of its own, on top of the button's, is exactly
-     what put the first tab's label one --space-4 further in than the
-     wordmark above it and the cards below it. */
-  padding: var(--space-3) 0 0;
-  /* The header's terminating edge (.site-header no longer carries its own
-     border-bottom) — so the selected tab's underline below is the last
-     line before <main>, not a second hairline stacked under an existing
-     one. */
-  border-bottom: 1px solid var(--hairline);
-}
-
-.tab-button {
-  padding: var(--space-3) var(--space-4);
-  border: none;
-  /* Invisible on the unselected/transparent-fill buttons, but gives the
-     selected tab's --paper fill (below) rounded top corners, so it reads
-     as a distinct tab shape poking up into the header rather than a flat
-     rectangle. */
-  border-radius: var(--radius) var(--radius) 0 0;
-  /* Sits on the tablist's own hairline rather than adding a second one, so a
-     selected tab's border below can replace it exactly rather than stacking
-     on top of it. */
-  margin-bottom: -1px;
-  border-bottom: 3px solid transparent;
-  background: none;
-  font-size: var(--text-md);
-  font-weight: 500;
-  color: var(--ink-soft);
-  cursor: pointer;
-}
-
-.tab-button:hover { color: var(--ink); }
-
-/* Colour is not the identity channel here — a reader in greyscale, or one
-   who cannot tell --ink from --ink-soft at a glance, still gets a heavier
-   weight, a solid underline, AND a filled shape: the selected tab's own
-   background switches from the header's --paper-raised to --paper — the
-   page body's own background colour — so it visually reads as part of the
-   page reaching up into the header, not just a coloured label. Three
-   non-colour channels for one state, on purpose. aria-selected (not a
-   class) because applyTab (ui/tabs.js) sets the attribute directly; this
-   only reads it. */
-.tab-button[aria-selected="true"] {
-  background: var(--paper);
-  color: var(--ink);
-  font-weight: 700;
-  border-bottom-color: var(--ink);
-}
-
-/* The hiding bug: #panel-find carries `class="tab-panel sections"`, and
-   .sections sets `display: flex` (and `display: grid` from 900px). An
-   author-origin declaration always beats the user-agent `[hidden] {
-   display: none }` rule, at any specificity, so plain `.sections` alone
-   never actually hid the Find panel — it stayed laid out, stacked above
-   whichever panel was "showing". #panel-compare never had the problem
-   because it carries only `tab-panel` and wraps its own content in a
-   separate `.sections` div (`#compare-panel`, below).
-   `.sections` alone is one class in specificity terms (0,1,0);
-   `.tab-panel[hidden]` combines a class and an attribute selector (0,2,0),
-   which outranks it regardless of source order — and regardless of how
-   many more display-setting classes a future panel picks up, since it
-   would need two of them at once to tie. Same fix pattern as
-   `.phev-options[hidden]` above, generalised from one class to any. */
-.tab-panel[hidden] { display: none; }
 
 /* =========================================================================
    Compare tab — Tasks 5-9 built the behaviour; this is its only styling.
    ========================================================================= */
 
-/* #compare-panel reuses `.sections` for the max-width/padding/gap it shares
-   with the Find tab's own wrapper — but the Find tab's `.sections` grid
-   (900px+, see the Layout section above) was built for *three* section
-   children (a 250px rail, a 1fr column, and a full-width row), sized and
-   spanned accordingly. #compare-panel holds exactly one section. Left
-   alone, that section would simply land in the grid's first cell — the
-   250px rail — and the whole tab would run in a phone-width column on a
-   1280px screen. An id selector (1,0,0) always outranks a class (0,1,0), so
-   `#compare-panel` overrides `.sections` here regardless of viewport,
-   dropping the grid back to a plain block — and the one child section is
-   free to lay itself out using its own full width. */
-@media (min-width: 900px) {
-  #compare-panel { display: block; }
-}
 
 /* Slots — up to three search boxes, one per car. Stacked on a phone; three
    across from the same 701px point the row-count breakpoint below uses, so
@@ -2226,7 +1853,11 @@ input[type='date'],
    introduced here.
    ========================================================================= */
 
-.credits-main {
+.credits-/* Footer at the foot of the screen on a short page (Compare with one car). */
+body { display: flex; flex-direction: column; min-height: 100dvh; }
+body > main { flex: 1 0 auto; width: 100%; }
+
+main {
   max-width: 1200px;
   margin: 0 auto;
   padding: var(--space-4);
@@ -2296,4 +1927,1169 @@ input[type='date'],
 
 .credits-back {
   margin: 0;
+}
+
+/* =========================================================================
+   Theme B — header, tabs, layout and the components the 2026 refresh added.
+   Phones first; the wide layout starts at 900px, the same breakpoint the
+   chart uses to pick its representation.
+   ========================================================================= */
+
+h1, h2, h3, h4 { font-family: var(--font-display); letter-spacing: -0.015em; }
+
+.tab-panel[hidden] { display: none; }
+
+/* ---- Header ------------------------------------------------------------ */
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 30;
+  background: var(--paper-raised);
+  border-bottom: 1px solid var(--hairline);
+}
+
+.site-header__inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  min-height: 56px;
+  padding: 0 var(--space-2) 0 var(--space-4);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--ink);
+  text-decoration: none;
+}
+.brand:hover { color: var(--ink); }
+.brand__logo { width: 32px; height: 32px; }
+.brand__name {
+  font-family: var(--font-display);
+  font-size: 1.125rem;
+  font-weight: 600;
+  letter-spacing: -0.015em;
+}
+
+.region-pill {
+  height: 22px;
+  padding: 0 8px;
+  display: inline-flex;
+  align-items: center;
+  border-radius: 4px;
+  background: var(--paper-sunk);
+  font-size: var(--text-xs);
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+}
+
+.help-button {
+  margin-left: auto;
+  min-width: 44px;
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 0 var(--space-2);
+  border: 0;
+  background: none;
+  color: var(--ink-soft);
+  font-size: 0.875rem;
+  font-weight: 500;
+  cursor: pointer;
+}
+.help-button:hover { color: var(--accent); }
+.help-button__label { display: none; }
+
+/* ---- Tabs: a bottom bar on a phone, a pill row in the header from 900px -- */
+
+.tablist {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 40;
+  height: calc(var(--tabbar-h) + env(safe-area-inset-bottom, 0px));
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+  display: flex;
+  background: var(--paper-raised);
+  border-top: 1px solid var(--hairline);
+}
+
+.tab-button {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--ink-faint);
+  font-size: 0.75rem;
+  font-weight: 500;
+  cursor: pointer;
+}
+.tab-button:hover { color: var(--ink); }
+/* Three channels for one state: colour, weight and a rule. */
+.tab-button[aria-selected="true"] {
+  color: var(--accent);
+  font-weight: 600;
+  box-shadow: inset 0 2px 0 var(--accent);
+}
+
+@media (min-width: 900px) {
+  .site-header__inner {
+    min-height: 60px;
+    padding: 0 var(--space-5);
+    gap: 28px;
+  }
+  .brand { gap: 10px; }
+  .brand__logo { width: 34px; height: 34px; }
+  .region-pill { margin-left: -18px; }
+  .tablist {
+    position: static;
+    height: auto;
+    padding: 0;
+    flex: 1;
+    align-self: stretch;
+    gap: 24px;
+    background: none;
+    border: 0;
+  }
+  .tab-button {
+    flex: none;
+    flex-direction: row;
+    min-height: 60px;
+    font-size: 0.875rem;
+    color: var(--ink-soft);
+  }
+  .tab-button__icon { display: none; }
+  .tab-button[aria-selected="true"] { box-shadow: inset 0 -2px 0 var(--accent); }
+  .help-button { margin-left: 0; }
+  .help-button__label { display: inline; }
+}
+
+/* ---- Page frame -------------------------------------------------------- */
+
+/* Footer at the foot of the screen on a short page (Compare with one car). */
+body { display: flex; flex-direction: column; min-height: 100dvh; }
+body > main { flex: 1 0 auto; width: 100%; }
+
+main {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: var(--space-4) var(--space-4) var(--space-5);
+}
+
+@media (max-width: 899px) {
+  /* Room for the fixed tab bar, and on Find a car for the budget bar too. */
+  body { padding-bottom: calc(var(--tabbar-h) + env(safe-area-inset-bottom, 0px)); }
+  body:has(#panel-find:not([hidden])) {
+    padding-bottom: calc(var(--tabbar-h) + var(--budgetbar-h) + env(safe-area-inset-bottom, 0px));
+  }
+  body.sheet-open { overflow: hidden; }
+}
+
+@media (min-width: 900px) {
+  main { padding: 28px var(--space-5); }
+}
+
+.skeleton-note { color: var(--ink-faint); font-size: var(--text-sm); }
+
+.link-button {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--accent);
+  font-size: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+.link-button:hover { color: var(--accent-strong); text-decoration: underline; }
+
+.icon-button {
+  width: 44px;
+  height: 44px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 0;
+  border-radius: var(--radius-sm);
+  background: none;
+  color: var(--ink-soft);
+  cursor: pointer;
+}
+.icon-button:hover { background: var(--paper-sunk); color: var(--ink); }
+
+.button {
+  min-height: 44px;
+  padding: 0 var(--space-4);
+  border: 1px solid var(--border-input);
+  border-radius: var(--radius-sm);
+  background: var(--paper-raised);
+  color: var(--ink);
+  font-size: 0.9375rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+.button--primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+.button--primary:hover { background: var(--accent-strong); }
+.button--block { width: 100%; }
+
+.section-head, .page-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 2px var(--space-3);
+  margin-bottom: var(--space-3);
+}
+.section-title, .page-title {
+  margin: 0;
+  font-size: 1.0625rem;
+  font-weight: 600;
+}
+.page-title { font-size: var(--text-xl); letter-spacing: -0.02em; }
+.section-sub, .page-sub {
+  margin: 0;
+  flex: 1 1 auto;
+  font-size: 0.75rem;
+  color: var(--ink-faint);
+}
+.section-head__action, .page-head .link-button { margin-left: auto; font-size: 0.875rem; }
+.section-intro { margin: 0 0 var(--space-4); color: var(--ink-soft); font-size: var(--text-sm); max-width: 62ch; }
+
+@media (min-width: 900px) {
+  .section-title { font-size: 1.25rem; }
+  .page-title { font-size: var(--text-display); }
+}
+
+/* ---- Find a car: results first, numbers in a sheet ---------------------- */
+
+.find-layout {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.find-results {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+  min-width: 0;
+}
+
+.numbers-summary {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  width: 100%;
+  min-height: 44px;
+  padding: 0 0 var(--space-3);
+  border: 0;
+  border-bottom: 1px solid var(--hairline);
+  background: none;
+  text-align: left;
+  font-size: 0.875rem;
+  color: var(--ink-soft);
+  cursor: pointer;
+}
+.numbers-summary__text { flex: 1; display: flex; flex-wrap: wrap; gap: 4px 12px; }
+.numbers-summary__text b { font-weight: 600; color: var(--ink); }
+.numbers-summary__edit { font-weight: 600; color: var(--accent); }
+
+.numbers-sheet { display: none; }
+
+.numbers-sheet__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2);
+}
+.numbers-sheet__title { margin: 0; font-size: 1.0625rem; font-weight: 600; }
+
+@media (max-width: 899px) {
+  .numbers-sheet.is-open {
+    position: fixed;
+    inset: 0;
+    z-index: 60;
+    display: flex;
+    flex-direction: column;
+    background: var(--paper-raised);
+  }
+  .numbers-sheet__head {
+    flex: none;
+    min-height: 56px;
+    padding: 0 var(--space-2) 0 var(--space-4);
+    border-bottom: 1px solid var(--hairline);
+  }
+  .numbers-sheet__body {
+    flex: 1;
+    min-height: 0;
+    overflow-y: auto;
+    padding: var(--space-4);
+    overscroll-behavior: contain;
+  }
+  .numbers-sheet__foot {
+    flex: none;
+    padding: var(--space-3) var(--space-4) calc(var(--space-3) + env(safe-area-inset-bottom, 0px));
+    border-top: 1px solid var(--hairline);
+  }
+}
+
+@media (min-width: 900px) {
+  .find-layout {
+    display: grid;
+    grid-template-columns: 320px minmax(0, 1fr);
+    gap: 28px;
+    align-items: start;
+  }
+  .numbers-summary { display: none; }
+  .numbers-sheet {
+    display: block;
+    position: sticky;
+    top: 84px;
+    max-height: calc(100vh - 100px);
+    overflow-y: auto;
+    padding: var(--space-4);
+    background: var(--paper-raised);
+    border: 1px solid var(--hairline);
+    border-radius: var(--radius);
+  }
+  .numbers-sheet__close, .numbers-sheet__foot { display: none; }
+  .numbers-sheet__head { margin-bottom: var(--space-3); }
+}
+
+/* ---- Form fields -------------------------------------------------------- */
+
+.field-group + .field-group { margin-top: 0; }
+.field-group {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  padding-bottom: var(--space-4);
+}
+.field-group__title {
+  margin: 0;
+  font-family: var(--font-text);
+  font-size: var(--text-xs);
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ink-faint);
+}
+.field-group--fold {
+  gap: 0;
+  padding: 0;
+  border-top: 1px solid var(--hairline);
+}
+.field-group--fold:last-of-type { border-bottom: 1px solid var(--hairline); }
+.field-group--fold > summary {
+  min-height: 48px;
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  list-style: none;
+  cursor: pointer;
+  font-size: 0.875rem;
+  font-weight: 600;
+  letter-spacing: 0;
+  text-transform: none;
+  color: var(--ink);
+}
+.field-group--fold > summary::-webkit-details-marker { display: none; }
+.field-group--fold > summary::after {
+  content: '';
+  margin-left: auto;
+  width: 8px;
+  height: 8px;
+  border-right: 1.5px solid var(--ink-faint);
+  border-bottom: 1.5px solid var(--ink-faint);
+  transform: rotate(45deg) translateY(-3px);
+  transition: transform 0.15s;
+}
+.field-group--fold[open] > summary::after { transform: rotate(-135deg) translate(-2px, -1px); }
+.field-group--fold[open] { padding-bottom: var(--space-4); }
+.field-group--fold > .field + .field,
+.field-group--fold > .field + .field--choices,
+.field-group--fold > .field--choices + .field,
+.field-group--fold > .field + .phev-options { margin-top: var(--space-4); }
+.field-group__optional {
+  font-size: var(--text-xs);
+  font-weight: 500;
+  color: var(--ink-faint);
+  letter-spacing: 0.02em;
+}
+
+/* A label with its (i) beside it. */
+.field__label-row {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  min-width: 0;
+}
+.field label:not(.checkbox):not(.chip),
+.field__label,
+.field--choices legend {
+  display: block;
+  margin: 0;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--ink);
+}
+.field > label:not(.chip) { margin-bottom: 6px; }
+.field__label-row + .segmented { margin-top: 6px; }
+
+/* Label left, control right, help note full width underneath. */
+.field--row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  column-gap: var(--space-3);
+}
+.field--row > .field__input,
+.field--row > input[type="date"] { width: 136px; }
+.field--row > .field__echo,
+.field--row > .help-note { grid-column: 1 / -1; }
+.field--row > .field__echo { text-align: right; }
+
+.field input:not([type="checkbox"]):not([type="range"]),
+.field select {
+  height: 38px;
+  padding: 0 10px;
+  border: 1px solid var(--border-input);
+  border-radius: var(--radius-sm);
+  background: var(--paper-raised);
+  font-family: var(--font-text);
+  font-size: 0.9375rem;
+  font-weight: 500;
+}
+.field__input {
+  height: 38px;
+  border: 1px solid var(--border-input);
+  border-radius: var(--radius-sm);
+  background: var(--paper-raised);
+  padding-inline: 10px;
+}
+.field__input input:not([type="checkbox"]) {
+  height: 36px;
+  border: 0 !important;
+  padding: 0 2px !important;
+  background: transparent !important;
+  text-align: right;
+}
+.field__input:focus-within { border-color: var(--accent); background: var(--paper-raised); }
+.field__prefix, .field__suffix { font-family: var(--font-text); }
+.field__echo { font-family: var(--font-text); }
+
+.field__hint { font-size: 0.75rem; color: var(--ink-faint); }
+
+/* Segmented control: one choice of several, all visible. */
+.segmented {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(0, 1fr);
+  border: 1px solid var(--border-input);
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+}
+.segmented .preset {
+  justify-content: center;
+  height: 38px;
+  padding: 0;
+  border: 0;
+  border-right: 1px solid var(--border-input);
+  border-radius: 0;
+  background: var(--paper-raised);
+  color: var(--ink-soft);
+  font-size: var(--text-sm);
+  font-weight: 500;
+  align-items: center;
+}
+.segmented .preset:last-child { border-right: 0; }
+.segmented .preset.is-active { background: var(--ink); color: #fff; font-weight: 600; }
+
+.preset {
+  border-color: var(--border-input);
+  background: var(--paper-raised);
+  border-radius: var(--radius-sm);
+  padding: 0.35em 0.65em;
+}
+.preset.is-active { background: var(--ink); border-color: var(--ink); color: #fff; }
+.preset.is-active .preset__value { color: #cbd5e1; }
+
+/* Body-type chips: checkboxes that look like toggles. */
+.chip-row { display: flex; flex-wrap: wrap; gap: var(--space-2); margin-top: 6px; }
+.chip {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  height: 34px;
+  padding: 0 14px;
+  border: 1px solid var(--border-input);
+  border-radius: 999px;
+  background: var(--paper-raised);
+  font-size: var(--text-sm);
+  font-weight: 500;
+  color: var(--ink-soft);
+  cursor: pointer;
+}
+.chip input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.chip:has(input:checked) { background: var(--ink); border-color: var(--ink); color: #fff; }
+.chip:has(input:focus-visible) { outline: 3px solid var(--focus-ring); outline-offset: 2px; }
+
+/* Switch: a checkbox drawn as an on/off toggle. */
+input.switch {
+  appearance: none;
+  -webkit-appearance: none;
+  position: relative;
+  width: 44px;
+  height: 26px;
+  margin: 0;
+  border-radius: 999px;
+  background: var(--border-input);
+  cursor: pointer;
+  transition: background 0.15s;
+}
+input.switch::after {
+  content: '';
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.25);
+  transition: transform 0.15s;
+}
+input.switch:checked { background: var(--accent); }
+input.switch:checked::after { transform: translateX(18px); }
+
+.phev-options { border-left-color: var(--hairline); }
+
+/* ---- Help tips: an (i) beside a label opens a note inline ---------------- */
+
+.help-tip {
+  position: relative;
+  flex: none;
+  width: 20px;
+  height: 20px;
+  display: inline-grid;
+  place-items: center;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: none;
+  color: var(--ink-faint);
+  cursor: pointer;
+}
+.help-tip:not(.help-tip--text)::before {
+  content: 'i';
+  width: 16px;
+  height: 16px;
+  display: grid;
+  place-items: center;
+  border: 1.5px solid currentColor;
+  border-radius: 50%;
+  font-family: var(--font-display);
+  font-size: 10px;
+  font-weight: 700;
+  line-height: 1;
+}
+/* 20px drawn, 32px to tap. */
+.help-tip::after {
+  content: '';
+  position: absolute;
+  inset: -6px;
+}
+.help-tip:hover, .help-tip[aria-expanded="true"] { color: var(--accent); }
+.help-tip--text {
+  width: auto;
+  height: auto;
+  display: inline;
+  color: var(--accent);
+  font-size: 0.875rem;
+  font-weight: 600;
+  text-align: left;
+}
+.help-tip--text:hover { text-decoration: underline; }
+
+.help-note {
+  margin: var(--space-2) 0 0;
+  padding: 10px 12px;
+  border-left: 3px solid var(--accent);
+  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+  background: var(--accent-tint);
+  color: var(--accent-ink);
+  font-size: var(--text-sm);
+  line-height: 1.5;
+  max-width: 62ch;
+}
+.help-note[hidden] { display: none; }
+.help-note strong { color: var(--accent-ink); }
+
+/* ---- Budget slider: docked above the tab bar on a phone ------------------ */
+
+.budget-slider {
+  margin: 0;
+  padding: 10px var(--space-4) 8px;
+  background: var(--paper-raised);
+}
+.budget-slider__head { margin-bottom: 0; }
+.budget-slider label { font-size: var(--text-sm); color: var(--ink-soft); }
+.budget-slider output {
+  font-family: var(--font-display);
+  font-size: 1.125rem;
+  font-weight: 600;
+}
+.budget-slider input[type='range'] {
+  height: 32px;
+  margin: 0;
+  accent-color: var(--accent);
+}
+.budget-slider .help-note { margin-bottom: var(--space-2); }
+
+@media (max-width: 899px) {
+  .budget-slider {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: calc(var(--tabbar-h) + env(safe-area-inset-bottom, 0px));
+    z-index: 35;
+    border-top: 1px solid var(--hairline);
+  }
+  /* The note opens upwards so it does not push the slider off the bar. */
+  .budget-slider .help-note {
+    position: absolute;
+    left: var(--space-4);
+    right: var(--space-4);
+    bottom: 100%;
+    max-width: none;
+    box-shadow: 0 -4px 16px rgba(15, 23, 42, 0.08);
+  }
+}
+
+@media (min-width: 900px) {
+  .budget-slider {
+    padding: var(--space-3) var(--space-4) var(--space-2);
+    border: 1px solid var(--hairline);
+    border-radius: var(--radius);
+  }
+  .budget-slider output { font-size: 1.375rem; }
+}
+
+/* ---- Verdict: a headline and three figures in one ruled table ----------- */
+
+#afford { display: flex; flex-direction: column; gap: var(--space-3); }
+
+.verdict-panel { min-height: 0; }
+.verdict-panel .winner { display: flex; flex-direction: column; gap: 4px; }
+.verdict-panel .winner::before { display: none; }
+.verdict-panel .winner__example { order: -2; color: var(--warn); }
+.verdict-panel .winner__commitment {
+  order: -1;
+  margin: 0;
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: var(--ink-faint);
+}
+.verdict-panel .winner__headline {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+}
+.verdict-panel .detail { margin-top: var(--space-2); font-size: 0.75rem; color: var(--ink-faint); }
+.verdict-panel .totals {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0;
+  margin-top: var(--space-3);
+  background: var(--paper-raised);
+  border: 1px solid var(--hairline);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+.verdict-panel .total {
+  gap: 4px;
+  padding: 12px;
+  border: 0;
+  border-right: 1px solid var(--hairline);
+  border-radius: 0;
+  box-shadow: inset 0 3px 0 var(--option-line);
+  min-width: 0;
+}
+.verdict-panel .total:last-child { border-right: 0; }
+.verdict-panel .total span { font-size: 0.75rem; font-weight: 500; }
+.verdict-panel .total strong {
+  font-family: var(--font-display);
+  font-size: 1.1875rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+.verdict-panel .total.is-winner { background: var(--paper-raised); border-color: var(--hairline); }
+.verdict-panel .total.is-winner > span:first-child::after {
+  content: 'Best';
+  margin-left: 6px;
+  padding: 1px 6px;
+  border-radius: 4px;
+  background: var(--option-tint);
+  color: var(--ink);
+  font-size: 0.625rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+.verdict-panel .total__blocker { font-family: var(--font-text); font-size: 0.6875rem; }
+.verdict-panel .total__parts li { font-size: 0.6875rem; }
+.verdict-panel .total.is-winner .total__parts li { font-size: 0.75rem; }
+
+@media (max-width: 599px) {
+  /* Three columns of 118px have no room for the small print; each car row
+     carries the same detail for a real car. */
+  .verdict-panel .total__parts { display: none; }
+  .verdict-panel .total.is-winner > span:first-child::after { display: none; }
+}
+
+@media (min-width: 900px) {
+  .verdict-panel .winner__headline { font-size: 1.875rem; letter-spacing: -0.025em; }
+  .verdict-panel .winner__commitment { font-size: var(--text-sm); }
+  .verdict-panel .total { padding: 16px; }
+  .verdict-panel .total strong { font-size: 1.5rem; }
+}
+
+.ways-help { font-size: 0.875rem; }
+
+/* ---- Chart disclosure ---------------------------------------------------- */
+
+.chart-disclosure {
+  background: var(--paper-raised);
+  border: 1px solid var(--hairline);
+  border-radius: var(--radius);
+}
+.chart-disclosure__summary {
+  min-height: 48px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 0 var(--space-4);
+  list-style: none;
+  cursor: pointer;
+  color: var(--accent);
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+.chart-disclosure__summary::-webkit-details-marker { display: none; }
+.chart-disclosure__summary::after {
+  content: '';
+  width: 7px;
+  height: 7px;
+  margin-left: 4px;
+  border-right: 2px solid currentColor;
+  border-bottom: 2px solid currentColor;
+  transform: rotate(45deg) translateY(-2px);
+}
+.chart-disclosure[open] .chart-disclosure__summary::after { transform: rotate(-135deg); }
+.chart-disclosure .line-legend { margin: 0 var(--space-4); padding-top: var(--space-3); }
+.chart-disclosure .crossover-panel { margin: var(--space-3) var(--space-4) var(--space-4); padding-top: 0; border-top: 0; }
+
+/* ---- Car rows: compact, and open in place for the full costing ---------- */
+
+.car-list {
+  display: flex !important;
+  flex-direction: column;
+  align-items: stretch !important;
+  gap: 0;
+  background: var(--paper-raised);
+  border: 1px solid var(--hairline);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+.car-list > .skeleton-note { margin: 0; padding: var(--space-4); }
+
+.car-card {
+  border: 0;
+  border-radius: 0;
+  border-bottom: 1px solid var(--hairline);
+  overflow: visible;
+}
+.car-card:last-child { border-bottom: 0; }
+.car-card--at, .car-card--above { border-color: var(--hairline); border-style: solid; }
+
+.car-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+  list-style: none;
+  cursor: pointer;
+}
+.car-row::-webkit-details-marker { display: none; }
+.car-row:hover { background: var(--paper); }
+.car-card[open] > .car-row { background: var(--paper); }
+
+.car-row .car-figure {
+  flex: none;
+  width: 88px;
+  height: 64px;
+  aspect-ratio: auto;
+  border-radius: 4px;
+  background: var(--paper-sunk);
+}
+.car-row__main { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; }
+.car-row .car-card__band {
+  margin: 0;
+  font-family: var(--font-text);
+  font-size: 0.6875rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: var(--ink-faint);
+}
+.car-card--at .car-row .car-card__band { color: var(--accent); }
+.car-row__name {
+  margin: 0;
+  font-family: var(--font-text);
+  font-size: 0.875rem;
+  font-weight: 600;
+  line-height: 1.3;
+  letter-spacing: 0;
+}
+.car-row .car-specs { margin: 0; font-family: var(--font-text); font-size: 0.75rem; color: var(--ink-faint); }
+.car-row__price { flex: none; display: flex; flex-direction: column; align-items: flex-end; }
+.car-row__price strong { font-size: 0.9375rem; font-weight: 600; }
+.car-row__price span { font-size: 0.6875rem; color: var(--ink-faint); }
+.car-row__price .cost-row__warn { color: var(--warn); }
+
+.car-card > .car-body {
+  padding: 4px 12px 16px;
+  background: var(--paper);
+  border-top: 1px solid var(--hairline);
+}
+.car-body .car-costs { margin-top: var(--space-3); }
+.car-costs th, .car-costs td { padding: 6px 0; border-bottom: 1px solid var(--hairline); }
+.car-costs tr:last-child th, .car-costs tr:last-child td { border-bottom: 0; }
+.car-costs .cost-row--novated th { box-shadow: inset 3px 0 0 var(--line-lease); padding-left: 10px; }
+.car-costs .cost-row--loan th { box-shadow: inset 3px 0 0 var(--line-loan); padding-left: 10px; }
+.car-costs .cost-row--upfront th { box-shadow: inset 3px 0 0 var(--line-cash); padding-left: 10px; }
+.car-costs__lead { font-weight: 600; }
+
+@media (min-width: 900px) {
+  .car-row { padding: 12px 16px; gap: 16px; }
+  .car-row .car-figure { width: 112px; height: 74px; }
+  .car-row__name { font-size: 0.9375rem; }
+  .car-card > .car-body {
+    padding: 4px 16px 16px 144px;
+  }
+  .car-body .car-costs { max-width: 520px; }
+}
+
+/* ---- All cars ------------------------------------------------------------ */
+
+.search-box {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  height: 44px;
+  padding: 0 var(--space-3);
+  border: 1px solid var(--border-input);
+  border-radius: var(--radius-sm);
+  background: var(--paper-raised);
+  color: var(--ink-faint);
+}
+.search-box:focus-within { border-color: var(--accent); }
+.search-box input {
+  flex: 1;
+  min-width: 0;
+  height: 100%;
+  border: 0;
+  background: none;
+  color: var(--ink);
+  font-size: 1rem;
+  outline: none;
+}
+
+.filter-tabs {
+  display: flex;
+  gap: var(--space-2);
+  margin: var(--space-3) 0;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+.filter-tab {
+  flex: none;
+  height: 34px;
+  padding: 0 14px;
+  border: 1px solid var(--border-input);
+  border-radius: 999px;
+  background: var(--paper-raised);
+  color: var(--ink-soft);
+  font-size: var(--text-sm);
+  font-weight: 500;
+  cursor: pointer;
+}
+.filter-tab[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: #fff; }
+
+.browse-list {
+  background: var(--paper-raised);
+  border: 1px solid var(--hairline);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+.browse-list > .skeleton-note { margin: 0; padding: var(--space-4); }
+.browse-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 8px 10px 12px;
+  border-bottom: 1px solid var(--hairline);
+}
+.browse-row:last-child { border-bottom: 0; }
+.browse-row__img {
+  flex: none;
+  width: 72px;
+  height: 48px;
+  object-fit: cover;
+  border-radius: 4px;
+  background: var(--paper-sunk);
+}
+.browse-row__img--none { display: block; }
+.browse-row__main { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; }
+.browse-row__name { margin: 0; font-size: 0.875rem; font-weight: 600; line-height: 1.3; font-family: var(--font-text); letter-spacing: 0; }
+.browse-row__meta { margin: 0; font-size: 0.75rem; color: var(--ink-faint); }
+.browse-row__price { flex: none; text-align: right; font-size: 0.875rem; font-weight: 600; }
+.browse-row__price span { display: block; font-size: 0.6875rem; font-weight: 400; color: var(--ink-faint); }
+.browse-add {
+  flex: none;
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+  border: 0;
+  border-radius: var(--radius-sm);
+  background: none;
+  color: var(--accent);
+  cursor: pointer;
+}
+.browse-add::before {
+  content: '+';
+  width: 30px;
+  height: 30px;
+  display: grid;
+  place-items: center;
+  border: 1.5px solid currentColor;
+  border-radius: 50%;
+  font-size: 1.125rem;
+  font-weight: 600;
+  line-height: 1;
+}
+.browse-add[aria-pressed="true"]::before { content: '✓'; background: var(--accent); border-color: var(--accent); color: #fff; font-size: 0.875rem; }
+.browse-add:disabled { color: var(--border-input); cursor: not-allowed; }
+.browse-more { display: block; width: 100%; padding: var(--space-3); border: 0; border-top: 1px solid var(--hairline); background: none; color: var(--accent); font-weight: 600; cursor: pointer; }
+
+.compare-tray {
+  position: sticky;
+  bottom: calc(var(--tabbar-h) + env(safe-area-inset-bottom, 0px) + var(--space-3));
+  z-index: 20;
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  margin-top: var(--space-3);
+  padding: var(--space-2) var(--space-2) var(--space-2) var(--space-4);
+  border-radius: var(--radius);
+  background: var(--ink);
+  color: #fff;
+  font-size: var(--text-sm);
+  box-shadow: 0 6px 20px rgba(15, 23, 42, 0.2);
+}
+.compare-tray[hidden] { display: none; }
+.compare-tray__text { flex: 1; }
+.compare-tray__go {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 40px;
+  padding: 0 var(--space-4);
+  border: 0;
+  border-radius: var(--radius-sm);
+  background: var(--accent);
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+}
+@media (min-width: 900px) {
+  .compare-tray { bottom: var(--space-4); max-width: 520px; margin-left: auto; }
+  .browse-row { padding: 10px 12px 10px 16px; gap: 16px; }
+  .browse-row__img { width: 96px; height: 64px; }
+  .browse-row__name { font-size: 0.9375rem; }
+}
+
+/* ---- Compare: the monthly costs on your numbers ------------------------- */
+
+.compare-costs:empty { display: none; }
+.compare-costs {
+  margin-bottom: var(--space-4);
+  overflow-x: auto;
+  background: var(--paper-raised);
+  border: 1px solid var(--hairline);
+  border-radius: var(--radius);
+}
+.compare-costs table { width: 100%; border-collapse: collapse; font-size: 0.875rem; table-layout: fixed; }
+.compare-costs caption { padding: 12px 16px 4px; text-align: left; font-size: 0.75rem; font-weight: 500; color: var(--ink-faint); }
+.compare-costs th, .compare-costs td { padding: 10px 16px; text-align: left; border-top: 1px solid var(--hairline); }
+.compare-costs thead th { font-size: 0.75rem; font-weight: 600; color: var(--ink-soft); }
+.compare-costs tbody th { font-weight: 500; }
+.compare-costs .compare-costs__row--novated { background: var(--accent-tint); }
+.compare-costs .compare-costs__row--novated th { box-shadow: inset 3px 0 0 var(--line-lease); font-weight: 600; }
+.compare-costs .compare-costs__row--loan th { box-shadow: inset 3px 0 0 var(--line-loan); }
+.compare-costs .is-best { font-weight: 700; color: var(--accent); }
+.compare-costs .compare-costs__over { display: block; font-size: 0.6875rem; font-weight: 600; color: var(--warn); }
+.compare-costs__example { color: var(--warn); font-weight: 600; }
+
+.compare-slot, .compare-grid { background: var(--paper-raised); }
+.compare-cell--win { color: var(--ink); }
+
+/* ---- Footer -------------------------------------------------------------- */
+
+.site-footer {
+  border-top: 1px solid var(--hairline);
+  background: var(--paper-raised);
+}
+.site-footer__inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px var(--space-4);
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-4) 48px;
+  font-size: var(--text-sm);
+  line-height: 1.5;
+  color: var(--ink-soft);
+}
+.site-footer p { margin: 0; }
+.site-footer__disclaimer { flex: 2 1 420px; }
+.site-footer__disclaimer strong { color: var(--ink); }
+.site-footer__meta { flex: 1 1 260px; display: flex; flex-direction: column; gap: 4px; }
+@media (min-width: 900px) {
+  .site-footer__inner { padding: 20px var(--space-5); }
+}
+
+/* ---- Help dialog ---------------------------------------------------------- */
+
+.help-dialog {
+  width: min(640px, 100vw);
+  max-width: 100vw;
+  max-height: 100dvh;
+  margin: auto;
+  padding: 0;
+  border: 0;
+  border-radius: var(--radius);
+  background: var(--paper-raised);
+  color: var(--ink);
+  box-shadow: 0 24px 60px rgba(15, 23, 42, 0.25);
+}
+.help-dialog::backdrop { background: rgba(15, 23, 42, 0.45); }
+.help-dialog[open] { display: flex; flex-direction: column; }
+.help-dialog__head {
+  position: sticky;
+  top: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 56px;
+  padding: 0 var(--space-2) 0 var(--space-4);
+  border-bottom: 1px solid var(--hairline);
+  background: var(--paper-raised);
+}
+.help-dialog__heading { margin: 0; font-size: 1.0625rem; font-weight: 600; }
+.help-dialog__body { padding: var(--space-4) var(--space-4) var(--space-5); overflow-y: auto; font-size: 0.875rem; color: var(--ink-soft); }
+.help-dialog__title { margin: 0 0 4px; font-size: var(--text-xl); font-weight: 600; color: var(--ink); letter-spacing: -0.02em; }
+.help-dialog__lead { margin: 0 0 var(--space-4); }
+.help-dialog__label {
+  margin: var(--space-5) 0 var(--space-2);
+  font-family: var(--font-text);
+  font-size: var(--text-xs);
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ink-faint);
+}
+.help-steps { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: var(--space-3); }
+.help-steps li { display: flex; gap: var(--space-3); }
+.help-steps strong { color: var(--ink); }
+.help-steps__n { flex: none; font-family: var(--font-display); font-weight: 600; color: var(--accent); }
+.colour-key { list-style: none; margin: var(--space-4) 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: var(--space-2) var(--space-4); }
+.colour-key li { display: inline-flex; align-items: center; gap: 6px; font-weight: 500; color: var(--ink); }
+.colour-key__swatch { width: 14px; height: 4px; border-radius: 2px; }
+.colour-key__swatch--lease { background: var(--line-lease); }
+.colour-key__swatch--loan { background: var(--line-loan); }
+.colour-key__swatch--cash { background: var(--line-cash); }
+.cover-box { padding: var(--space-3) var(--space-4); border: 1px solid var(--hairline); border-radius: var(--radius); background: var(--paper); }
+.cover-box__counts { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--space-2); margin: 0 0 var(--space-3); }
+.cover-box__counts div { display: flex; flex-direction: column; }
+.cover-box__counts dt { order: 2; font-size: 0.75rem; color: var(--ink-faint); }
+.cover-box__counts dd { order: 1; margin: 0; font-family: var(--font-display); font-size: 1.375rem; font-weight: 600; color: var(--ink); }
+.cover-box__note { margin: 0; font-size: var(--text-sm); }
+.cover-box__note strong { color: var(--ink); }
+.help-dialog .disclaimer__list li + li { margin-top: var(--space-2); }
+.help-dialog__links { display: flex; gap: var(--space-4); margin: var(--space-5) 0 0; font-size: 0.875rem; }
+.help-dialog__colophon { margin: var(--space-3) 0 0; font-size: 0.75rem; color: var(--ink-faint); }
+
+@media (max-width: 599px) {
+  .help-dialog { width: 100vw; height: 100dvh; border-radius: 0; }
+}
+
+/* ---- Credits page header reuse ----------------------------------------- */
+.credits-main h1 { margin: 0; font-size: var(--text-display); font-weight: 600; letter-spacing: -0.025em; }
+
+/* ---- Rates disclosure, matched to the other folds in Your numbers ------- */
+.rates-panel { margin-top: 0; padding-top: 0; border-top: 0; min-height: 0; }
+.rates-disclosure__summary {
+  min-height: 48px;
+  display: flex;
+  align-items: center;
+  list-style: none;
+  cursor: pointer;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--ink);
+}
+.rates-disclosure__summary::-webkit-details-marker { display: none; }
+.rates-disclosure__summary::after {
+  content: '';
+  margin-left: auto;
+  width: 8px;
+  height: 8px;
+  border-right: 1.5px solid var(--ink-faint);
+  border-bottom: 1.5px solid var(--ink-faint);
+  transform: rotate(45deg) translateY(-3px);
+}
+.rates-disclosure[open] > .rates-disclosure__summary::after { transform: rotate(-135deg) translate(-2px, -1px); }
+.rates-disclosure { border-bottom: 1px solid var(--hairline); }
+.rates-disclosure[open] { padding-bottom: var(--space-4); }
+.field-group--fold:last-of-type { border-bottom: 0; }
+
+/* ---- Compare, tightened for a phone -------------------------------------- */
+.compare-costs th[scope="row"], .compare-costs thead th:first-child { width: 34%; }
+@media (min-width: 701px) {
+  .compare-costs th[scope="row"], .compare-costs thead th:first-child { width: 240px; }
+}
+@media (max-width: 700px) {
+  .compare-slots { gap: var(--space-2); }
+  .compare-slot--filled { padding: var(--space-2) var(--space-3); }
+  .compare-costs table { font-size: var(--text-sm); }
+  .compare-costs th, .compare-costs td { padding: 8px 10px; }
+  .verdict-panel .total strong { font-size: 1.0625rem; }
+}
+@media (max-width: 700px) {
+  .compare-slot--filled { display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: var(--space-3); align-items: center; }
+  .compare-slot--filled .compare-slot__clear { grid-column: 2; grid-row: 1 / span 2; margin: 0; }
 }

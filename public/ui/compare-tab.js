@@ -220,3 +220,59 @@ export function renderComparison(root, { vehicles, families, tables, benchIndex 
       </section>`;
   }).join('');
 }
+
+// What each picked car costs a month on the reader's own numbers, above the
+// spec table. Novated first, because it is the figure people come to Compare
+// to check. `cards` are cardModel() results costed with the Find a car inputs;
+// a card without costs (no valid salary yet) leaves the block empty.
+export function renderCompareCosts(root, { cards, monthlyBudget, isExample = false }) {
+  const target = root.querySelector('#compare-costs');
+  if (!target) return;
+  const costed = (cards ?? []).filter(card => card?.costs);
+  if (costed.length < 1) {
+    target.innerHTML = '';
+    return;
+  }
+
+  const rows = [
+    {
+      key: 'novated',
+      label: 'Novated lease, per month',
+      value: card => card.costs.novated.monthlyCost,
+      note: card => (card.novatedOverBudget ? 'over budget' : null)
+    },
+    {
+      key: 'loan',
+      label: 'Car loan, per month',
+      value: card => card.costs.loan.monthlyCost
+    },
+    {
+      key: 'upfront',
+      label: 'Cash, up front',
+      value: card => card.costs.upfront.detail.driveAway
+    }
+  ];
+
+  const body = rows.map(row => {
+    const values = costed.map(row.value);
+    const best = costed.length > 1 ? Math.min(...values) : null;
+    return `<tr class="compare-costs__row compare-costs__row--${row.key}">
+      <th scope="row">${row.label}</th>
+      ${costed.map((card, i) => {
+        const note = row.note?.(card);
+        return `<td${values[i] === best ? ' class="is-best"' : ''}>${money(values[i])}${
+          note ? `<span class="compare-costs__over">${note}</span>` : ''}</td>`;
+      }).join('')}
+    </tr>`;
+  }).join('');
+
+  target.innerHTML = `<table>
+    <caption>${isExample
+      ? '<span class="compare-costs__example">Example figures on a $100,000 salary.</span> Set your salary on Find a car for your own.'
+      : `On your numbers, with a ${money(monthlyBudget)} monthly budget. Lowest in each row in bold.`}</caption>
+    <thead><tr><th scope="col"><span class="visually-hidden">Cost</span></th>${
+      costed.map(card => `<th scope="col">${escapeHtml(carName(card))}</th>`).join('')
+    }</tr></thead>
+    <tbody>${body}</tbody>
+  </table>`;
+}
